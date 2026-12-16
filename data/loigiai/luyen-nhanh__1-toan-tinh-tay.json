@@ -1,0 +1,258 @@
+{
+ "1": {
+  "dap_an": "25",
+  "steps": "<div class=\"st\">Mức tăng: 50 − 40 = 10</div><div class=\"st\">Chia cho giá <b>cũ</b>: 10/40 = 1/4 = 0,25 = 25%</div><div class=\"warn\">⚠ Bẫy: chia cho giá mới 10/50 = 20% — đó là «giá cũ thấp hơn giá mới bao nhiêu %», câu hỏi ngược chiều</div><div class=\"note\">Mẹo tính nhanh: đưa về phân số quen thuộc: 10/40 = 1/4 → 25%. Thuộc sẵn 1/8 = 12,5%, 1/6 ≈ 16,7%, 1/5 = 20%, 1/4 = 25%, 1/3 ≈ 33,3%.</div>",
+  "fig": "",
+  "giang": "<p>Phần trăm thay đổi luôn lấy mốc là giá trị ban đầu: (mới − cũ)/cũ. Giá từ 40 lên 50 tăng 10 đơn vị, bằng một phần tư của 40, nên tăng 25%.</p><p>Tính ngược lại, từ 50 về 40 là giảm 10/50 = 20%. Tăng 25% rồi giảm 20% thì trở lại đúng giá cũ, vì 1,25 × 0,8 = 1 — tăng và giảm cùng một số phần trăm không triệt tiêu nhau.</p>",
+  "nen": "<ul><li>% thay đổi = (mới − cũ)/cũ × 100%.</li><li>Tăng a% rồi muốn về giá cũ phải giảm a/(100 + a) × 100%: tăng 25% ↔ giảm 20%, tăng 100% ↔ giảm 50%.</li></ul>",
+  "canh_bao": ""
+ },
+ "2": {
+  "dap_an": "40",
+  "steps": "<div class=\"st\">Giảm 20% → còn 0,8 giá gốc</div><div class=\"st\">Giảm tiếp 25% trên giá đã giảm → nhân thêm 0,75</div><div class=\"st\">Còn lại 0,8 × 0,75 = 0,6 → tổng cộng giảm 1 − 0,6 = 40%</div><div class=\"warn\">⚠ Bẫy: cộng thẳng 20 + 25 = 45% — lần giảm thứ hai tính trên 80, không trên 100</div><div class=\"note\">Mẹo tính nhanh: hai lần giảm a% và b% thì tổng giảm = a + b − ab/100 = 20 + 25 − 5 = 40%. Hoặc nhẩm 0,75 × 0,8 = ba phần tư của 0,8 = 0,6.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q02.svg\" class=\"fig\" alt=\"Giá 100 giảm còn 80 rồi còn 60, so với bẫy 55\">",
+  "giang": "<p>Mỗi lần giảm phần trăm là một phép nhân với hệ số còn lại, nên nhiều lần giảm nối tiếp thì nhân các hệ số với nhau. 0,8 × 0,75 = 0,6, tức giá cuối bằng 60% giá gốc, giảm 40%.</p><p>Đáp số 45% sai vì 25% của lần hai chỉ áp lên 80 chứ không lên 100 — lần hai giảm 20 đồng (trên gốc 100), không phải 25. Thứ tự hai lần giảm không quan trọng: 0,75 × 0,8 cũng ra 0,6.</p>",
+  "nen": "<ul><li>Nhiều lần tăng/giảm nối tiếp: nhân các hệ số (1 ± rᵢ).</li><li>Công thức gộp hai lần giảm: 1 − (1 − a)(1 − b) = a + b − ab.</li><li>Áp dụng cho lãi kép, mức giảm loss qua nhiều bước, tỉ lệ giữ chân người dùng qua từng tuần.</li></ul>",
+  "canh_bao": ""
+ },
+ "3": {
+  "dap_an": "20",
+  "steps": "<div class=\"st\">Giảm tuyệt đối: 5% − 4% = 1 <b>điểm phần trăm</b></div><div class=\"st\">Giảm tương đối: 1/5 = 0,2 = 20%</div><div class=\"warn\">⚠ Bẫy: trả lời 1 — đó là mức giảm tuyệt đối (điểm %), đề hỏi mức tương đối</div><div class=\"note\">Mẹo tính nhanh: tương đối = chênh lệch / mức cũ; ở đây 1/5 nhẩm ngay ra 20%.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q03.svg\" class=\"fig\" alt=\"Cột 5% và 4%, phần mất đi 1 điểm % bằng 20% mức cũ\">",
+  "giang": "<p>Khi đại lượng đã là một tỉ lệ phần trăm, có hai cách nói mức thay đổi. Giảm tuyệt đối tính bằng điểm phần trăm: 5% → 4% là giảm 1 điểm %. Giảm tương đối so với mức cũ: 1 điểm trên 5 điểm là 20%.</p><p>Báo cáo sản phẩm hay dùng con số tương đối vì nghe ấn tượng hơn («giảm 20% lỗi»), nên khi đọc phải hỏi lại mốc gốc. Một mô hình giảm lỗi từ 0,5% xuống 0,4% cũng «giảm 20%», nhưng chỉ bớt 1 lỗi trên 1.000 lượt.</p>",
+  "nen": "<ul><li>Điểm % (percentage point) = hiệu hai tỉ lệ; % tương đối = hiệu / mức cũ.</li><li>Rủi ro tương đối và rủi ro tuyệt đối trong y học cũng theo đúng phân biệt này.</li></ul>",
+  "canh_bao": ""
+ },
+ "4": {
+  "dap_an": "74",
+  "steps": "<div class=\"st\">Điểm tổng = Σ wᵢ · xᵢ (tổng trọng số = 1)</div><div class=\"st\">0,3 × 60 = 18; 0,7 × 80 = 56</div><div class=\"st\">18 + 56 = 74</div><div class=\"warn\">⚠ Bẫy: lấy trung bình cộng (60 + 80)/2 = 70 — bỏ qua trọng số</div><div class=\"note\">Mẹo tính nhanh: đi từ điểm thấp: 60 + 0,7 × (80 − 60) = 60 + 14 = 74. Chỉ cần nhân một lần.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q04.svg\" class=\"fig\" alt=\"Trục số từ 60 đến 80, điểm tổng 74 nằm gần 80\">",
+  "giang": "<p>Trung bình có trọng số là trung bình cộng mà mỗi giá trị được «đếm» theo trọng số của nó. Bài 2 nặng 70% nên điểm tổng nằm gần 80 hơn: 74 cách 80 đúng 6 và cách 60 đúng 14, tỉ lệ 6 : 14 = 3 : 7, ngược với tỉ lệ trọng số 7 : 3.</p><p>Cách nhẩm «điểm thấp + trọng số của điểm cao × khoảng chênh» rất hữu ích khi chỉ có hai thành phần, vì nó biến hai phép nhân thành một.</p>",
+  "nen": "<ul><li>x̄_w = Σ wᵢxᵢ / Σ wᵢ; nếu Σ wᵢ = 1 thì bỏ mẫu số.</li><li>Với hai giá trị: x̄_w = a + w_b(b − a).</li><li>Trọng số không cộng thành 1 (vd tín chỉ 3 và 4) thì phải chia cho tổng trọng số.</li></ul>",
+  "canh_bao": ""
+ },
+ "5": {
+  "dap_an": "30",
+  "steps": "<div class=\"st\">Lãi ròng = lợi ích − chi phí = 2,6 − 2 = 0,6 tỷ</div><div class=\"st\">ROI = lãi ròng / chi phí = 0,6/2 = 0,3 = 30%</div><div class=\"warn\">⚠ Bẫy: lấy 2,6/2 = 1,3 rồi trả lời 130% — đó là tỉ số lợi ích/chi phí, chưa trừ vốn</div><div class=\"note\">Mẹo tính nhanh: nhẩm 0,6/2 = 0,3; muốn chắc thì nhân ngược: 2 × 1,3 = 2,6.</div>",
+  "fig": "",
+  "giang": "<p>ROI (return on investment) đo mỗi đồng bỏ ra mang về bao nhiêu đồng lãi ròng. Bỏ 2 tỷ, thu 2,6 tỷ, lãi 0,6 tỷ, nên ROI = 30%.</p><p>Nhầm phổ biến là chia thẳng lợi ích cho chi phí, ra 1,3 — con số đó gọi là tỉ số lợi ích/chi phí (BCR). ROI = BCR − 1, nên BCR = 1,3 ứng với ROI = 30%.</p>",
+  "nen": "<ul><li>ROI = (lợi ích − chi phí)/chi phí.</li><li>ROI &gt; 0 ⇔ lợi ích &gt; chi phí; ROI = 0 là hoà vốn.</li><li>ROI không tính đến thời gian; so hai dự án dài ngắn khác nhau cần thêm thời gian hoàn vốn hoặc NPV.</li></ul>",
+  "canh_bao": ""
+ },
+ "6": {
+  "dap_an": "12",
+  "steps": "<div class=\"st\">Lãi ròng mỗi tháng = 50 − 20 = 30 triệu</div><div class=\"st\">Số tháng hoàn vốn = vốn đầu tư / lãi ròng tháng = 360/30 = 12</div><div class=\"warn\">⚠ Bẫy: chia 360/50 = 7,2 tháng — quên trừ chi phí vận hành</div><div class=\"note\">Mẹo tính nhanh: bỏ một số 0 ở cả hai: 36/3 = 12.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q06.svg\" class=\"fig\" alt=\"Dòng tiền luỹ kế từ −360 tăng 30 mỗi tháng, cắt 0 tại tháng 12\">",
+  "giang": "<p>Chi phí xây dựng 360 triệu bỏ ra một lần, sau đó mỗi tháng tính năng mang về 50 triệu nhưng tốn 20 triệu vận hành, nên chỉ có 30 triệu dùng để bù vốn. Cần 360/30 = 12 tháng để luỹ kế về 0.</p><p>Nếu dùng 50 triệu (doanh thu gộp) sẽ ra 7,2 tháng — ước tính quá lạc quan, lỗi thường gặp khi trình bày dự án AI cho lãnh đạo.</p>",
+  "nen": "<ul><li>Thời gian hoàn vốn = vốn ban đầu / dòng tiền ròng mỗi kỳ (khi dòng tiền đều).</li><li>Dòng tiền ròng = thu − chi vận hành; chi phí xây một lần không trừ lặp lại.</li></ul>",
+  "canh_bao": ""
+ },
+ "7": {
+  "dap_an": "5000",
+  "steps": "<div class=\"st\">Lãi góp mỗi lượt = giá − chi phí biến đổi = 2.000 − 800 = 1.200đ</div><div class=\"st\">Hoà vốn khi lãi góp bù đủ chi phí cố định</div><div class=\"st\">n = 6.000.000 / 1.200 = 5.000 lượt</div><div class=\"warn\">⚠ Bẫy: chia 6.000.000/2.000 = 3.000 — quên chi phí biến đổi 800đ mỗi lượt</div><div class=\"note\">Mẹo tính nhanh: tính theo đơn vị nghìn đồng: 6.000/1,2 = 5.000 (1,2 × 5 = 6).</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q07.svg\" class=\"fig\" alt=\"Đường doanh thu và đường chi phí cắt nhau tại 5.000 lượt\">",
+  "giang": "<p>Mỗi lượt dùng thu 2.000đ nhưng tự nó đã tốn 800đ, nên chỉ đóng góp 1.200đ để trả 6 triệu chi phí cố định. Cần 6.000.000/1.200 = 5.000 lượt. Kiểm lại: doanh thu 5.000 × 2.000đ = 10 triệu, chi phí 6 triệu + 5.000 × 800đ = 10 triệu.</p><p>Từ lượt thứ 5.001 trở đi mỗi lượt lãi 1.200đ. Nếu giá bán chỉ bằng chi phí biến đổi thì không bao giờ hoà vốn, dù có bao nhiêu lượt.</p>",
+  "nen": "<ul><li>Điểm hoà vốn: n* = chi phí cố định / (giá − chi phí biến đổi mỗi đơn vị).</li><li>Giá − chi phí biến đổi gọi là lãi góp (contribution margin).</li></ul>",
+  "canh_bao": ""
+ },
+ "8": {
+  "dap_an": "50",
+  "steps": "<div class=\"st\">Token vào cả ngày: 40.000 × 1.000 = 40 triệu → 40 × 0,5 = 20 USD</div><div class=\"st\">Token ra cả ngày: 40.000 × 500 = 20 triệu → 20 × 1,5 = 30 USD</div><div class=\"st\">Tổng: 20 + 30 = 50 USD/ngày</div><div class=\"warn\">⚠ Bẫy: dùng giá vào cho cả token ra: 60 triệu × 0,5 = 30 USD. Token ra thường đắt hơn token vào nhiều lần</div><div class=\"note\">Mẹo tính nhanh: đổi ngay ra «triệu token/ngày» để khỏi lăn tăn số lẻ; tính theo từng request (0,00125 USD) rất dễ sai một chữ số 0.</div>",
+  "fig": "<table class=\"tb\"><tr><th>Phần</th><th>Token mỗi request</th><th>Đơn giá</th><th>Tổng token/ngày</th><th>USD/ngày</th></tr><tr><td>Vào</td><td>1.000</td><td>0,5 USD / 1 triệu</td><td>40 triệu</td><td>40 × 0,5 = 20</td></tr><tr><td>Ra</td><td>500</td><td>1,5 USD / 1 triệu</td><td>20 triệu</td><td>20 × 1,5 = 30</td></tr><tr><td><b>Cộng</b></td><td></td><td></td><td></td><td class=\"ok\"><b>50</b></td></tr></table><p class=\"cap\">Gộp token cả ngày trước, rồi mới nhân đơn giá theo triệu token.</p>",
+  "giang": "<p>Giá API của LLM tính riêng cho token vào và token ra, theo đơn vị một triệu token. Cách an toàn là cộng token cả ngày trước: 40 triệu token vào và 20 triệu token ra. Sau đó nhân đơn giá: 20 + 30 = 50 USD/ngày, khoảng 1.500 USD/tháng.</p><p>Chi phí token ra chiếm 60% dù số token ra chỉ bằng nửa token vào — giảm độ dài câu trả lời thường tiết kiệm nhiều hơn rút gọn prompt.</p>",
+  "nen": "<ul><li>Chi phí = Σ (số token × đơn giá / 10⁶) cho từng loại token.</li><li>Prompt cache, batch API hay mô hình nhỏ hơn đều giảm đơn giá; giới hạn max_tokens giảm phần ra.</li></ul>",
+  "canh_bao": ""
+ },
+ "9": {
+  "dap_an": "-3",
+  "steps": "<div class=\"st\">a·b = a₁b₁ + a₂b₂ + a₃b₃</div><div class=\"st\">= 3·1 + (−2)·4 + 1·2</div><div class=\"st\">= 3 − 8 + 2 = −3</div><div class=\"warn\">⚠ Bẫy: bỏ dấu âm của −2 → 3 + 8 + 2 = 13</div><div class=\"note\">Mẹo tính nhanh: nhân từng cặp theo cột, gom số dương trước (3 + 2 = 5) rồi trừ số âm (5 − 8 = −3).</div>",
+  "fig": "<table class=\"tb\"><tr><th></th><th>thành phần 1</th><th>thành phần 2</th><th>thành phần 3</th><th>Tổng</th></tr><tr><td>a</td><td>3</td><td>−2</td><td>1</td><td></td></tr><tr><td>b</td><td>1</td><td>4</td><td>2</td><td></td></tr><tr><td>aᵢ·bᵢ</td><td>3</td><td class=\"bad\">−8</td><td>2</td><td class=\"ok\"><b>−3</b></td></tr></table>",
+  "giang": "<p>Tích vô hướng nhân từng cặp thành phần cùng vị trí rồi cộng lại. Kết quả âm cho biết hai vector tạo góc tù (lớn hơn 90°): thành phần thứ hai trái dấu và đủ lớn để kéo cả tổng xuống dưới 0.</p><p>Trong ML, tích vô hướng xuất hiện ở mọi lớp tuyến tính (w·x + b) và trong attention (q·k); dấu của nó cho biết hai vector «cùng hướng» hay «ngược hướng».</p>",
+  "nen": "<ul><li>a·b = Σ aᵢbᵢ = ‖a‖·‖b‖·cos θ.</li><li>a·b &gt; 0: góc nhọn; = 0: vuông góc; &lt; 0: góc tù.</li></ul>",
+  "canh_bao": ""
+ },
+ "10": {
+  "dap_an": "9",
+  "steps": "<div class=\"st\">‖v‖₂ = √(v₁² + v₂² + v₃²)</div><div class=\"st\">= √(1 + 16 + 64) = √81 = 9</div><div class=\"warn\">⚠ Bẫy: cộng trị tuyệt đối 1 + 4 + 8 = 13 — đó là chuẩn L1</div><div class=\"note\">Mẹo tính nhanh: đề cho số «đẹp» thì tổng bình phương thường là số chính phương: 81 = 9². Thuộc vài bộ như (1, 2, 2) → 3, (2, 3, 6) → 7, (1, 4, 8) → 9.</div>",
+  "fig": "",
+  "giang": "<p>Chuẩn L2 là độ dài hình học của vector, mở rộng định lý Pythagore sang nhiều chiều. Bình phương từng thành phần, cộng lại, rồi khai căn: 1 + 16 + 64 = 81, √81 = 9.</p><p>Chuẩn L1 (tổng trị tuyệt đối) cho 13, chuẩn L∞ (thành phần lớn nhất) cho 8. Ba chuẩn luôn thoả L∞ ≤ L2 ≤ L1 — dùng để loại nhanh đáp số vô lý.</p>",
+  "nen": "<ul><li>‖v‖₁ = Σ|vᵢ|, ‖v‖₂ = √Σvᵢ², ‖v‖∞ = max|vᵢ|.</li><li>Chuẩn hoá L2: v/‖v‖₂ cho vector độ dài 1, bước chuẩn bị cho cosine similarity.</li><li>Phạt L2 (ridge) dùng ‖w‖₂², phạt L1 (lasso) dùng ‖w‖₁.</li></ul>",
+  "canh_bao": ""
+ },
+ "11": {
+  "dap_an": "0.5",
+  "steps": "<div class=\"st\">Tích vô hướng: 1·1 + 0·1 + 1·0 = 1</div><div class=\"st\">‖a‖ = √(1 + 0 + 1) = √2; ‖b‖ = √2</div><div class=\"st\">cos = 1 / (√2 · √2) = 1/2 = 0,5</div><div class=\"warn\">⚠ Bẫy: quên chia chuẩn, trả lời 1</div><div class=\"note\">Mẹo tính nhanh: với vector 0/1: tích vô hướng = số vị trí cùng bằng 1; chuẩn = √(số số 1). Ở đây 1/√(2·2) = 1/2.</div>",
+  "fig": "",
+  "giang": "<p>Cosine similarity đo góc giữa hai vector, không phụ thuộc độ dài: cos θ = a·b / (‖a‖‖b‖). Hai vector chung đúng một vị trí khác 0, mỗi vector có hai số 1, nên cos = 1/2, tương ứng góc 60°.</p><p>Trong tìm kiếm ngữ nghĩa (RAG), các embedding thường đã chuẩn hoá về độ dài 1, khi đó cosine bằng thẳng tích vô hướng.</p>",
+  "nen": "<ul><li>cos θ = a·b / (‖a‖‖b‖), nằm trong [−1, 1].</li><li>cos = 0,5 ↔ 60°; cos = 0 ↔ vuông góc; cos = 1 ↔ cùng hướng.</li><li>Vector nhị phân: cosine = |A ∩ B| / √(|A|·|B|).</li></ul>",
+  "canh_bao": ""
+ },
+ "12": {
+  "dap_an": "14",
+  "steps": "<div class=\"st\">Ma trận 2×2 [[a, b], [c, d]]: det = ad − bc</div><div class=\"st\">a = 5, b = 2, c = 3, d = 4</div><div class=\"st\">det = 5·4 − 2·3 = 20 − 6 = 14</div><div class=\"warn\">⚠ Bẫy: nhân nhầm đường chéo: 5·3 − 2·4 = 7</div><div class=\"note\">Mẹo tính nhanh: «chéo chính trừ chéo phụ»: chéo chính đi từ góc trái trên xuống phải dưới (5 và 4).</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q12.svg\" class=\"fig\" alt=\"Hình bình hành dựng trên hai vector cột (5, 3) và (2, 4), diện tích 14\">",
+  "giang": "<p>Định thức ma trận 2×2 bằng tích đường chéo chính trừ tích đường chéo phụ. Ý nghĩa hình học: |det| là diện tích hình bình hành dựng trên hai vector cột (5, 3) và (2, 4) — phép biến đổi tuyến tính phóng diện tích lên 14 lần.</p><p>det ≠ 0 nên ma trận khả nghịch; nếu det = 0 thì hai cột cùng phương và hình bình hành bẹp thành đoạn thẳng.</p>",
+  "nen": "<ul><li>det [[a, b], [c, d]] = ad − bc.</li><li>Nghịch đảo: A⁻¹ = (1/det)·[[d, −b], [−c, a]].</li><li>det(AB) = det A · det B; det Aᵀ = det A.</li></ul>",
+  "canh_bao": ""
+ },
+ "13": {
+  "dap_an": "5",
+  "steps": "<div class=\"st\">Ma trận tam giác (trên hoặc dưới): trị riêng = các phần tử đường chéo</div><div class=\"st\">Đường chéo: 3 và 5</div><div class=\"st\">Trị riêng lớn nhất = 5</div><div class=\"warn\">⚠ Bẫy: chọn 1 (phần tử ngoài chéo) — phần tử ngoài chéo không ảnh hưởng trị riêng của ma trận tam giác</div><div class=\"note\">Mẹo tính nhanh: kiểm bằng vết và định thức: tổng trị riêng = vết = 3 + 5 = 8, tích = det = 15 → hai số 3 và 5.</div>",
+  "fig": "",
+  "giang": "<p>Trị riêng là nghiệm của det(A − λI) = 0. Với ma trận tam giác, A − λI vẫn tam giác, nên định thức bằng tích đường chéo: (3 − λ)(5 − λ) = 0, cho λ = 3 hoặc 5.</p><p>Mẹo vết–định thức dùng được cho mọi ma trận 2×2: λ₁ + λ₂ = vết, λ₁·λ₂ = det. Giải phương trình bậc hai λ² − 8λ + 15 = 0 cũng ra 3 và 5.</p>",
+  "nen": "<ul><li>Ma trận tam giác/đường chéo: trị riêng nằm trên đường chéo.</li><li>Mọi ma trận vuông: Σλᵢ = vết, Πλᵢ = det.</li><li>PCA chọn hướng ứng với trị riêng lớn nhất của ma trận hiệp phương sai.</li></ul>",
+  "canh_bao": ""
+ },
+ "14": {
+  "dap_an": "24",
+  "steps": "<div class=\"st\">Nhân ma trận n×n với k → mỗi hàng nhân k → det nhân kⁿ</div><div class=\"st\">n = 3, k = 2: det(2A) = 2³ · det A</div><div class=\"st\">= 8 · 3 = 24</div><div class=\"warn\">⚠ Bẫy: trả lời 2 · 3 = 6 — quên rằng hệ số 2 đi ra từ cả ba hàng</div><div class=\"note\">Mẹo tính nhanh: nghĩ thể tích: phóng mỗi cạnh của hình hộp 3 chiều lên 2 lần thì thể tích gấp 2³ = 8.</div>",
+  "fig": "",
+  "giang": "<p>Định thức tuyến tính theo từng hàng: nhân một hàng với k thì định thức nhân k. 2A nhân cả ba hàng với 2, nên định thức nhân 2·2·2 = 8, ra 24.</p><p>Về hình học, |det A| là thể tích hình hộp do ba cột tạo ra. Kéo giãn mọi chiều gấp đôi làm thể tích gấp 8, không phải gấp 2.</p>",
+  "nen": "<ul><li>det(kA) = kⁿ·det A với A cỡ n×n.</li><li>det(A⁻¹) = 1/det A; det(Aᵏ) = (det A)ᵏ.</li><li>Đổi chỗ hai hàng làm det đổi dấu; cộng bội của hàng này vào hàng khác không đổi det.</li></ul>",
+  "canh_bao": ""
+ },
+ "15": {
+  "dap_an": "0.667",
+  "steps": "<div class=\"st\">Phương sai giải thích bởi thành phần i tỉ lệ với σᵢ²</div><div class=\"st\">σ² = 16, 4, 4 → tổng 24</div><div class=\"st\">Giữ 1 thành phần: 16/24 = 2/3 ≈ 0,667</div><div class=\"warn\">⚠ Bẫy: dùng σ: 4/(4 + 2 + 2) = 0,5</div><div class=\"note\">Mẹo tính nhanh: bình phương trước rồi mới chia; 16/24 rút gọn ngay thành 2/3 = 0,666… ≈ 0,667.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q15.svg\" class=\"fig\" alt=\"So sánh tỉ lệ theo σ và theo σ² cho ba giá trị kỳ dị 4, 2, 2\">",
+  "giang": "<p>Trong SVD của dữ liệu đã trừ trung bình, X = UΣVᵀ, phương sai theo hướng thứ i bằng σᵢ²/(n − 1). Tỉ lệ phương sai giữ lại vì thế là tổng σ² của các thành phần giữ, chia tổng σ² toàn bộ.</p><p>Vì bình phương khuếch đại số lớn, thành phần đầu chiếm 2/3 phương sai dù σ của nó chỉ bằng một nửa tổng σ. Dùng σ thay σ² luôn đánh giá thấp vai trò của thành phần chính.</p>",
+  "nen": "<ul><li>Tỉ lệ phương sai giữ k thành phần = Σᵢ≤k σᵢ² / Σ σᵢ².</li><li>Trị riêng ma trận hiệp phương sai λᵢ = σᵢ²/(n − 1) — cùng tỉ lệ.</li><li>Chọn k sao cho tỉ lệ đạt ~90–95% là quy tắc phổ biến trong PCA.</li></ul>",
+  "canh_bao": ""
+ },
+ "16": {
+  "dap_an": "10",
+  "steps": "<div class=\"st\">Đạo hàm từng hạng: (x³)' = 3x², (2x)' = 2</div><div class=\"st\">f'(x) = 3x² − 2</div><div class=\"st\">f'(2) = 3·4 − 2 = 10</div><div class=\"warn\">⚠ Bẫy: nhầm giá trị hàm f(2) = 8 − 4 = 4 với đạo hàm f'(2)</div><div class=\"note\">Mẹo tính nhanh: quy tắc hạ bậc: (xⁿ)' = n·xⁿ⁻¹; tính 3·2² trước, trừ 2 sau.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q16.svg\" class=\"fig\" alt=\"Đồ thị x³ − 2x và tiếp tuyến tại x = 2 có hệ số góc 10\">",
+  "giang": "<p>Đạo hàm tại một điểm là độ dốc tiếp tuyến của đồ thị tại điểm đó. f'(x) = 3x² − 2, nên tại x = 2 độ dốc bằng 10: x tăng thêm một lượng nhỏ Δx thì f tăng khoảng 10·Δx.</p><p>Cần phân biệt giá trị hàm f(2) = 4 với đạo hàm f'(2) = 10 — đề hỏi đạo hàm. Cũng đừng thay x = 2 vào f trước rồi mới đạo hàm: đạo hàm của một hằng số luôn bằng 0.</p>",
+  "nen": "<ul><li>(xⁿ)' = n·xⁿ⁻¹; đạo hàm của tổng bằng tổng đạo hàm.</li><li>Xấp xỉ tuyến tính: f(x + Δx) ≈ f(x) + f'(x)·Δx.</li></ul>",
+  "canh_bao": ""
+ },
+ "17": {
+  "dap_an": "12",
+  "steps": "<div class=\"st\">Quy tắc chuỗi: f(x) = u², u = 2x + 1</div><div class=\"st\">f'(x) = 2u · u' = 2(2x + 1) · 2</div><div class=\"st\">Tại x = 1: 2 · 3 · 2 = 12</div><div class=\"warn\">⚠ Bẫy: quên nhân đạo hàm trong u' = 2 → 2 · 3 = 6</div><div class=\"note\">Mẹo tính nhanh: khai triển cho chắc: (2x + 1)² = 4x² + 4x + 1 → f'(x) = 8x + 4 → f'(1) = 12. Hai cách ra cùng số là yên tâm.</div>",
+  "fig": "",
+  "giang": "<p>Hàm hợp «bình phương của 2x + 1» cần quy tắc chuỗi: đạo hàm hàm ngoài (2u) nhân đạo hàm hàm trong (2). Tại x = 1, u = 3, nên f'(1) = 2·3·2 = 12.</p><p>Quy tắc chuỗi là nền của lan truyền ngược trong mạng nơ-ron: gradient qua mỗi lớp được nhân với đạo hàm cục bộ của lớp đó. Quên một thừa số ở đây cũng như quên một lớp khi backprop.</p>",
+  "nen": "<ul><li>Quy tắc chuỗi: (f(g(x)))' = f'(g(x)) · g'(x).</li><li>((ax + b)ⁿ)' = n·a·(ax + b)ⁿ⁻¹.</li><li>Backprop = quy tắc chuỗi áp liên tiếp từ loss ngược về từng tham số.</li></ul>",
+  "canh_bao": ""
+ },
+ "18": {
+  "dap_an": "2",
+  "steps": "<div class=\"st\">L'(w) = 2(w − 4) → tại w = 0: L'(0) = −8</div><div class=\"st\">Cập nhật: w ← w − η·L'(w)</div><div class=\"st\">w mới = 0 − 0,25 · (−8) = 0 + 2 = 2</div><div class=\"warn\">⚠ Bẫy: quên dấu trừ trong cập nhật → w = 0 + 0,25·(−8) = −2, đi ngược xa cực tiểu</div><div class=\"note\">Mẹo tính nhanh: với L = (w − a)²: w mới = w − 2η(w − a). η = 0,25 nghĩa là đi nửa quãng tới a: từ 0 tới 4 đi được 2.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q18.svg\" class=\"fig\" alt=\"Parabol (w − 4)², bước gradient descent từ w = 0 tới w = 2\">",
+  "giang": "<p>Gradient descent đi ngược hướng gradient. Tại w = 0, đạo hàm −8 (âm) cho biết loss giảm khi w tăng, nên bước cập nhật −η·L' = +2 đẩy w lên 2, gần cực tiểu w = 4 hơn.</p><p>Với hàm bậc hai này, mỗi bước nhân khoảng cách tới cực tiểu với (1 − 2η) = 0,5. Nếu η = 0,5 thì nhảy thẳng tới 4 trong một bước; η &gt; 1 thì (1 − 2η) &lt; −1, w dao động ngày càng xa — biểu hiện learning rate quá lớn.</p>",
+  "nen": "<ul><li>Cập nhật: w ← w − η·∇L(w).</li><li>L = (w − a)²: khoảng cách tới a nhân (1 − 2η) mỗi bước; hội tụ khi 0 &lt; η &lt; 1.</li><li>Learning rate quá nhỏ: hội tụ chậm; quá lớn: dao động hoặc phân kỳ.</li></ul>",
+  "canh_bao": ""
+ },
+ "19": {
+  "dap_an": "0.25",
+  "steps": "<div class=\"st\">σ'(z) = σ(z)·(1 − σ(z))</div><div class=\"st\">σ(0) = 1/(1 + e⁰) = 1/2</div><div class=\"st\">σ'(0) = 0,5 · 0,5 = 0,25</div><div class=\"warn\">⚠ Bẫy: trả lời σ(0) = 0,5 — đó là giá trị hàm, không phải đạo hàm</div><div class=\"note\">Mẹo tính nhanh: nhớ σ' = p(1 − p) như phương sai Bernoulli; lớn nhất 0,25 khi p = 0,5, đúng tại z = 0.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q19.svg\" class=\"fig\" alt=\"Parabol p(1 − p) với đỉnh 0,25 tại p = 0,5\">",
+  "giang": "<p>Đạo hàm sigmoid viết được qua chính giá trị sigmoid: σ' = σ(1 − σ). Tại z = 0, σ = 0,5 nên σ' = 0,25. Đây cũng là giá trị lớn nhất, vì p(1 − p) là parabol đạt đỉnh tại p = 0,5.</p><p>Do σ' ≤ 0,25, mỗi lớp sigmoid làm gradient co ít nhất 4 lần khi lan ngược — nguyên nhân của tiêu biến gradient trong mạng sâu dùng sigmoid.</p>",
+  "nen": "<ul><li>σ(z) = 1/(1 + e⁻ᶻ), σ(0) = 0,5, σ(−z) = 1 − σ(z).</li><li>σ' = σ(1 − σ) ≤ 1/4; tanh' = 1 − tanh² ≤ 1.</li></ul>",
+  "canh_bao": ""
+ },
+ "20": {
+  "dap_an": "0.5",
+  "steps": "<div class=\"st\">softmax(zᵢ) = e^zᵢ / Σ e^zⱼ</div><div class=\"st\">e^(ln 2) = 2, e^(ln 3) = 3, e^(ln 5) = 5</div><div class=\"st\">Tổng = 10 → lớp ba = 5/10 = 0,5</div><div class=\"warn\">⚠ Bẫy: chia trên logit: ln 5 / (ln 2 + ln 3 + ln 5) = ln 5 / ln 30 ≈ 0,47</div><div class=\"note\">Mẹo tính nhanh: logit dạng ln a thì softmax chỉ là «chuẩn hoá a»: a / Σa.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q20.svg\" class=\"fig\" alt=\"Thanh chia 10 phần: 2, 3, 5 ứng với ba lớp\">",
+  "giang": "<p>Softmax tính e^z cho từng logit rồi chia cho tổng. Vì e^(ln a) = a, ba logit ln 2, ln 3, ln 5 cho ba số 2, 3, 5, tổng 10, nên xác suất lần lượt 0,2; 0,3; 0,5.</p><p>Cộng cùng một hằng số vào mọi logit không đổi kết quả softmax — vì vậy khi lập trình người ta trừ logit lớn nhất trước khi tính e^z để tránh tràn số.</p>",
+  "nen": "<ul><li>softmax(z)ᵢ = e^zᵢ / Σⱼ e^zⱼ; tổng các xác suất = 1.</li><li>softmax(z + c) = softmax(z) với mọi hằng số c.</li><li>Tỉ số xác suất hai lớp = e^(zᵢ − zⱼ).</li></ul>",
+  "canh_bao": ""
+ },
+ "21": {
+  "dap_an": "0.3",
+  "steps": "<div class=\"st\">P(A | B) = P(A ∩ B) / P(B)</div><div class=\"st\">= 0,12 / 0,4</div><div class=\"st\">= 12/40 = 3/10 = 0,3</div><div class=\"warn\">⚠ Bẫy: nhân 0,12 × 0,4 hoặc chia ngược 0,4/0,12</div><div class=\"note\">Mẹo tính nhanh: nhân cả tử và mẫu với 100: 12/40 = 3/10.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q21.svg\" class=\"fig\" alt=\"Hình chữ nhật không gian mẫu, khối B chiếm 0,4, phần A ∩ B chiếm 0,12\">",
+  "giang": "<p>Biết B đã xảy ra, không gian mẫu thu hẹp lại còn B. Xác suất có điều kiện là tỉ lệ phần A ∩ B trong B: 0,12 trên 0,4, tức 30%.</p><p>P(A | B) nói chung khác P(B | A); muốn tính P(B | A) cần thêm P(A). Nhầm hai chiều này là gốc của nhiều lập luận sai, kể cả trong bài Bayes (câu 24).</p>",
+  "nen": "<ul><li>P(A | B) = P(A ∩ B)/P(B), với P(B) &gt; 0.</li><li>Quy tắc nhân: P(A ∩ B) = P(B)·P(A | B).</li><li>A, B độc lập ⇔ P(A | B) = P(A).</li></ul>",
+  "canh_bao": ""
+ },
+ "22": {
+  "dap_an": "0.7",
+  "steps": "<div class=\"st\">P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</div><div class=\"st\">= 0,5 + 0,4 − 0,2</div><div class=\"st\">= 0,7</div><div class=\"warn\">⚠ Bẫy: cộng thẳng 0,5 + 0,4 = 0,9 — phần chung bị đếm hai lần</div><div class=\"note\">Mẹo tính nhanh: chia vùng: chỉ A 0,3; chung 0,2; chỉ B 0,2 → cộng 0,7.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q22.svg\" class=\"fig\" alt=\"Biểu đồ Venn: chỉ A 0,3, giao 0,2, chỉ B 0,2\">",
+  "giang": "<p>Cộng P(A) và P(B) thì phần giao bị tính hai lần, nên phải trừ đi một lần. Kết quả 0,7 nghĩa là còn 0,3 xác suất không xảy ra A cũng không xảy ra B.</p><p>Kiểm nhanh tính hợp lý: P(A ∪ B) phải nằm giữa max(P(A), P(B)) = 0,5 và P(A) + P(B) = 0,9.</p>",
+  "nen": "<ul><li>Bao hàm – loại trừ: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).</li><li>Ba biến cố: cộng ba, trừ ba giao đôi, cộng lại giao ba.</li><li>Xung khắc (A ∩ B = ∅) thì cộng thẳng.</li></ul>",
+  "canh_bao": ""
+ },
+ "23": {
+  "dap_an": "0.651",
+  "steps": "<div class=\"st\">«Ít nhất một lỗi» = 1 − P(không lần nào lỗi)</div><div class=\"st\">P(không lỗi cả 10 lần) = 0,9¹⁰ (độc lập)</div><div class=\"st\">0,9² = 0,81 → 0,9⁴ = 0,81² ≈ 0,6561 → 0,9⁵ ≈ 0,5905</div><div class=\"st\">0,9¹⁰ = 0,5905² ≈ 0,3487 → 1 − 0,3487 ≈ 0,651</div><div class=\"warn\">⚠ Bẫy: cộng 10 × 0,1 = 1 (ra xác suất 100%), hoặc dùng xấp xỉ 1 − e⁻¹ ≈ 0,632 — lệch 0,019, vượt sai số cho phép</div><div class=\"note\">Mẹo tính nhanh: bình phương liên tiếp: 0,9 → 0,81 → 0,656 → (nhân 0,9) 0,590 → bình phương 0,349. Chỉ cần 4 phép nhân, giữ 4 chữ số.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q23.svg\" class=\"fig\" alt=\"Đường 1 − 0,9ⁿ và xấp xỉ mũ, điểm n = 10 bằng 0,651\">",
+  "giang": "<p>Biến cố «ít nhất một» gồm rất nhiều trường hợp, nhưng phần bù của nó chỉ có một: cả 10 lần đều thành công, xác suất 0,9¹⁰ ≈ 0,349. Vậy xác suất có ít nhất một lỗi là 0,651.</p><p>Xấp xỉ 1 − e^(−np) chỉ tốt khi p rất nhỏ; với p = 0,1 nó cho 0,632 và lệch khỏi đáp số. Với độ tin cậy API, kết quả nói rằng gọi 10 lần thì gần hai phần ba khả năng gặp lỗi — lý do cần cơ chế thử lại (retry).</p>",
+  "nen": "<ul><li>P(ít nhất một) = 1 − (1 − p)ⁿ với n lần độc lập.</li><li>Bảng nhẩm: 0,9⁵ ≈ 0,590; 0,9¹⁰ ≈ 0,349; 0,95¹⁰ ≈ 0,599; 0,99¹⁰⁰ ≈ 0,366.</li><li>ln(1 − p) ≈ −p − p²/2 cho xấp xỉ chính xác hơn −p.</li></ul>",
+  "canh_bao": ""
+ },
+ "24": {
+  "dap_an": "0.296",
+  "steps": "<div class=\"st\">Hình dung 10.000 người: 500 bệnh, 9.500 khoẻ</div><div class=\"st\">Bệnh và dương tính: 80% × 500 = 400</div><div class=\"st\">Khoẻ nhưng dương tính nhầm: 10% × 9.500 = 950</div><div class=\"st\">P(bệnh | +) = 400 / (400 + 950) = 400/1.350 = 8/27 ≈ 0,296</div><div class=\"warn\">⚠ Bẫy: trả lời 0,8 — đó là độ nhạy P(+ | bệnh), không phải P(bệnh | +)</div><div class=\"note\">Mẹo tính nhanh: rút gọn 400/1.350 = 8/27; 27 × 0,3 = 8,1 nên 8/27 hơi dưới 0,3: 0,3 − 0,1/27 ≈ 0,3 − 0,0037 = 0,296.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q24.svg\" class=\"fig\" alt=\"Cây tần suất 10.000 người: 400 dương tính thật, 950 dương tính nhầm\">",
+  "giang": "<p>Đây là bài Bayes kinh điển. Đổi xác suất thành số người giúp thấy rõ: số người khoẻ gấp 19 lần số người bệnh, nên dù chỉ 10% người khoẻ bị báo nhầm, con số 950 vẫn lớn hơn hẳn 400 ca dương tính thật. Trong số người dương tính, chỉ khoảng 29,6% thật sự mắc bệnh.</p><p>Đáp số 0,8 lẫn lộn hai chiều điều kiện. Khi bệnh hiếm, giá trị dự đoán dương tính (precision) thấp ngay cả với xét nghiệm khá tốt — cùng hiện tượng với bộ phân loại gian lận trên dữ liệu mất cân bằng.</p>",
+  "nen": "<ul><li>Bayes: P(B | +) = P(+ | B)P(B) / [P(+ | B)P(B) + P(+ | ¬B)P(¬B)].</li><li>Độ nhạy = recall; P(bệnh | +) = precision (PPV).</li><li>Tỉ lệ nền càng thấp, PPV càng thấp với cùng độ nhạy và tỉ lệ báo nhầm.</li></ul>",
+  "canh_bao": ""
+ },
+ "25": {
+  "dap_an": "0.7",
+  "steps": "<div class=\"st\">E[X] = Σ x · P(X = x)</div><div class=\"st\">= 0·0,5 + 1·0,3 + 2·0,2</div><div class=\"st\">= 0 + 0,3 + 0,4 = 0,7</div><div class=\"warn\">⚠ Bẫy: lấy trung bình các giá trị (0 + 1 + 2)/3 = 1 — bỏ qua xác suất</div><div class=\"note\">Mẹo tính nhanh: bỏ ngay hạng x = 0 (đóng góp 0), chỉ cộng 0,3 + 0,4.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q25.svg\" class=\"fig\" alt=\"Biểu đồ phân phối 0,5; 0,3; 0,2 với đường kỳ vọng 0,7\">",
+  "giang": "<p>Kỳ vọng là trung bình có trọng số của các giá trị, trọng số là xác suất. Giá trị 0 có xác suất lớn nhất nên kéo kỳ vọng xuống 0,7, dưới giá trị giữa là 1.</p><p>Hình dung biểu đồ xác suất như các quả nặng trên thanh: E[X] là điểm đặt ngón tay để thanh thăng bằng.</p>",
+  "nen": "<ul><li>E[X] = Σ xᵢpᵢ; E[aX + b] = aE[X] + b.</li><li>Kỳ vọng không nhất thiết là giá trị X nhận được (0,7 không phải 0, 1 hay 2).</li></ul>",
+  "canh_bao": ""
+ },
+ "26": {
+  "dap_an": "0.61",
+  "steps": "<div class=\"st\">Var(X) = E[X²] − (E[X])²</div><div class=\"st\">E[X²] = 0²·0,5 + 1²·0,3 + 2²·0,2 = 0 + 0,3 + 0,8 = 1,1</div><div class=\"st\">E[X] = 0,7 → (E[X])² = 0,49</div><div class=\"st\">Var(X) = 1,1 − 0,49 = 0,61</div><div class=\"warn\">⚠ Bẫy: lấy E[X²] − E[X] = 1,1 − 0,7 = 0,4 — quên bình phương kỳ vọng</div><div class=\"note\">Mẹo tính nhanh: lập bảng một cột x²·p cạnh cột x·p; cả hai câu 25–26 chỉ cần một bảng.</div>",
+  "fig": "<table class=\"tb\"><tr><th>x</th><th>p</th><th>x·p</th><th>x²</th><th>x²·p</th></tr><tr><td>0</td><td>0,5</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>0,3</td><td>0,3</td><td>1</td><td>0,3</td></tr><tr><td>2</td><td>0,2</td><td>0,4</td><td>4</td><td>0,8</td></tr><tr><td><b>Σ</b></td><td>1</td><td class=\"ok\">E[X] = 0,7</td><td></td><td class=\"ok\">E[X²] = 1,1</td></tr></table><p class=\"cap\">Var(X) = 1,1 − 0,7² = 1,1 − 0,49 = 0,61</p>",
+  "giang": "<p>Phương sai đo độ phân tán quanh kỳ vọng. Công thức rút gọn «trung bình của bình phương trừ bình phương của trung bình» tránh phải tính từng (x − 0,7)². Kiểm theo định nghĩa: 0,5·0,49 + 0,3·0,09 + 0,2·1,69 = 0,245 + 0,027 + 0,338 = 0,61.</p><p>Phương sai luôn ≥ 0; nếu ra số âm chắc chắn đã tính E[X²] sai hoặc quên bình phương.</p>",
+  "nen": "<ul><li>Var(X) = E[(X − μ)²] = E[X²] − μ².</li><li>Var(aX + b) = a²·Var(X); độ lệch chuẩn = √Var = √0,61 ≈ 0,78.</li></ul>",
+  "canh_bao": ""
+ },
+ "27": {
+  "dap_an": "0.135",
+  "steps": "<div class=\"st\">Poisson: P(X = k) = e^(−λ) λᵏ / k!</div><div class=\"st\">k = 0: P(0) = e^(−λ) = e⁻²</div><div class=\"st\">e² ≈ 7,389 → e⁻² ≈ 1/7,389 ≈ 0,135</div><div class=\"warn\">⚠ Bẫy: dùng 1 − e⁻² ≈ 0,865 (đó là «ít nhất một lỗi»), hoặc nhầm λ là xác suất</div><div class=\"note\">Mẹo tính nhanh: thuộc e ≈ 2,718, e² ≈ 7,39, e⁻¹ ≈ 0,368, e⁻² ≈ 0,135, e⁻³ ≈ 0,050. Không thuộc thì 1/7,4: 7,4 × 0,135 ≈ 1,0.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q27.svg\" class=\"fig\" alt=\"Phân phối Poisson λ = 2, cột k = 0 bằng 0,135\">",
+  "giang": "<p>Phân phối Poisson mô tả số sự kiện hiếm xảy ra độc lập trong một khoảng thời gian, với trung bình λ. Xác suất không có sự kiện nào là e^(−λ) = e⁻² ≈ 0,135, khoảng 13,5% số giờ hoàn toàn không có lỗi.</p><p>λ phải khớp với độ dài khoảng đang hỏi: nếu hỏi 30 phút thì λ = 1 và đáp số là e⁻¹ ≈ 0,368.</p>",
+  "nen": "<ul><li>Poisson(λ): kỳ vọng = phương sai = λ; P(0) = e^(−λ).</li><li>P(1) = λe^(−λ) = 2e⁻² ≈ 0,271 — với λ = 2, P(1) = P(2).</li><li>Đổi khoảng thời gian thì nhân λ theo tỉ lệ.</li></ul>",
+  "canh_bao": ""
+ },
+ "28": {
+  "dap_an": "5.5",
+  "steps": "<div class=\"st\">Sắp xếp tăng dần: 1, 3, 4, 7, 8, 9</div><div class=\"st\">n = 6 (chẵn) → trung vị là trung bình hai số ở vị trí 3 và 4</div><div class=\"st\">(4 + 7)/2 = 5,5</div><div class=\"warn\">⚠ Bẫy: không sắp xếp, lấy hai số giữa của dãy gốc (1 và 9) → 5; hoặc chọn một số giữa 4 hay 7</div><div class=\"note\">Mẹo tính nhanh: gạch dần từ hai đầu (số nhỏ nhất và lớn nhất) tới khi còn một hoặc hai số.</div>",
+  "fig": "",
+  "giang": "<p>Trung vị là giá trị chia đôi dãy đã sắp xếp. Với số phần tử chẵn không có một phần tử chính giữa, nên lấy trung bình hai phần tử giữa: (4 + 7)/2 = 5,5. Trung bình cộng của dãy là 32/6 ≈ 5,33, gần trung vị vì dãy khá cân.</p><p>Trung vị ít nhạy với giá trị ngoại lai: thay 9 bằng 900 thì trung bình tăng vọt nhưng trung vị vẫn 5,5 — lý do báo cáo lương hay thời gian phản hồi thường dùng trung vị.</p>",
+  "nen": "<ul><li>n lẻ: trung vị là phần tử thứ (n + 1)/2; n chẵn: trung bình phần tử thứ n/2 và n/2 + 1.</li><li>Trung vị = phân vị 50% (P50); P95, P99 dùng nhiều khi đo độ trễ hệ thống.</li></ul>",
+  "canh_bao": ""
+ },
+ "29": {
+  "dap_an": "0.02",
+  "steps": "<div class=\"st\">SE của tỉ lệ = √(p(1 − p)/n)</div><div class=\"st\">p(1 − p) = 0,2 × 0,8 = 0,16</div><div class=\"st\">SE = √(0,16/400) = 0,4/20 = 0,02</div><div class=\"warn\">⚠ Bẫy: quên căn: 0,16/400 = 0,0004; hoặc chia cho n mà không nhân p(1 − p)</div><div class=\"note\">Mẹo tính nhanh: tách căn tử và mẫu: √0,16 = 0,4 và √400 = 20 — cả hai đều là số chính phương.</div>",
+  "fig": "",
+  "giang": "<p>Tỉ lệ mẫu p̂ dao động từ mẫu này sang mẫu khác; sai số chuẩn đo độ dao động đó. Với p̂ = 0,2 và n = 400, SE = 0,02, tức 2 điểm phần trăm.</p><p>p(1 − p) lớn nhất khi p = 0,5 (bằng 0,25), nên với cùng n, SE của tỉ lệ không vượt quá 0,5/√n — dùng để ước lượng cỡ mẫu khi chưa biết p.</p>",
+  "nen": "<ul><li>SE(p̂) = √(p̂(1 − p̂)/n); SE(x̄) = s/√n.</li><li>Muốn SE giảm một nửa cần n gấp 4.</li><li>Trường hợp xấu nhất p = 0,5: SE ≤ 0,5/√n.</li></ul>",
+  "canh_bao": ""
+ },
+ "30": {
+  "dap_an": "0.239",
+  "steps": "<div class=\"st\">KTC 95%: p̂ ± 1,96 · SE</div><div class=\"st\">1,96 × 0,02 = 0,0392</div><div class=\"st\">Cận trên = 0,2 + 0,0392 = 0,2392 ≈ 0,239</div><div class=\"warn\">⚠ Bẫy: dùng z = 1,645 (mức 90% hai phía) → 0,233; hoặc cộng SE thay vì 1,96·SE → 0,22</div><div class=\"note\">Mẹo tính nhanh: 1,96 × 0,02 = 2 × 0,02 − 0,04 × 0,02 = 0,04 − 0,0008 = 0,0392. Làm tròn z ≈ 2 cho 0,240 — vẫn trong sai số cho phép, nhưng ghi 0,239 là chính xác.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q30.svg\" class=\"fig\" alt=\"Đường chuẩn quanh 0,2 với cận dưới 0,1608 và cận trên 0,2392\">",
+  "giang": "<p>Khoảng tin cậy 95% cho tỉ lệ (xấp xỉ chuẩn) là p̂ ± 1,96·SE = 0,2 ± 0,0392, tức từ khoảng 0,161 tới 0,239. Diễn giải: nếu lặp lại cách lấy mẫu và dựng khoảng này nhiều lần, khoảng 95% số khoảng sẽ chứa tỉ lệ thật.</p><p>Biên sai số 0,039 tương đương ±3,9 điểm %; muốn hẹp còn ±2 điểm % thì phải tăng mẫu khoảng 4 lần.</p>",
+  "nen": "<ul><li>KTC 95% ≈ ước lượng ± 1,96·SE; 90% dùng 1,645; 99% dùng 2,576.</li><li>Biên sai số (margin of error) = z·SE, tỉ lệ nghịch với √n.</li></ul>",
+  "canh_bao": ""
+ },
+ "31": {
+  "dap_an": "7600",
+  "steps": "<div class=\"st\">n ≈ 16·p(1 − p)/δ², với p = 0,05, δ = 0,01</div><div class=\"st\">p(1 − p) = 0,05 × 0,95 = 0,0475 → × 16 = 0,76</div><div class=\"st\">δ² = 0,01² = 0,0001</div><div class=\"st\">n ≈ 0,76/0,0001 = 7.600 người mỗi nhóm</div><div class=\"warn\">⚠ Bẫy: dùng δ = 1 (số %) thay vì 0,01, ra 0,76 người; hoặc dùng δ thay δ² → 76</div><div class=\"note\">Mẹo tính nhanh: chia cho 0,0001 là nhân 10.000; 16 × 0,0475: 16 × 0,05 = 0,8 rồi trừ 16 × 0,0025 = 0,04 → 0,76.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q31.svg\" class=\"fig\" alt=\"Đường cỡ mẫu theo δ, δ = 1 điểm % ứng với 7.600 người mỗi nhóm\">",
+  "giang": "<p>Quy tắc «16·p(1 − p)/δ²» là xấp xỉ quen thuộc cho A/B test hai phía, α = 5%, power 80%. Hệ số 16 đến từ 2·(1,96 + 0,84)² ≈ 15,7; tính đúng với 15,7 ra khoảng 7.460 — đề đã chỉ định dùng hệ số 16 nên đáp số là 7.600.</p><p>δ nằm ở mẫu số dưới dạng bình phương: muốn phát hiện mức tăng nhỏ gấp đôi thì cần gấp bốn lần người. Vì thế phát hiện thay đổi 1 điểm % trên tỉ lệ nền 5% đòi hỏi hàng nghìn người mỗi nhóm.</p>",
+  "nen": "<ul><li>n mỗi nhóm ≈ 2(z₁₋α/₂ + z₁₋β)²·p(1 − p)/δ² ≈ 16·p(1 − p)/δ² (α = 5%, power 80%).</li><li>Power 90% thay 16 bằng ≈ 21.</li><li>δ phải là chênh lệch tuyệt đối, cùng đơn vị với p (0,01 chứ không phải 1).</li></ul>",
+  "canh_bao": ""
+ },
+ "32": {
+  "dap_an": "0.537",
+  "steps": "<div class=\"st\">Mỗi kiểm định: P(không báo nhầm) = 0,95; 15 kiểm định độc lập</div><div class=\"st\">P(không báo nhầm cả 15) = 0,95¹⁵</div><div class=\"st\">0,95² = 0,9025 → 0,95⁴ ≈ 0,8145 → 0,95⁸ ≈ 0,6634</div><div class=\"st\">0,95¹⁵ = 0,95⁸ · 0,95⁴ · 0,95² · 0,95 ≈ 0,6634 · 0,8145 · 0,9025 · 0,95 ≈ 0,463</div><div class=\"st\">P(ít nhất một «có ý nghĩa») = 1 − 0,463 ≈ 0,537</div><div class=\"warn\">⚠ Bẫy: nhân 15 × 0,05 = 0,75 — cộng xác suất chỉ đúng khi rất nhỏ; xấp xỉ 1 − e^(−0,75) ≈ 0,528 cũng lệch quá sai số</div><div class=\"note\">Mẹo tính nhanh: dùng logarit: ln 0,95 ≈ −0,05 − 0,05²/2 = −0,05125 → × 15 ≈ −0,769; e^(−0,769) ≈ e^(−0,7) · e^(−0,07) ≈ 0,497 × 0,932 ≈ 0,463.</div>",
+  "fig": "<img src=\"fig/luyen-nhanh__1-toan-tinh-tay/q32.svg\" class=\"fig\" alt=\"Đường 1 − 0,95ᵐ so với Bonferroni, m = 15 ứng với 0,537\">",
+  "giang": "<p>Đây là bài toán so sánh bội (multiple comparisons). Khi không có tác động thật, mỗi phép kiểm ở mức 0,05 có 5% khả năng báo nhầm; kiểm 15 chỉ số thì xác suất có ít nhất một báo nhầm lên tới khoảng 54%. Một «chỉ số có ý nghĩa» tìm được theo cách này gần như không có giá trị bằng chứng.</p><p>Cách xử lý: hiệu chỉnh Bonferroni (kiểm mỗi chỉ số ở mức 0,05/15 ≈ 0,0033) đưa xác suất báo nhầm chung về ≤ 0,05, hoặc chọn trước một chỉ số chính cho thí nghiệm.</p>",
+  "nen": "<ul><li>FWER = 1 − (1 − α)ᵐ với m kiểm định độc lập.</li><li>Bonferroni: dùng α/m cho mỗi kiểm định → FWER ≤ α.</li><li>Benjamini–Hochberg kiểm soát FDR, ít bảo thủ hơn khi m lớn.</li></ul>",
+  "canh_bao": ""
+ }
+}

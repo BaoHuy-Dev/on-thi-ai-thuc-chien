@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="244.8pt" viewBox="0 0 432 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:40:49.038053</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 432 244.8 
+L 432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 164.58 198.64 
+C 183.89872 198.64 202.428796 190.964591 216.089193 177.304193 
+C 229.749591 163.643796 237.425 145.11372 237.425 125.795 
+C 237.425 106.47628 229.749591 87.946204 216.089193 74.285807 
+C 202.428796 60.625409 183.89872 52.95 164.58 52.95 
+C 145.26128 52.95 126.731204 60.625409 113.070807 74.285807 
+C 99.410409 87.946204 91.735 106.47628 91.735 125.795 
+C 91.735 145.11372 99.410409 163.643796 113.070807 177.304193 
+C 126.731204 190.964591 145.26128 198.64 164.58 198.64 
+z
+" clip-path="url(#pb79e0bfd5f)" style="fill: #1f6feb; opacity: 0.18; stroke: #1f6feb; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 258.85 190.07 
+C 275.895929 190.07 292.245996 183.297581 304.299288 171.244288 
+C 316.352581 159.190996 323.125 142.840929 323.125 125.795 
+C 323.125 108.749071 316.352581 92.399004 304.299288 80.345712 
+C 292.245996 68.292419 275.895929 61.52 258.85 61.52 
+C 241.804071 61.52 225.454004 68.292419 213.400712 80.345712 
+C 201.347419 92.399004 194.575 108.749071 194.575 125.795 
+C 194.575 142.840929 201.347419 159.190996 213.400712 171.244288 
+C 225.454004 183.297581 241.804071 190.07 258.85 190.07 
+z
+" clip-path="url(#pb79e0bfd5f)" style="fill: #bc4c00; opacity: 0.18; stroke: #bc4c00; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(122.546016 122.98334)">chỉ A</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(127.4625 134.751406)">0,3</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #8250df" transform="translate(200.284531 122.757646)">A ∩ B</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #8250df" transform="translate(206.735 134.525713)">0,2</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(279.342969 122.98334)">chỉ B</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(283.865 134.751406)">0,2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="138.87" y="42.2375" transform="rotate(-0 138.87 42.2375)">P(A) = 0,5</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #bc4c00" x="284.56" y="50.8075" transform="rotate(-0 284.56 50.8075)">P(B) = 0,4</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="211.715" y="220.065" transform="rotate(-0 211.715 220.065)">A ∪ B = 0,3 + 0,2 + 0,2 = 0,7</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="216" y="21.24" transform="rotate(-0 216 21.24)">Cộng hai hình tròn thì phần giữa bị đếm hai lần</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb79e0bfd5f">
+   <rect x="53.17" y="27.24" width="325.66" height="205.68"/>
+  </clipPath>
+ </defs>
+</svg>
