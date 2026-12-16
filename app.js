@@ -256,7 +256,7 @@ function renderQ() {
       return `<label class="opt ${c}"><input type="radio" name="o" value="${esc(o.key)}" ${v === o.key ? 'checked' : ''} ${done ? 'disabled' : ''}><span class="k">${esc(o.key)}.</span><span>${mdi(o.text)}</span></label>`;
     }).join('') + '</div>';
   } else if (q.type === 'numeric') {
-    h += `<div class="inp"><input id="val" inputmode="decimal" placeholder="Nhập số (dùng dấu phẩy hoặc chấm cho phần thập phân)" value="${esc(v ?? '')}" ${done ? 'disabled' : ''}>${q.unit ? `<div class="unit">Đơn vị: ${esc(q.unit)}</div>` : ''}</div>`;
+    h += `<div class="inp"><input id="val" inputmode="decimal" placeholder="Nhập số, ví dụ 0,25" value="${esc(v ?? '')}" ${done ? 'disabled' : ''}>${q.unit ? `<div class="unit">Đơn vị: ${esc(q.unit)}</div>` : ''}</div>`;
   } else if (q.type === 'output') {
     h += `<div class="inp"><textarea id="val" style="min-height:70px" placeholder="Ghi đúng như Python in ra" ${done ? 'disabled' : ''}>${esc(v ?? '')}</textarea></div>`;
   } else {
