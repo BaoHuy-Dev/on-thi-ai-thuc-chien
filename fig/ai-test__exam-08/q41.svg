@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="489.6pt" height="230.4pt" viewBox="0 0 489.6 230.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:35:52.744099</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.4 
+L 489.6 230.4 
+L 489.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.5136 146.97 
+L 105.048 146.97 
+Q 112.0356 146.97 112.0356 140.478545 
+L 112.0356 105.857455 
+Q 112.0356 99.366 105.048 99.366 
+L 30.5136 99.366 
+Q 23.526 99.366 23.526 105.857455 
+L 23.526 140.478545 
+Q 23.526 146.97 30.5136 146.97 
+z
+" clip-path="url(#pf7fbf91943)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 151.632 146.97 
+L 235.4832 146.97 
+Q 242.4708 146.97 242.4708 140.478545 
+L 242.4708 105.857455 
+Q 242.4708 99.366 235.4832 99.366 
+L 151.632 99.366 
+Q 144.6444 99.366 144.6444 105.857455 
+L 144.6444 140.478545 
+Q 144.6444 146.97 151.632 146.97 
+z
+" clip-path="url(#pf7fbf91943)" style="fill: #ffffff; stroke: #1f6feb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 314.676 88.546909 
+L 445.1112 88.546909 
+Q 452.0988 88.546909 452.0988 82.055455 
+L 452.0988 51.762 
+Q 452.0988 45.270545 445.1112 45.270545 
+L 314.676 45.270545 
+Q 307.6884 45.270545 307.6884 51.762 
+L 307.6884 82.055455 
+Q 307.6884 88.546909 314.676 88.546909 
+z
+" clip-path="url(#pf7fbf91943)" style="fill: #ffffff; stroke: #1a7f37; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 310.0176 196.737818 
+L 449.7696 196.737818 
+Q 456.7572 196.737818 456.7572 190.246364 
+L 456.7572 159.952909 
+Q 456.7572 153.461455 449.7696 153.461455 
+L 310.0176 153.461455 
+Q 303.03 153.461455 303.03 159.952909 
+L 303.03 190.246364 
+Q 303.03 196.737818 310.0176 196.737818 
+z
+" clip-path="url(#pf7fbf91943)" style="fill: #ffffff; stroke: #bc4c00; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'" transform="translate(50.117831 120.373708)">Yêu cầu</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'" transform="translate(45.763613 132.037731)">rủi ro cao</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(178.658264 120.051223)">Model</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(161.301272 131.587277)">+ độ tin cậy p</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #1a7f37" transform="translate(350.847975 63.532936)">p ≥ ngưỡng:</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #1a7f37" transform="translate(343.858092 75.458024)">tự xử lý (có log)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(350.852897 171.618845)">p &lt; ngưỡng:</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(314.45153 183.753933)">người duyệt / luồng an toàn</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 111.703507 123.168 
+Q 128.337541 123.168 143.51813 123.168 
+" style="fill: none; stroke: #6e7781; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 139.11813 120.968 
+L 143.51813 123.168 
+L 139.11813 125.368 
+z
+" style="fill: #6e7781; stroke: #6e7781; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 241.885941 109.212799 
+Q 275.076422 90.712499 306.997358 72.91984 
+" style="fill: none; stroke: #1a7f37; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 302.082957 73.140436 
+L 306.997358 72.91984 
+L 304.225194 76.983718 
+z
+" style="fill: #1a7f37; stroke: #1a7f37; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 241.904991 137.087014 
+Q 272.747129 153.459718 302.305498 169.150927 
+" style="fill: none; stroke: #bc4c00; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 299.450696 165.144669 
+L 302.305498 169.150927 
+L 297.38761 169.031014 
+z
+" style="fill: #bc4c00; stroke: #bc4c00; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="244.8" y="216.212182" transform="rotate(-0 244.8 216.212182)">Tăng temperature chỉ làm câu trả lời ngẫu nhiên hơn, không làm model chắc hơn</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="244.8" y="21.96" transform="rotate(-0 244.8 21.96)">Không chắc thì chuyển người — fallback theo ngưỡng</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf7fbf91943">
+   <rect x="11.88" y="27.96" width="465.84" height="190.416"/>
+  </clipPath>
+ </defs>
+</svg>

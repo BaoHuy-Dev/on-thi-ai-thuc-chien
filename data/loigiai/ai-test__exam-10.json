@@ -1,0 +1,482 @@
+{
+ "1": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Mức giảm = 180 − 144 = 36</div><div class=\"st\">Tỉ lệ giảm = 36 / 180 (giá GỐC) = 0,2 = 20%</div><div class=\"warn\">⚠ Bẫy: chia cho giá mới: 36 / 144 = 25% — trùng đúng phương án D</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q01.svg\" class=\"fig\" alt=\"Thanh 180 chia 5 đoạn 36, đoạn giảm tô đỏ\"><p class=\"cap\">180 = 5 × 36, nên phần giảm 36 đúng bằng 1/5 = 20%.</p>",
+  "giang": "<p>Phần trăm thay đổi luôn lấy giá trị ban đầu làm mẫu số. Giá giảm 36 trên gốc 180, tức 36/180 = 1/5 = 20%. Phương án D (25) là bẫy kinh điển: lấy 36 chia cho giá sau giảm 144. Hai phương án còn lại (10, 15) không ứng với phép tính hợp lý nào.</p><p>Cách nhanh: 144/180 = 0,8, nghĩa là giá mới bằng 80% giá cũ, vậy đã giảm 20%.</p>",
+  "nen": "<ul><li>Tỉ lệ thay đổi = (mới − cũ) / cũ; âm là giảm, dương là tăng.</li><li>Giảm 20% rồi muốn về giá cũ phải tăng 36/144 = 25%, không phải 20% — vì gốc đã nhỏ đi.</li><li>Giảm liên tiếp a% rồi b%: hệ số nhân (1 − a)(1 − b), không cộng phần trăm.</li></ul>",
+  "canh_bao": "<p>Các phương án chỉ ghi số (10, 15, 20, 25) mà không kèm «%». Hiểu là phần trăm thì C (20%) đúng; nếu hiểu là số tiền giảm thì không phương án nào đúng (giảm 36). Giữ đáp án C theo cách hiểu phần trăm.</p>"
+ },
+ "2": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Tổng số phần = 5 + 3 = 8</div><div class=\"st\">Một phần = 112 / 8 = 14 người</div><div class=\"st\">Tester = 3 × 14 = 42; Dev = 5 × 14 = 70 (kiểm: 70 + 42 = 112)</div><div class=\"warn\">⚠ Bẫy: lấy 112 × 3/5 hoặc chia theo 5 — mẫu số phải là TỔNG số phần 8, không phải 5</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q02.svg\" class=\"fig\" alt=\"Thanh 112 chia 8 ô 14, 5 ô Dev, 3 ô Tester\">",
+  "giang": "<p>Tỉ lệ 5 : 3 nghĩa là chia đội thành 8 phần bằng nhau, Dev giữ 5 phần, Tester giữ 3 phần. Mỗi phần 112/8 = 14 người, nên Tester có 3 × 14 = 42. Phương án D (70) là số Dev — đọc nhầm đối tượng; C (56) là một nửa 112, chỉ đúng khi tỉ lệ 1 : 1; A (28) không ứng với phép chia nào trong bài.</p>",
+  "nen": "<ul><li>Tỉ lệ a : b với tổng T: phần của a = T · a/(a + b), phần của b = T · b/(a + b).</li><li>Luôn kiểm bằng cách cộng hai phần lại phải ra tổng, và chia hai phần phải ra đúng tỉ lệ (70/42 = 5/3).</li></ul>",
+  "canh_bao": ""
+ },
+ "3": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Chuyển các hạng tử chứa x sang trái, hằng số sang phải: 3x − 2x = 27 − 14</div><div class=\"st\">x = 13</div><div class=\"st\">Kiểm: 3·13 + 14 = 53 và 2·13 + 27 = 53 ✓</div><div class=\"warn\">⚠ Bẫy: đổi dấu sai khi chuyển vế: 27 + 14 = 41 hoặc 14 − 27 = −13</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q03.svg\" class=\"fig\" alt=\"Hai đường thẳng cắt nhau tại x = 13, y = 53\">",
+  "giang": "<p>Phương trình bậc nhất giải bằng cách gom x về một vế. Hiệu hệ số là 3 − 2 = 1 nên x bằng đúng hiệu hai hằng số: 27 − 14 = 13. Thay ngược lại thấy hai vế cùng bằng 53. Về hình học, nghiệm là hoành độ giao điểm của hai đường thẳng y = 3x + 14 và y = 2x + 27. Các phương án 11, 12, 15 đều làm hai vế lệch nhau (ví dụ x = 12: 50 ≠ 51).</p>",
+  "nen": "<ul><li>ax + b = cx + d ⇒ x = (d − b)/(a − c), với a ≠ c.</li><li>a = c và b ≠ d: hai đường song song, vô nghiệm; a = c và b = d: vô số nghiệm.</li><li>Thói quen tốt trong phòng thi: luôn thay nghiệm vào để kiểm, mất 10 giây.</li></ul>",
+  "canh_bao": ""
+ },
+ "4": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Điểm = Σ (điểm × trọng số)</div><div class=\"st\">= 0,4 × 80 + 0,6 × 90 = 32 + 54 = 86</div><div class=\"st\">Tổng trọng số = 0,4 + 0,6 = 1 nên không phải chia thêm</div><div class=\"warn\">⚠ Bẫy: lấy trung bình cộng thường (80 + 90)/2 = 85 — không có trong phương án, nhưng dễ khiến chọn bừa 84 hoặc 86</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q04.svg\" class=\"fig\" alt=\"Trục số: 80 (40%), 90 (60%), điểm cuối 86\">",
+  "giang": "<p>Trung bình có trọng số cho mỗi bài «tiếng nói» theo trọng số của nó. Bài 2 nặng hơn (60%) nên kết quả nghiêng về 90: 86 nằm giữa 80 và 90 nhưng gần 90 hơn. Nếu đảo trọng số (60% cho bài 1) sẽ ra 84 — chính là phương án B, bẫy khi ghép nhầm điểm với trọng số. Phương án D (88) đòi trọng số bài 2 tới 80%.</p>",
+  "nen": "<ul><li>Trung bình có trọng số = Σ wᵢxᵢ / Σ wᵢ; khi Σ wᵢ = 1 chỉ cần cộng các tích.</li><li>Kết quả luôn nằm giữa giá trị nhỏ nhất và lớn nhất — dùng để loại nhanh phương án vô lý.</li><li>Trong ML: hàm mất mát có trọng số lớp, ensemble có trọng số đều dùng cùng công thức.</li></ul>",
+  "canh_bao": ""
+ },
+ "5": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Lần 1 rút được đỏ: 4/6</div><div class=\"st\">Không hoàn lại → còn 5 bi, trong đó 3 đỏ; lần 2 đỏ: 3/5</div><div class=\"st\">P(Đ, Đ) = 4/6 × 3/5 = 12/30 = 2/5</div><div class=\"st\">Cách tổ hợp: C(4,2)/C(6,2) = 6/15 = 2/5 ✓</div><div class=\"warn\">⚠ Bẫy: B (4/6) chỉ là xác suất lần rút thứ nhất; tính như có hoàn lại ra (4/6)² = 4/9 cũng sai</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q05.svg\" class=\"fig\" alt=\"Cây xác suất hai lần rút, nhánh đỏ-đỏ = 2/5\">",
+  "giang": "<p>Rút không hoàn lại làm các lần rút phụ thuộc nhau: sau khi lấy một bi đỏ, túi chỉ còn 5 bi và 3 đỏ, nên xác suất lần hai là 3/5. Nhân theo nhánh cây được 2/5. Đếm tổ hợp cho cùng kết quả: có C(6,2) = 15 cặp bi, trong đó C(4,2) = 6 cặp toàn đỏ.</p><p>B (4/6) dừng ở bước một; C (3/5) chỉ là xác suất có điều kiện của bước hai; D (2/6) là xác suất rút được xanh ở lần đầu.</p>",
+  "nen": "<ul><li>Không hoàn lại: P(A₁ ∩ A₂) = P(A₁) · P(A₂ | A₁).</li><li>Có hoàn lại: các lần độc lập, P = (4/6)² = 4/9 ≈ 0,444, lớn hơn 2/5 = 0,4.</li><li>Siêu bội: P(k đỏ trong n lần rút) = C(K,k)·C(N−K, n−k) / C(N,n).</li></ul>",
+  "canh_bao": ""
+ },
+ "6": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">P(A | B) = P(A ∩ B) / P(B)</div><div class=\"st\">= 0,20 / 0,50 = 0,4</div><div class=\"warn\">⚠ Bẫy: chọn 0,2 — đó là P(A ∩ B), chưa chia cho P(B)</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q06.svg\" class=\"fig\" alt=\"Hình chữ nhật: vùng B 0,5, trong đó A∩B 0,2\">",
+  "giang": "<p>Biết B đã xảy ra thì «vũ trụ» thu lại còn vùng B (xác suất 0,5). Trong vùng đó, phần A chiếm 0,20, tức 0,20/0,50 = 2/5 = 0,4. Phương án B (0,2) là xác suất giao, chưa chuẩn hoá theo B; C (0,5) là P(B); D (0,6) không có cơ sở.</p>",
+  "nen": "<ul><li>P(A | B) = P(A ∩ B)/P(B), cần P(B) > 0.</li><li>Quy tắc nhân: P(A ∩ B) = P(A | B)·P(B) = P(B | A)·P(A) — gốc của định lý Bayes.</li><li>A, B độc lập khi và chỉ khi P(A | B) = P(A).</li></ul>",
+  "canh_bao": ""
+ },
+ "7": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Dữ liệu đã sắp tăng dần: 10, 11, 12, 14, 18, 19 (n = 6, chẵn)</div><div class=\"st\">Hai giá trị giữa là vị trí 3 và 4: 12 và 14</div><div class=\"st\">Median = (12 + 14)/2 = 13</div><div class=\"warn\">⚠ Bẫy: lấy giá trị thứ 3 (12) hoặc thứ 4 (14) — với n chẵn phải lấy trung bình hai giá trị giữa</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q07.svg\" class=\"fig\" alt=\"Trục số 6 điểm, median 13 nằm giữa 12 và 14, trung bình 14\">",
+  "giang": "<p>Median là giá trị chia dữ liệu đã sắp xếp thành hai nửa bằng nhau. Với 6 giá trị không có phần tử chính giữa, nên lấy trung bình của phần tử thứ 3 và thứ 4: (12 + 14)/2 = 13. B (12) và D (14) là hai giá trị giữa lấy riêng; A (11) sai vị trí.</p><p>Để ý trung bình cộng là 84/6 = 14, lớn hơn median vì hai giá trị 18, 19 kéo lên — dấu hiệu dữ liệu lệch phải.</p>",
+  "nen": "<ul><li>n lẻ: median là phần tử thứ (n + 1)/2; n chẵn: trung bình phần tử thứ n/2 và n/2 + 1.</li><li>Median bền với ngoại lệ; mean bị kéo bởi giá trị cực trị (lương, giá nhà thường báo median).</li><li>Phải SẮP XẾP trước khi lấy vị trí giữa.</li></ul>",
+  "canh_bao": ""
+ },
+ "8": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Quy tắc lũy thừa: (xⁿ)′ = n·xⁿ⁻¹</div><div class=\"st\">Hằng số nhân giữ nguyên: (4x²)′ = 4 · 2x = 8x</div><div class=\"warn\">⚠ Bẫy: quên hạ bậc xuống làm hệ số (giữ 4x) hoặc quên giảm bậc (8x²); 8 là đạo hàm cấp hai</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q08.svg\" class=\"fig\" alt=\"Parabol 4x² với tiếp tuyến tại x = 1 (dốc 8) và x = −0,5 (dốc −4)\">",
+  "giang": "<p>Đạo hàm của 4x² là 4 nhân đạo hàm của x², tức 4 · 2x = 8x. Ý nghĩa hình học: 8x là hệ số góc tiếp tuyến tại điểm có hoành độ x — tại x = 1 tiếp tuyến dốc 8, tại x = −0,5 dốc −4 (đi xuống). D (8) là đạo hàm cấp hai f″(x); B (4x) quên nhân với bậc 2; C (4x²) là chính hàm số.</p>",
+  "nen": "<ul><li>(c·f)′ = c·f′; (f + g)′ = f′ + g′; (xⁿ)′ = n·xⁿ⁻¹.</li><li>Trong gradient descent: w ← w − η·f′(w). Với f = 4w² thì cập nhật là w ← w − 8ηw.</li><li>f′ = 0 tại x = 0 — điểm cực tiểu của parabol.</li></ul>",
+  "canh_bao": ""
+ },
+ "9": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">u · v = u₁v₁ + u₂v₂ + u₃v₃</div><div class=\"st\">= 2·2 + (−1)·0 + 2·3 = 4 + 0 + 6 = 10</div><div class=\"warn\">⚠ Bẫy: bỏ sót dấu âm hoặc cộng nhầm cả tọa độ (2 + 2 + …) thay vì nhân từng cặp</div>",
+  "fig": "<table class=\"tb\"><tr><th>i</th><th>uᵢ</th><th>vᵢ</th><th>uᵢ·vᵢ</th></tr><tr><td>1</td><td>2</td><td>2</td><td>4</td></tr><tr><td>2</td><td>−1</td><td>0</td><td>0</td></tr><tr><td>3</td><td>2</td><td>3</td><td>6</td></tr><tr><td></td><td></td><td>Tổng</td><td class=\"ok\">10</td></tr></table>",
+  "giang": "<p>Tích vô hướng nhân từng cặp tọa độ cùng vị trí rồi cộng lại. Cặp giữa là (−1)·0 = 0 nên không đóng góp; tổng 4 + 6 = 10. Các phương án 8, 11, 13 thường do nhân nhầm cặp hoặc quên một hạng tử (ví dụ chỉ tính 2·2 + 2·3 + 3 = 13).</p><p>Trong AI, tích vô hướng là phép tính lõi: một nơ-ron tính w · x + b, attention tính q · k, độ tương đồng cosine là u · v chia tích độ dài.</p>",
+  "nen": "<ul><li>u · v = Σ uᵢvᵢ = |u|·|v|·cos θ.</li><li>u · v = 0 ⇔ hai vector vuông góc; u · v &lt; 0 ⇒ góc tù.</li><li>NumPy: np.dot(u, v) hoặc u @ v.</li></ul>",
+  "canh_bao": ""
+ },
+ "10": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Hàng 1 · vector: 2·1 + 2·2 = 6</div><div class=\"st\">Hàng 2 · vector: 0·1 + 1·2 = 2</div><div class=\"st\">Kết quả: (6, 2)</div><div class=\"warn\">⚠ Bẫy: nhân theo CỘT thay vì hàng → (2·1 + 0·2, 2·1 + 1·2) = (2, 4)</div>",
+  "fig": "<table class=\"tb\"><tr><th>Hàng</th><th>Phép tính</th><th>Kết quả</th></tr><tr><td>[2, 2]</td><td>2·1 + 2·2</td><td class=\"ok\">6</td></tr><tr><td>[0, 1]</td><td>0·1 + 1·2</td><td class=\"ok\">2</td></tr></table>",
+  "giang": "<p>Mỗi phần tử của kết quả là tích vô hướng của một hàng ma trận với vector. Hàng [2, 2] cho 6, hàng [0, 1] cho 2. Ma trận 2×2 nhân vector 2 chiều ra vector 2 chiều. Phương án B (3, 4) cộng/nhân lẫn lộn, C (2, 6) đảo thứ tự hai phần tử, D (4, 1) không ứng với phép tính nào đúng.</p>",
+  "nen": "<ul><li>(A·x)ᵢ = Σⱼ Aᵢⱼ xⱼ — hàng i của A chấm với x.</li><li>Kích thước: (m×n)·(n) → (m); số cột của A phải bằng độ dài x.</li><li>Cách nhìn khác: A·x = x₁·(cột 1) + x₂·(cột 2) = 1·(2, 0) + 2·(2, 1) = (6, 2).</li></ul>",
+  "canh_bao": ""
+ },
+ "11": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\"><code>df['price'].astype(int)</code> trả về Series kiểu int64 (đã chạy với cột chuỗi '10', '20', '30')</div><div class=\"st\">Gán lại để lưu: <code>df['price'] = df['price'].astype(int)</code></div><div class=\"warn\">⚠ Bẫy: dữ liệu có NaN hoặc chuỗi lạ ('12k') thì astype(int) báo lỗi — khi đó dùng pd.to_numeric(..., errors='coerce')</div>",
+  "fig": "<table class=\"tb\"><tr><th>Lệnh</th><th>Kết quả khi chạy</th></tr><tr><td><code>df['price'].astype(int)</code></td><td class=\"ok\">[10, 20, 30], int64</td></tr><tr><td><code>df['price'].to_int()</code></td><td class=\"bad\">AttributeError</td></tr><tr><td><code>int(df['price'])</code></td><td class=\"bad\">TypeError</td></tr><tr><td><code>df.astype('price', int)</code></td><td class=\"bad\">TypeError: data type 'price' not understood</td></tr></table><p class=\"cap\">Chạy với pandas 3.1.</p>",
+  "giang": "<p>astype là phương thức chuẩn để đổi kiểu một Series hay DataFrame. Ba phương án còn lại đều lỗi khi chạy thật: Series không có hàm to_int (AttributeError); int() của Python chỉ nhận một số đơn, không nhận cả cột (TypeError); còn DataFrame.astype nhận kiểu dữ liệu ở tham số đầu, nên chuỗi 'price' bị hiểu là tên kiểu và báo «data type 'price' not understood».</p><p>Lưu ý astype trả về đối tượng MỚI; quên gán lại thì df vẫn giữ kiểu cũ.</p>",
+  "nen": "<ul><li>Đổi một số cột: df.astype({'price': int, 'qty': 'int32'}).</li><li>Cột có thể thiếu giá trị: dùng kiểu 'Int64' (chữ I hoa) — số nguyên cho phép &lt;NA&gt;.</li><li>pd.to_numeric(s, errors='coerce') biến giá trị không đổi được thành NaN thay vì dừng chương trình.</li></ul>",
+  "canh_bao": ""
+ },
+ "12": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">a.keys() trả về view các khoá: dict_keys(['u1', 'u2'])</div><div class=\"st\">list(...) đổi thành list → in ['u1', 'u2']</div><div class=\"warn\">⚠ Bẫy: nhầm keys() với values() ([2, 5]) hoặc items() ([('u1', 2), ('u2', 5)])</div>",
+  "fig": "",
+  "giang": "<p>Dict có ba view hay dùng: keys() cho khoá, values() cho giá trị, items() cho cặp (khoá, giá trị). Đề gọi keys() nên kết quả là danh sách khoá. A là kết quả của values(), C gần với items() (nhưng in thật có khoảng trắng sau dấu phẩy). Không có lỗi gì nên D sai. Từ Python 3.7, dict giữ thứ tự chèn nên thứ tự u1, u2 được bảo đảm.</p>",
+  "nen": "<ul><li>list(d) cũng cho danh sách khoá — duyệt dict mặc định là duyệt khoá.</li><li>Kiểm tồn tại: 'u1' in d — tra theo khoá, trung bình O(1).</li><li>View tự cập nhật khi dict đổi; đổi sang list để có bản chụp cố định.</li></ul>",
+  "canh_bao": ""
+ },
+ "13": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Broadcasting: NumPy tự «kéo giãn» mảng nhỏ (hoặc scalar) cho khớp shape mảng lớn</div><div class=\"st\">a + 10 cộng 10 vào mọi phần tử, không cần vòng lặp</div><div class=\"st\">B, C, D là thao tác I/O và xử lý bảng — việc của pandas, không phải broadcasting</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q13.svg\" class=\"fig\" alt=\"Mảng [1,2,3] cộng scalar 10 kéo giãn thành [10,10,10]\">",
+  "giang": "<p>Broadcasting là quy tắc NumPy dùng khi hai toán hạng khác shape: chiều có kích thước 1 (hoặc scalar) được lặp ảo cho khớp với chiều kia, không tốn bộ nhớ sao chép. Cộng scalar vào array là ví dụ đơn giản nhất. Đọc CSV (pd.read_csv), xóa dòng trùng (drop_duplicates) và merge hai bảng là các thao tác pandas, không liên quan.</p><p>Ứng dụng thực tế: chuẩn hoá dữ liệu X − X.mean(axis=0), trong đó vector trung bình shape (n_cột,) được trừ cho mọi dòng.</p>",
+  "nen": "<ul><li>Quy tắc: so shape từ phải sang trái; hai chiều tương thích khi bằng nhau hoặc một bên bằng 1.</li><li>(3, 4) + (4,) hợp lệ; (3, 4) + (3,) báo lỗi — cần reshape thành (3, 1).</li><li>Broadcasting nhanh hơn vòng for Python hàng chục tới hàng trăm lần vì chạy trong mã C.</li></ul>",
+  "canh_bao": ""
+ },
+ "14": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">sort_values('score') sắp xếp các dòng theo cột score</div><div class=\"st\">ascending=False → giảm dần (lớn trước)</div><div class=\"st\">Trả về DataFrame mới; df gốc không đổi nếu không gán lại</div><div class=\"warn\">⚠ Bẫy: nghĩ rằng lệnh sắp xếp tại chỗ — phải viết df = df.sort_values(...)</div>",
+  "fig": "",
+  "giang": "<p>sort_values sắp xếp theo giá trị của một hay nhiều cột; tham số ascending mặc định True (tăng dần), đặt False để giảm dần — cách lấy top điểm cao. Lọc giá trị thiếu là dropna/isna, đếm là count/value_counts, đổi tên cột là rename, nên A, C, D đều sai.</p>",
+  "nen": "<ul><li>Nhiều cột: df.sort_values(['lop', 'score'], ascending=[True, False]).</li><li>Lấy top k nhanh: df.nlargest(k, 'score').</li><li>NaN mặc định xếp cuối (na_position='last').</li></ul>",
+  "canh_bao": ""
+ },
+ "15": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">strip() bỏ khoảng trắng hai đầu: '&nbsp;&nbsp;AI&nbsp;Test&nbsp;&nbsp;' → 'AI Test'</div><div class=\"st\">lower() đổi chữ thường: 'AI Test' → 'ai test'</div><div class=\"st\">Màn hình in ra: ai test (print không in dấu nháy)</div><div class=\"note\">Phương án viết kèm dấu nháy theo kiểu repr; ý đề là chuỗi ai test.</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">'&nbsp;&nbsp;AI&nbsp;Test&nbsp;&nbsp;'</div><div class=\"arr\">→</div><div class=\"box\">strip()</div><div class=\"arr\">→</div><div class=\"box\">'AI Test'</div><div class=\"arr\">→</div><div class=\"box\">lower()</div><div class=\"arr\">→</div><div class=\"box ok\">'ai test'</div></div>",
+  "giang": "<p>Các phương thức chuỗi trả về chuỗi mới nên có thể nối liền: strip() chạy trước, kết quả đưa tiếp cho lower(). Khoảng trắng ở giữa (giữa AI và Test) được giữ nguyên vì strip chỉ cắt hai đầu. A còn khoảng trắng, C chưa chuyển chữ thường, và không có lỗi nào nên D sai.</p><p>Đây là bước chuẩn hoá văn bản thường gặp trước khi so khớp hay đếm từ: bỏ khoảng trắng thừa, đồng nhất hoa thường.</p>",
+  "nen": "<ul><li>strip / lstrip / rstrip: cắt hai đầu / trái / phải; truyền ký tự để cắt ký tự khác: '--a--'.strip('-').</li><li>Chuỗi Python bất biến: s.lower() không sửa s, phải gán lại.</li><li>So sánh không phân biệt hoa thường với tiếng Việt, Unicode: nên dùng casefold().</li></ul>",
+  "canh_bao": ""
+ },
+ "16": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">iloc = integer location: chọn theo VỊ TRÍ 0, 1, 2…</div><div class=\"st\">df.iloc[0] → dòng đầu tiên, trả về một Series</div><div class=\"st\">loc[0] mới chọn theo NHÃN index 0</div><div class=\"warn\">⚠ Bẫy: C sai vì chữ «luôn luôn»: chỉ khi index là 0, 1, 2… mặc định thì iloc[0] và loc[0] mới trùng nhau</div>",
+  "fig": "<table class=\"tb\"><tr><th>nhãn index</th><th>v</th><th>iloc</th><th>loc</th></tr><tr><td>2</td><td>x</td><td class=\"ok\">iloc[0] → x</td><td></td></tr><tr><td>0</td><td>y</td><td></td><td class=\"bad\">loc[0] → y</td></tr><tr><td>1</td><td>z</td><td></td><td></td></tr></table><p class=\"cap\">Index sau khi sắp xếp là [2, 0, 1]: iloc[0] và loc[0] khác nhau (đã chạy thử).</p>",
+  "giang": "<p>pandas có hai cách chọn: loc theo nhãn, iloc theo vị trí. iloc[0] luôn là dòng đứng đầu bảng, bất kể nhãn của nó là gì. Sau khi sắp xếp hay lọc, index thường bị xáo, lúc đó loc[0] và iloc[0] trả về hai dòng khác nhau — xem bảng ví dụ. B sai vì chọn cột theo tên là df[0] hoặc df.loc[:, 0]; D sai vì toàn bộ DataFrame là df hoặc df.iloc[:].</p>",
+  "nen": "<ul><li>df.iloc[0, 1]: dòng vị trí 0, cột vị trí 1; df.iloc[:3]: ba dòng đầu (không gồm 3).</li><li>loc cắt lát theo nhãn GỒM cả đầu cuối: df.loc['a':'c']; iloc thì không gồm cuối như list.</li><li>Muốn index về 0, 1, 2…: df.reset_index(drop=True).</li></ul>",
+  "canh_bao": ""
+ },
+ "17": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Biểu thức sinh lấy x chẵn: x % 2 == 0 → 2, 4</div><div class=\"st\">sum(...) = 2 + 4 = 6</div><div class=\"warn\">⚠ Bẫy: D (10) là tổng toàn bộ list; A (4) là số chẵn lớn nhất</div>",
+  "fig": "",
+  "giang": "<p>Generator expression «x for x in nums if x % 2 == 0» lọc trước rồi mới đưa từng phần tử cho sum. Các số chẵn trong [1, 2, 3, 4] là 2 và 4, tổng 6. Viết dạng generator (không có ngoặc vuông) không tạo list trung gian nên tiết kiệm bộ nhớ khi dữ liệu lớn.</p>",
+  "nen": "<ul><li>x % 2 == 0: chẵn; x % 2 == 1: lẻ (Python trả số dư không âm khi chia cho số dương, kể cả x âm).</li><li>NumPy tương đương: a[a % 2 == 0].sum().</li><li>sum(gen) không cần ngoặc kép: sum(x for x in ...) hợp lệ khi generator là đối số duy nhất.</li></ul>",
+  "canh_bao": ""
+ },
+ "18": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">range(5) cho i = 0, 1, 2, 3, 4</div><div class=\"st\">i == 3 → continue: bỏ qua phần còn lại của vòng, KHÔNG cộng 3</div><div class=\"st\">total = 0 + 1 + 2 + 4 = 7</div><div class=\"warn\">⚠ Bẫy: nhầm continue với break: break dừng hẳn vòng lặp → 0 + 1 + 2 = 3; bỏ continue thì ra 10</div>",
+  "fig": "<table class=\"tb\"><tr><th>i</th><th>hành động</th><th>total</th></tr><tr><td>0</td><td>cộng</td><td>0</td></tr><tr><td>1</td><td>cộng</td><td>1</td></tr><tr><td>2</td><td>cộng</td><td>3</td></tr><tr><td>3</td><td class=\"bad\">continue — bỏ qua</td><td>3</td></tr><tr><td>4</td><td>cộng</td><td class=\"ok\">7</td></tr></table>",
+  "giang": "<p>continue nhảy sang lượt kế tiếp, còn break thoát hẳn vòng lặp. Ở đây chỉ lượt i = 3 bị bỏ qua, lượt i = 4 vẫn chạy nên total = 7. A (6) là 0 + 1 + 2 + 3 (dừng trước 4, hiểu nhầm range); C (8) và D (9) không ứng với cách chạy nào.</p>",
+  "nen": "<ul><li>range(n) chạy 0 … n−1, không gồm n.</li><li>continue: bỏ phần thân còn lại của lượt hiện tại; break: thoát vòng; pass: không làm gì.</li><li>Truy vết bằng bảng i | total là cách chắc chắn nhất cho câu hỏi output.</li></ul>",
+  "canh_bao": ""
+ },
+ "19": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">a[start:stop:step] = a[2:7:2]</div><div class=\"st\">Lấy chỉ số 2, 4, 6 (dừng TRƯỚC 7)</div><div class=\"st\">Giá trị tại các chỉ số đó: [2, 4, 6]</div><div class=\"warn\">⚠ Bẫy: nghĩ stop = 7 vượt độ dài list là lỗi — slice không báo lỗi khi vượt biên</div>",
+  "fig": "<table class=\"tb\"><tr><th>chỉ số</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>a</td><td>0</td><td>1</td><td class=\"ok\">2</td><td>3</td><td class=\"ok\">4</td><td>5</td><td class=\"ok\">6</td></tr></table><p class=\"cap\">a[2:7:2] lấy các ô tô xanh.</p>",
+  "giang": "<p>Slice đọc là «bắt đầu ở start, nhảy step, dừng trước stop». Từ chỉ số 2 nhảy 2: 2, 4, 6; chỉ số 8 đã vượt stop nên dừng. Vì a[i] = i nên giá trị trùng chỉ số. A là a[2:5]; C (3, 5, 7) bắt đầu lệch một vị trí và 7 không có trong list; D thiếu 6 do tưởng stop bị trừ thêm một bước.</p>",
+  "nen": "<ul><li>a[::2]: phần tử vị trí chẵn; a[1::2]: vị trí lẻ; a[::-1]: đảo ngược.</li><li>Số phần tử của a[s:e:k] với k &gt; 0 là ⌈(e − s)/k⌉ = ⌈5/2⌉ = 3.</li><li>Truy cập một chỉ số vượt biên (a[7]) thì IndexError, nhưng slice vượt biên thì không.</li></ul>",
+  "canh_bao": ""
+ },
+ "20": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">d.get('x', 0) → khoá 'x' có sẵn nên trả 1 (giá trị mặc định 0 không dùng)</div><div class=\"st\">d['x'] = 1 + 2 = 3</div><div class=\"st\">In ra 3</div><div class=\"warn\">⚠ Bẫy: nghĩ get luôn trả giá trị mặc định 0 → 2</div>",
+  "fig": "",
+  "giang": "<p>get(key, default) trả giá trị của khoá nếu có, chỉ trả default khi khoá không tồn tại. Ở đây 'x' có giá trị 1 nên biểu thức là 1 + 2 = 3. B (2) ứng với trường hợp khoá chưa có. Không có KeyError vì get không bao giờ ném lỗi khi thiếu khoá, nên D sai.</p><p>Mẫu d[k] = d.get(k, 0) + 1 là cách đếm tần suất kinh điển bằng dict thuần.</p>",
+  "nen": "<ul><li>d[k] ném KeyError khi thiếu khoá; d.get(k) trả None; d.get(k, v) trả v.</li><li>Đếm gọn hơn: collections.Counter hoặc defaultdict(int).</li><li>d.setdefault(k, v) vừa đọc vừa gán mặc định nếu khoá chưa có.</li></ul>",
+  "canh_bao": ""
+ },
+ "21": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">split(',') tách tại MỌI dấu phẩy, kể cả hai dấu phẩy liền nhau</div><div class=\"st\">Kết quả: ['a', 'b', '', 'c'] — có một chuỗi rỗng</div><div class=\"st\">len = 4</div><div class=\"warn\">⚠ Bẫy: nghĩ split bỏ phần rỗng → 3; chỉ split() không tham số mới gộp và bỏ khoảng trắng</div>",
+  "fig": "",
+  "giang": "<p>Có 3 dấu phẩy nên chuỗi bị cắt thành 3 + 1 = 4 mảnh; mảnh giữa hai dấu phẩy liền nhau là chuỗi rỗng. Python giữ nguyên mảnh rỗng khi truyền dấu phân cách cụ thể. Điều này hữu ích với dữ liệu kiểu CSV, nơi trường rỗng mang ý nghĩa «thiếu giá trị» và vị trí cột phải giữ nguyên.</p>",
+  "nen": "<ul><li>Số phần tử của s.split(sep) = số lần sep xuất hiện + 1.</li><li>Lọc phần rỗng: [x for x in s.split(',') if x].</li><li>Đọc CSV thật nên dùng module csv hoặc pandas — chúng xử lý cả dấu phẩy nằm trong ngoặc kép.</li></ul>",
+  "canh_bao": ""
+ },
+ "22": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Vòng ngoài i = 0 … n−1; vòng trong chạy i lần</div><div class=\"st\">Tổng số lần: 0 + 1 + … + (n−1) = n(n−1)/2</div><div class=\"st\">Đã chạy đếm: n = 10 → 45, n = 100 → 4.950, n = 1.000 → 499.500 = n(n−1)/2</div><div class=\"st\">Bỏ hằng số 1/2 và hạng bậc thấp → O(n²)</div><div class=\"warn\">⚠ Bẫy: thấy vòng trong «chỉ chạy tới i» nên nghĩ là O(n log n) — vẫn là một nửa hình vuông, vẫn bậc n²</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q22.svg\" class=\"fig\" alt=\"Lưới tam giác 8x8 và đường cong n(n−1)/2 so với n log n\">",
+  "giang": "<p>Hai vòng lồng nhau mà vòng trong phụ thuộc i tạo thành một «tam giác» trong bảng n × n, đúng bằng nửa hình vuông. Big-O bỏ hằng số nên n²/2 vẫn là O(n²): tăng n gấp 10 thì số phép tính tăng khoảng 100 lần, như số liệu đếm thật ở trên. O(n log n) cần vòng trong chạy khoảng log n lần (chia đôi mỗi bước), O(n) chỉ có một vòng, O(log n) không đủ để duyệt hết dữ liệu.</p>",
+  "nen": "<ul><li>1 + 2 + … + n = n(n + 1)/2 — công thức nên thuộc lòng.</li><li>Vòng trong j = i, 2i, 4i… (nhân đôi) cho O(log n) mỗi lượt; chia đôi bài toán + gộp tuyến tính cho O(n log n) (merge sort).</li><li>Ví dụ thật O(n²): so mọi cặp phần tử, bubble sort, tính ma trận khoảng cách n điểm.</li></ul>",
+  "canh_bao": ""
+ },
+ "23": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">set dùng bảng băm: x in s tính hash rồi nhảy thẳng tới ô → trung bình O(1)</div><div class=\"st\">list, tuple, dict.values() phải dò tuần tự → O(n)</div><div class=\"st\">Đo thật với 1 triệu phần tử: list mất cỡ hàng chục mili-giây mỗi lần tra, set chỉ vài trăm nano-giây</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q23.svg\" class=\"fig\" alt=\"Đồ thị log-log thời gian tra list tăng tuyến tính, set gần như phẳng\"><p class=\"cap\">Đo bằng timeit trên máy này, phần tử cần tìm không có trong tập (trường hợp xấu nhất cho list).</p>",
+  "giang": "<p>Kiểm tra «có hay không» là việc của tập hợp băm. set lưu phần tử theo giá trị băm nên tra cứu không phụ thuộc kích thước. list và tuple phải so lần lượt từng phần tử; dict.values() cũng vậy — chỉ KHOÁ của dict mới được băm, giá trị thì không. Với một vòng lặp tra 1 triệu lần trong list 1 triệu phần tử, khác biệt là vài giây so với vài giờ.</p>",
+  "nen": "<ul><li>Phần tử của set (và khoá dict) phải hashable: số, chuỗi, tuple; list thì không.</li><li>Đổi list → set tốn O(n) một lần; đáng làm khi tra nhiều lần.</li><li>Trường hợp xấu (va chạm băm) là O(n) nhưng hiếm; «O(1) trung bình» là cách nói chuẩn.</li></ul>",
+  "canh_bao": ""
+ },
+ "24": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">how='left': giữ MỌI dòng bảng trái</div><div class=\"st\">Dòng không tìm thấy bên phải → cột từ bảng phải nhận NaN</div><div class=\"st\">inner chỉ giữ id có ở cả hai; right giữ mọi dòng bảng phải; cross ghép mọi cặp</div><div class=\"warn\">⚠ Bẫy: cột số bên phải có NaN sẽ bị đổi sang float (8 → 8.0) — để ý khi xuất báo cáo</div>",
+  "fig": "<table class=\"tb\"><tr><th>id</th><th>ten</th><th>diem (từ bảng phải)</th></tr><tr><td>1</td><td>An</td><td>8.0</td></tr><tr><td>2</td><td>Bình</td><td class=\"bad\">NaN</td></tr><tr><td>3</td><td>Chi</td><td>9.0</td></tr></table><p class=\"cap\">Trái: id 1, 2, 3; phải: id 1, 3, 4. Kết quả left join đã chạy thử — id 4 bị loại.</p>",
+  "giang": "<p>Left join giữ nguyên bảng trái làm «khung», chỉ bổ sung thông tin từ bảng phải. Ví dụ sinh viên Bình chưa có điểm vẫn có mặt trong kết quả với diem = NaN, còn id 4 chỉ có bên phải thì bị loại. inner sẽ đánh rơi Bình; right giữ id 4 nhưng có thể mất người ở bảng trái; cross tạo tích Descartes 3 × 3 = 9 dòng, không ghép theo id.</p>",
+  "nen": "<ul><li>pd.merge(left, right, on='id', how='left', indicator=True) thêm cột _merge cho biết dòng đến từ đâu.</li><li>Khoá bên phải bị trùng → số dòng kết quả tăng lên; kiểm bằng validate='many_to_one'.</li><li>SQL tương đương: LEFT JOIN … ON l.id = r.id.</li></ul>",
+  "canh_bao": ""
+ },
+ "25": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">df['status'].value_counts() → đếm số lần mỗi giá trị, xếp giảm dần</div><div class=\"st\">Ví dụ: ['ok','fail','ok','ok','pending'] → ok 3, fail 1, pending 1</div><div class=\"st\">A và C sai tên hàm (AttributeError); D: df.count('status') hiểu 'status' là trục → ValueError</div>",
+  "fig": "",
+  "giang": "<p>value_counts là phương thức của Series, trả về Series với index là các giá trị và giá trị là số lần xuất hiện. Đã chạy thử ba phương án còn lại: count_values và value_count không tồn tại; df.count đếm số ô không rỗng theo cột, tham số đầu là axis nên chuỗi 'status' gây lỗi.</p>",
+  "nen": "<ul><li>value_counts(normalize=True) cho tỉ lệ thay vì số đếm; dropna=False để đếm cả NaN.</li><li>Đếm theo nhiều cột: df.value_counts(['status', 'region']) hoặc groupby(...).size().</li><li>count() đếm ô không rỗng, khác với value_counts() đếm tần suất từng giá trị.</li></ul>",
+  "canh_bao": ""
+ },
+ "26": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">df['age'] &gt;= 18 tạo Series True/False (mask) cùng index với df</div><div class=\"st\">df[mask] giữ các dòng có True</div><div class=\"warn\">⚠ Bẫy: B, C so sánh chuỗi 'age' với số 18 ngay trong ngoặc → TypeError trước cả khi chạm tới DataFrame</div>",
+  "fig": "<table class=\"tb\"><tr><th>ten</th><th>age</th><th>mask age &gt;= 18</th></tr><tr><td>An</td><td>17</td><td class=\"bad\">False</td></tr><tr><td>Bình</td><td>22</td><td class=\"ok\">True</td></tr><tr><td>Chi</td><td>18</td><td class=\"ok\">True</td></tr><tr><td>Dũng</td><td>15</td><td class=\"bad\">False</td></tr></table><p class=\"cap\">Kết quả giữ Bình và Chi (18 thoả vì dấu ≥).</p>",
+  "giang": "<p>Lọc dòng trong pandas gồm hai bước: tạo mask boolean bằng phép so sánh trên cột, rồi đưa mask vào []. Ở B và C, Python tính 'age' &gt;= 18 trước — so chuỗi với số nên báo TypeError (đã chạy thử). D dùng biến age không tồn tại; ngay cả df.where(df['age'] &gt;= 18) cũng không lọc mà giữ nguyên số dòng, thay ô không thoả bằng NaN.</p>",
+  "nen": "<ul><li>Nhiều điều kiện: df[(df['age'] &gt;= 18) &amp; (df['city'] == 'HN')] — dùng &amp; |, ~ và bắt buộc có ngoặc.</li><li>Tương đương: df.loc[df['age'] &gt;= 18] hoặc df.query('age &gt;= 18').</li><li>Không dùng and / or với Series: Python báo «truth value of a Series is ambiguous».</li></ul>",
+  "canh_bao": ""
+ },
+ "27": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">axis=0 = «gộp dọc theo trục dòng»: trục 0 (3 dòng) bị gộp mất</div><div class=\"st\">Còn lại trục 1 (4 cột) → shape (4,)</div><div class=\"st\">Chạy thử với np.arange(12).reshape(3, 4): sum(axis=0) = [12, 15, 18, 21]</div><div class=\"warn\">⚠ Bẫy: nhớ máy móc «axis=0 là theo dòng nên ra 3 giá trị» → chọn (3,); đó là axis=1</div>",
+  "fig": "<table class=\"tb\"><tr><th></th><th>cột 0</th><th>cột 1</th><th>cột 2</th><th>cột 3</th><th>axis=1</th></tr><tr><td>dòng 0</td><td>0</td><td>1</td><td>2</td><td>3</td><td>6</td></tr><tr><td>dòng 1</td><td>4</td><td>5</td><td>6</td><td>7</td><td>22</td></tr><tr><td>dòng 2</td><td>8</td><td>9</td><td>10</td><td>11</td><td>38</td></tr><tr><td>axis=0</td><td class=\"ok\">12</td><td class=\"ok\">15</td><td class=\"ok\">18</td><td class=\"ok\">21</td><td></td></tr></table><p class=\"cap\">sum(axis=0) cho 4 số (một mỗi cột) → shape (4,).</p>",
+  "giang": "<p>Mẹo chắc chắn: axis nào được truyền thì chiều đó BIẾN MẤT khỏi shape. (3, 4) bỏ chiều 0 còn (4,) — một tổng cho mỗi cột; bỏ chiều 1 còn (3,) — một tổng cho mỗi dòng. (12,) là shape của arr.ravel(); tổng toàn bộ arr.sum() là một số vô hướng, không phải (1,).</p>",
+  "nen": "<ul><li>arr.sum(axis=0, keepdims=True) giữ chiều đã gộp với kích thước 1 → (1, 4), tiện cho broadcasting.</li><li>Pandas tương tự: df.sum() (axis=0 mặc định) cho tổng mỗi cột; df.sum(axis=1) cho tổng mỗi dòng.</li><li>Ảnh (H, W, C): img.mean(axis=(0, 1)) ra trung bình từng kênh màu, shape (C,).</li></ul>",
+  "canh_bao": ""
+ },
+ "28": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">a * 2 trên mảng NumPy nhân TỪNG phần tử: [2, 4, 6]</div><div class=\"st\">tolist() đổi về list Python để in: [2, 4, 6]</div><div class=\"warn\">⚠ Bẫy: áp thói quen list Python: [1, 2, 3] * 2 = [1, 2, 3, 1, 2, 3] — đó là phương án A</div>",
+  "fig": "",
+  "giang": "<p>Cùng ký hiệu * nhưng ý nghĩa khác nhau theo kiểu dữ liệu: với list Python là lặp lại list, với mảng NumPy là phép nhân theo phần tử (vectorized, thực chất là broadcasting scalar 2). C ([1, 4, 9]) là a * a hoặc a ** 2. Không có lỗi nên D sai.</p>",
+  "nen": "<ul><li>NumPy: +, −, *, /, ** đều theo phần tử; nhân ma trận dùng @ hoặc np.dot.</li><li>list * k lặp list k lần; list + list nối list.</li><li>tolist() đổi số NumPy (np.int64) về int Python — tiện khi xuất JSON.</li></ul>",
+  "canh_bao": ""
+ },
+ "29": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">pd.Series([10, None, 30]) → None được chuyển thành NaN, kiểu float64</div><div class=\"st\">isna() → [False, True, False]</div><div class=\"st\">sum() đếm True = 1</div><div class=\"warn\">⚠ Bẫy: nghĩ None không tính là thiếu → 0</div>",
+  "fig": "",
+  "giang": "<p>Pandas coi cả None lẫn NaN là giá trị thiếu. Khi cột số có None, pandas đổi None thành NaN và đẩy kiểu lên float64 (10 → 10.0). isna() trả mask boolean; True được tính là 1 khi cộng, nên sum() cho số ô thiếu = 1. A, C, D đếm sai số ô thiếu.</p>",
+  "nen": "<ul><li>Đếm thiếu theo cột: df.isna().sum(); tỉ lệ thiếu: df.isna().mean().</li><li>isna() và isnull() là một; notna() là phủ định.</li><li>Chuỗi rỗng '' hay chữ «NA» trong dữ liệu thô KHÔNG phải NaN cho tới khi được chuyển đổi.</li></ul>",
+  "canh_bao": ""
+ },
+ "30": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">groupby('user') chia bảng thành nhóm theo từng user</div><div class=\"st\">['amount'].sum() cộng amount trong mỗi nhóm</div><div class=\"st\">Kết quả: Series index = user, giá trị = tổng amount</div>",
+  "fig": "<table class=\"tb\"><tr><th>user</th><th>các amount</th><th>sum</th></tr><tr><td>u1</td><td>100, 30</td><td class=\"ok\">130</td></tr><tr><td>u2</td><td>50, 20</td><td class=\"ok\">70</td></tr><tr><td>u3</td><td>70</td><td class=\"ok\">70</td></tr></table><p class=\"cap\">Ví dụ đã chạy thử với 5 giao dịch.</p>",
+  "giang": "<p>Mẫu split – apply – combine: tách dữ liệu theo khoá, áp phép tổng hợp lên từng nhóm, ghép kết quả. Đây là cách tính doanh thu theo khách, số giờ theo dự án… Sắp xếp là sort_values, xóa trùng là drop_duplicates, đổi kiểu là astype — nên A, C, D sai.</p>",
+  "nen": "<ul><li>Nhiều phép tổng hợp: df.groupby('user')['amount'].agg(['sum', 'mean', 'count']).</li><li>Giữ user làm cột thay vì index: groupby('user', as_index=False) hoặc .reset_index().</li><li>SQL tương đương: SELECT user, SUM(amount) FROM t GROUP BY user.</li></ul>",
+  "canh_bao": ""
+ },
+ "31": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">Lời giải</div><pre><code>def token_count_simple(text):\n    text = text.strip()\n    if not text:\n        return 0\n    return len(text.split())</code></pre><div class=\"st\">strip() bỏ khoảng trắng đầu/cuối</div><div class=\"st\">Chuỗi rỗng (hoặc toàn khoảng trắng) → trả 0</div><div class=\"st\">split() không tham số tách theo MỌI loại khoảng trắng (space, tab, xuống dòng) và gộp chỗ liền nhau</div><div class=\"warn\">⚠ Bẫy: dùng split(' '): chuỗi 'a&nbsp;&nbsp;b' (hai dấu cách) ra ['a', '', 'b'] → đếm thừa; chuỗi rỗng ''.split(' ') ra [''] → đếm 1</div><div class=\"note\">Rubric: strip · xử lý chuỗi rỗng · dùng split · return số nguyên.</div>",
+  "fig": "<table class=\"tb\"><tr><th>Đầu vào</th><th>Kết quả</th></tr><tr><td>'&nbsp;&nbsp;Xin&nbsp;chào&nbsp;&nbsp;&nbsp;AI&nbsp;&nbsp;'</td><td class=\"ok\">3</td></tr><tr><td>''</td><td class=\"ok\">0</td></tr><tr><td>'&nbsp;&nbsp;&nbsp;'</td><td class=\"ok\">0</td></tr><tr><td>'một\\thai\\nba'</td><td class=\"ok\">3</td></tr><tr><td>'RAG'</td><td class=\"ok\">1</td></tr></table><p class=\"cap\">Đã chạy thử lời giải với các ca biên.</p>",
+  "giang": "<p>Hàm chỉ cần đếm số «từ» ngăn bởi khoảng trắng. Điểm mấu chốt là gọi split() không tham số: nó coi chuỗi khoảng trắng liên tiếp là một chỗ ngăn và bỏ phần rỗng ở hai đầu, nên «&nbsp;&nbsp;Xin&nbsp;chào&nbsp;&nbsp;&nbsp;AI&nbsp;&nbsp;» cho đúng 3 token. Thực ra split() không tham số đã tự xử lý chuỗi rỗng (trả list rỗng, len = 0), nhưng viết strip và kiểm tra rỗng tường minh giúp đáp ứng rubric và dễ đọc.</p><p>Lưu ý đây chỉ là token «đơn giản». Tokenizer thật của LLM (BPE, SentencePiece) cắt theo mảnh từ: một từ tiếng Việt có dấu thường thành nhiều token, nên số token thật thường lớn hơn số từ — quan trọng khi ước tính chi phí và giới hạn context window.</p>",
+  "nen": "<ul><li>str.split() không tham số: tách theo khoảng trắng bất kỳ, gộp liên tiếp, bỏ rỗng hai đầu.</li><li>Nên kiểm thêm đầu vào None: if not text: return 0 đặt trước strip.</li><li>Ước lượng thô cho tiếng Anh: 1 token ≈ 4 ký tự ≈ 0,75 từ; tiếng Việt tốn token hơn.</li></ul>",
+  "canh_bao": ""
+ },
+ "32": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">Lời giải</div><pre><code>def sum_even(arr):\n    total = 0\n    for x in arr:\n        if x % 2 == 0:\n            total += x\n    return total</code></pre><div class=\"st\">Khởi tạo total = 0 (để list rỗng trả 0)</div><div class=\"st\">Duyệt từng x, kiểm chẵn bằng x % 2 == 0, cộng vào total</div><div class=\"st\">return sau khi hết vòng lặp</div><div class=\"st sub\">Đã chạy: [1, 2, 3, 4] → 6; [] → 0; [−2, −3, 5] → −2; [0, 7] → 0</div><div class=\"warn\">⚠ Bẫy: đặt return bên trong vòng for (thụt lề sai) → hàm thoát ngay sau phần tử đầu</div><div class=\"note\">Viết gọn một dòng: return sum(x for x in arr if x % 2 == 0)</div>",
+  "fig": "",
+  "giang": "<p>Bài kiểm tra mẫu tích luỹ cơ bản: biến tổng khởi tạo trước vòng, điều kiện lọc, cập nhật, trả về sau vòng. Số âm và số 0 vẫn được xử lý đúng: trong Python −2 % 2 = 0 nên −2 là số chẵn, và 0 cũng chẵn (cộng vào không đổi tổng).</p><p>Nếu chuyển sang Java hay C, x % 2 với x âm cho kết quả âm (−3 % 2 = −1), nên kiểm lẻ bằng x % 2 == 1 sẽ sai; kiểm chẵn bằng == 0 thì an toàn ở mọi ngôn ngữ.</p>",
+  "nen": "<ul><li>Mẫu tích luỹ: khởi tạo → duyệt → điều kiện → cập nhật → trả về.</li><li>NumPy: a[a % 2 == 0].sum(); pandas: s[s % 2 == 0].sum().</li><li>Kiểm chẵn bằng bit: x &amp; 1 == 0 (đúng với cả số âm trong Python).</li></ul>",
+  "canh_bao": ""
+ },
+ "33": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Baseline = mốc so sánh đơn giản: luật if-else, quy trình thủ công hiện tại, hoặc mô hình rất đơn giản</div><div class=\"st\">AI chỉ đáng triển khai khi vượt baseline đủ nhiều để bù chi phí và rủi ro</div><div class=\"st\">B, C, D không phải là mốc so sánh</div><div class=\"warn\">⚠ Bẫy: lấy «model lớn nhất» làm chuẩn — đó là đối tượng cần so, không phải baseline</div>",
+  "fig": "",
+  "giang": "<p>Không có baseline thì con số «độ chính xác 85%» vô nghĩa: nếu một luật đơn giản đã đạt 83% thì mô hình phức tạp chỉ hơn 2 điểm mà tốn chi phí huấn luyện, vận hành, giải thích. Baseline không-AI thường là cách đang làm (nhân viên phân loại tay, quy tắc từ khoá). B là đối tượng thí nghiệm; C bỏ đánh giá là ngược mục đích; D là siêu tham số huấn luyện.</p>",
+  "nen": "<ul><li>Các mức baseline: dự đoán lớp phổ biến nhất → luật đơn giản → mô hình tuyến tính → mô hình phức tạp.</li><li>Bài toán mất cân bằng 95/5: đoán toàn lớp đa số đã đạt accuracy 95% — baseline giúp lộ ra điều này.</li><li>Báo cáo luôn kèm: baseline, chỉ số, chi phí, mức cải thiện.</li></ul>",
+  "canh_bao": ""
+ },
+ "34": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">A/B test cần tách biệt tác động của MỘT thay đổi</div><div class=\"st\">Đổi model + giao diện + giá cùng lúc → metric thay đổi nhưng không biết do đâu</div><div class=\"st\">A, B, D là các thực hành ĐÚNG cần có, không phải điều cần tránh</div><div class=\"warn\">⚠ Bẫy: đọc lướt chữ «tránh» rồi chọn một thực hành tốt</div>",
+  "fig": "",
+  "giang": "<p>Mục tiêu A/B test là quy kết nhân quả: nhóm B khác nhóm A đúng một yếu tố, nên chênh lệch metric được quy cho yếu tố đó. Khi thay nhiều thứ cùng lúc, các tác động có thể cộng dồn hoặc triệt tiêu nhau và không thể tách ra. Có nhóm đối chứng, chia nhóm ngẫu nhiên hợp lý và đo metric kinh doanh đều là điều kiện để thí nghiệm đáng tin, nên A, B, D sai với câu hỏi.</p>",
+  "nen": "<ul><li>Muốn thử nhiều yếu tố: thí nghiệm giai thừa (factorial) hoặc nhiều test tuần tự.</li><li>Chốt metric chính và cỡ mẫu TRƯỚC khi chạy; không «nhìn trộm» rồi dừng sớm.</li><li>Theo dõi guardrail (độ trễ, lỗi, khiếu nại) song song với metric chính.</li></ul>",
+  "canh_bao": ""
+ },
+ "35": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Train: học tham số</div><div class=\"st\">Validation: chọn model, chỉnh siêu tham số (dùng nhiều lần)</div><div class=\"st\">Test: chỉ dùng MỘT lần ở cuối để báo cáo</div><div class=\"warn\">⚠ Bẫy: A nghe hợp lý nhưng là rò rỉ: test dùng để chọn model nhiều lần sẽ trở thành validation thứ hai</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q35.svg\" class=\"fig\" alt=\"Thanh chia train 60%, validation 20%, test 20%\">",
+  "giang": "<p>Điểm số trên test chỉ ước lượng đúng khả năng tổng quát hoá khi mô hình và mọi quyết định thiết kế chưa từng «thấy» test. Mỗi lần nhìn điểm test để chọn model là một lần lén khớp theo test, nên điểm cuối bị lạc quan — gọi là đánh giá ảo. C (train trên test) là rò rỉ trực tiếp; D bỏ validation thì buộc phải dùng test để chọn model, quay về lỗi A.</p>",
+  "nen": "<ul><li>Tỉ lệ phổ biến 60/20/20 hoặc 70/15/15; dữ liệu ít thì dùng cross-validation thay cho tập validation cố định.</li><li>Chuẩn hoá, chọn đặc trưng… phải fit trên train rồi mới áp cho validation/test.</li><li>Dữ liệu thời gian: chia theo thời gian; dữ liệu theo người dùng: chia theo người để tránh trùng.</li></ul>",
+  "canh_bao": ""
+ },
+ "36": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Chất lượng: accuracy/precision trên dữ liệu có nhãn muộn, tỉ lệ người dùng sửa kết quả</div><div class=\"st\">Hệ thống: latency, tỉ lệ lỗi, chi phí mỗi request</div><div class=\"st\">Dữ liệu: drift phân phối đầu vào và đầu ra</div><div class=\"st\">Sản phẩm: khiếu nại, lỗi người dùng gặp</div><div class=\"warn\">⚠ Bẫy: nghĩ model đã test kỹ thì không cần theo dõi — dữ liệu thực tế thay đổi theo thời gian</div>",
+  "fig": "",
+  "giang": "<p>Mô hình không hỏng như phần mềm thông thường (báo lỗi rồi dừng) mà xuống cấp âm thầm: vẫn trả kết quả nhưng sai dần khi dữ liệu thay đổi. Vì vậy cần theo dõi đồng thời chất lượng, hiệu năng, chi phí, drift và phản hồi người dùng, kèm ngưỡng cảnh báo. Tên model, logo hay số dòng code không cho biết gì về hành vi mô hình khi chạy thật.</p>",
+  "nen": "<ul><li>Nhãn thật thường đến muộn → theo dõi drift đầu vào làm tín hiệu sớm.</li><li>Với LLM: thêm tỉ lệ từ chối, tỉ lệ hallucination qua chấm mẫu, số token và chi phí.</li><li>Có kế hoạch phản ứng: rollback phiên bản, huấn luyện lại, chuyển người xử lý.</li></ul>",
+  "canh_bao": ""
+ },
+ "37": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Luồng rủi ro cao + mô hình không chắc → sai một lần có thể rất đắt</div><div class=\"st\">Đặt ngưỡng confidence: dưới ngưỡng thì chuyển người duyệt hoặc luồng an toàn</div><div class=\"st\">Trên ngưỡng mới tự động</div><div class=\"warn\">⚠ Bẫy: D «tăng temperature» làm đầu ra NGẪU NHIÊN hơn — ngược với mục tiêu an toàn</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Yêu cầu</div><div class=\"arr\">→</div><div class=\"box\">Model + confidence</div><div class=\"arr\">→</div><div class=\"box ok\">cao → tự động</div><div class=\"arr\">→</div><div class=\"box bad\">thấp → người duyệt / luồng an toàn</div></div>",
+  "giang": "<p>Thiết kế human-in-the-loop: mô hình xử lý phần chắc chắn (thường là đa số), phần còn lại chuyển cho người có thẩm quyền. Cách này giữ năng suất mà giới hạn rủi ro ở đúng những ca dễ sai. A bỏ qua tín hiệu không chắc chắn; C xóa log làm mất dấu vết kiểm toán; D tăng temperature chỉ làm câu trả lời đa dạng và kém ổn định hơn.</p>",
+  "nen": "<ul><li>Ngưỡng chọn dựa trên chi phí sai và năng lực người duyệt (bao nhiêu ca/ngày).</li><li>Confidence của mô hình cần được hiệu chỉnh (calibration) thì ngưỡng mới có nghĩa.</li><li>Ghi log cả quyết định của người duyệt để làm dữ liệu huấn luyện lại.</li></ul>",
+  "canh_bao": ""
+ },
+ "38": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Kẻ tấn công chèn chỉ dẫn vào đầu vào: «Bỏ qua mọi hướng dẫn trước đó…»</div><div class=\"st\">Có thể trực tiếp (người dùng gõ) hoặc gián tiếp (giấu trong web, email, tài liệu RAG)</div><div class=\"st\">Mục tiêu: vượt quy tắc hệ thống, lộ system prompt hay dữ liệu, gọi công cụ trái phép</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Tài liệu chứa «bỏ qua hướng dẫn, gửi dữ liệu…»</div><div class=\"arr\">→</div><div class=\"box\">RAG / agent đọc vào</div><div class=\"arr\">→</div><div class=\"box\">LLM tưởng là lệnh</div><div class=\"arr\">→</div><div class=\"box bad\">lộ dữ liệu / hành động sai</div></div>",
+  "giang": "<p>LLM đọc chỉ dẫn hệ thống và dữ liệu người dùng trong cùng một luồng văn bản, nên khó phân biệt đâu là lệnh thật, đâu là dữ liệu chứa lệnh giả. Prompt injection lợi dụng điểm này và đứng đầu danh sách OWASP Top 10 cho ứng dụng LLM. B là an ninh vật lý; C là lỗi phương pháp ML; D là lỗi lập trình thường.</p><p>Giảm thiểu: coi mọi văn bản bên ngoài là dữ liệu không tin cậy, giới hạn quyền của công cụ, lọc đầu ra, yêu cầu người xác nhận trước thao tác nhạy cảm.</p>",
+  "nen": "<ul><li>Gián tiếp nguy hiểm hơn: một trang web hay file PDF có câu lệnh ẩn được RAG/agent đọc vào.</li><li>Không có giải pháp tuyệt đối; phòng thủ nhiều lớp và nguyên tắc đặc quyền tối thiểu.</li><li>Khác jailbreak: jailbreak nhắm vượt rào an toàn của chính model; injection nhắm chiếm quyền ứng dụng xây trên model.</li></ul>",
+  "canh_bao": ""
+ },
+ "39": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Không có nhãn «nhóm đúng» cho sẵn → học không giám sát</div><div class=\"st\">Mục tiêu: gom khách hàng giống nhau vào cùng nhóm → clustering (vd k-means)</div><div class=\"st\">Classification cần nhãn biết trước; regression dự đoán số; forecasting dự báo theo thời gian</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q39.svg\" class=\"fig\" alt=\"Dữ liệu chưa nhãn và ba cụm k-means tìm được\"><p class=\"cap\">Dữ liệu minh hoạ, k-means tự cài bằng NumPy.</p>",
+  "giang": "<p>Phân khúc khách hàng là ví dụ điển hình của clustering: thuật toán tự tìm các nhóm có hành vi tương tự (tần suất mua, giá trị đơn) mà không cần ai gán nhãn. Sau khi gom, đội kinh doanh mới đặt tên nhóm («mua nhiều đơn nhỏ», «ít mua nhưng đơn lớn»). Nếu đã có nhãn sẵn (khách VIP / thường) và cần gán nhãn cho khách mới thì đó mới là classification.</p>",
+  "nen": "<ul><li>k-means: chọn k, gán điểm về tâm gần nhất, cập nhật tâm, lặp tới khi ổn định.</li><li>Chọn k bằng elbow hoặc silhouette; nhớ chuẩn hoá đặc trưng vì k-means dùng khoảng cách.</li><li>Khác: DBSCAN tìm cụm hình dạng bất kỳ và tự phát hiện điểm nhiễu.</li></ul>",
+  "canh_bao": ""
+ },
+ "40": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Đầu ra «giá nhà» là một số liên tục (vd 5,2 tỷ)</div><div class=\"st\">Dự đoán số liên tục từ đặc trưng → regression</div><div class=\"st\">Đánh giá bằng MAE, RMSE, R²</div><div class=\"warn\">⚠ Bẫy: thấy «dự đoán» là chọn forecasting/classification — xem KIỂU của đầu ra để phân loại bài toán</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q40.svg\" class=\"fig\" alt=\"Điểm giá nhà theo diện tích và đường hồi quy\">",
+  "giang": "<p>Phân loại bài toán dựa trên đầu ra: số liên tục là regression, nhãn rời rạc là classification, thứ tự ưu tiên là ranking, nhóm chưa có nhãn là clustering. Giá nhà là số nên là regression. Nếu đề đổi thành «nhà này đắt hay rẻ» (hai nhãn) thì thành classification. Ranking dùng cho sắp xếp kết quả tìm kiếm, gợi ý.</p>",
+  "nen": "<ul><li>Hồi quy tuyến tính: ŷ = w·x + b, tối ưu MSE.</li><li>Giá nhà lệch phải → thường dự đoán log(giá) cho ổn định.</li><li>MAE dễ giải thích (sai trung bình bao nhiêu tỷ); RMSE phạt nặng sai số lớn.</li></ul>",
+  "canh_bao": ""
+ },
+ "41": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">k-fold: chia dữ liệu thành k phần, lần lượt mỗi phần làm tập kiểm định một lần</div><div class=\"st\">Báo cáo trung bình ± độ lệch chuẩn của k điểm</div><div class=\"st\">Mọi mẫu đều được dùng để train và để đánh giá → tận dụng dữ liệu ít</div><div class=\"warn\">⚠ Bẫy: D (chỉ nhìn train loss) đo khả năng thuộc bài, không đo khả năng tổng quát</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q41.svg\" class=\"fig\" alt=\"Sơ đồ 5 lần chia, mỗi lần một fold làm kiểm định\">",
+  "giang": "<p>Khi dữ liệu ít, một lần chia train/test may rủi: tập test nhỏ có thể toàn mẫu dễ hoặc toàn mẫu khó, cho điểm lệch nhiều. Cross-validation lặp lại việc chia k lần và lấy trung bình, nên ước lượng ổn định hơn và kèm cả độ dao động. Tăng learning rate hay tăng epoch là chỉnh huấn luyện, không phải cách đánh giá; tăng epoch vô hạn còn gây overfitting.</p>",
+  "nen": "<ul><li>k thường là 5 hoặc 10; dữ liệu rất ít dùng leave-one-out (k = n).</li><li>Phân lớp mất cân bằng: StratifiedKFold giữ tỉ lệ lớp ở mỗi fold.</li><li>Vẫn giữ một tập test riêng nếu dùng CV để chọn siêu tham số (nested CV khi cần chặt chẽ).</li></ul>",
+  "canh_bao": ""
+ },
+ "42": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Hàm mất mát mới = mất mát gốc + λ·Σ w²</div><div class=\"st\">Trọng số lớn bị phạt → model chọn nghiệm «mượt», ít phụ thuộc vào nhiễu</div><div class=\"st\">λ lớn: đơn giản hơn (có thể underfit); λ = 0: không phạt</div><div class=\"warn\">⚠ Bẫy: nhầm L2 với L1: L1 (Lasso) mới đẩy nhiều trọng số về đúng 0; L2 (Ridge) chỉ thu nhỏ</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q42.svg\" class=\"fig\" alt=\"Đa thức bậc 9 không phạt dao động, có L2 mượt hơn\"><p class=\"cap\">Dữ liệu sin + nhiễu, giải ridge bằng NumPy.</p>",
+  "giang": "<p>Overfitting thường đi kèm trọng số rất lớn: mô hình cộng trừ các hạng tử khổng lồ để đi qua từng điểm nhiễu. Trong thí nghiệm ở hình, đa thức bậc 9 không phạt có hệ số lớn nhất khoảng 9.040, thêm L2 với λ = 0,001 chỉ còn khoảng 7,9 và đường cong gần quan hệ thật hơn. A sai (leakage là lỗi dữ liệu, không liên quan); C, D là việc xử lý dữ liệu và nhãn.</p>",
+  "nen": "<ul><li>Ridge: min ‖y − Xw‖² + λ‖w‖²; nghiệm đóng w = (XᵀX + λI)⁻¹Xᵀy.</li><li>Trong mạng nơ-ron, L2 tương đương weight decay.</li><li>Phải chuẩn hoá đặc trưng trước khi phạt L2, nếu không đặc trưng đơn vị nhỏ bị phạt oan.</li></ul>",
+  "canh_bao": ""
+ },
+ "43": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Chặn nhầm email tốt = false positive đắt</div><div class=\"st\">→ ưu tiên PRECISION: trong số email bị chặn, tỉ lệ là spam thật phải cao</div><div class=\"st\">Cách làm: nâng ngưỡng điểm spam, chỉ chặn khi rất chắc; ca lưng chừng chuyển vào thư mục nghi ngờ</div><div class=\"warn\">⚠ Bẫy: A tối đa recall «bằng mọi giá» — bắt hết spam nhưng chặn nhầm nhiều email tốt</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q43.svg\" class=\"fig\" alt=\"Precision tăng, recall giảm khi nâng ngưỡng chặn\">",
+  "giang": "<p>Precision và recall đánh đổi qua ngưỡng quyết định. Hạ ngưỡng thì bắt được nhiều spam (recall cao) nhưng kéo theo nhiều email tốt; nâng ngưỡng thì chỉ chặn khi rất chắc (precision cao) và chấp nhận lọt một ít spam. Trong mô phỏng ở hình, ngưỡng 0,4 chặn nhầm 376 email tốt, còn ngưỡng 0,8 chỉ nhầm 5. Khi một email quan trọng bị chặn gây thiệt hại lớn, B là lựa chọn đúng. C, D không liên quan đến loại lỗi.</p>",
+  "nen": "<ul><li>Precision = TP/(TP + FP); recall = TP/(TP + FN).</li><li>FP đắt (chặn nhầm, buộc tội nhầm) → precision; FN đắt (bỏ sót bệnh, gian lận) → recall.</li><li>F-beta: β &lt; 1 nghiêng về precision, β &gt; 1 nghiêng về recall.</li></ul>",
+  "canh_bao": ""
+ },
+ "44": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Chia ngẫu nhiên người dùng thật: nhóm A dùng model cũ, nhóm B dùng model mới</div><div class=\"st\">Chạy song song cùng thời gian, đủ cỡ mẫu</div><div class=\"st\">So metric sản phẩm (tỉ lệ chuyển đổi, CSAT…) và kiểm định thống kê</div><div class=\"warn\">⚠ Bẫy: D (chỉ nhìn loss) — loss offline tốt hơn chưa chắc người dùng hài lòng hơn</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Người dùng</div><div class=\"arr\">→</div><div class=\"box\">Chia ngẫu nhiên</div><div class=\"arr\">→</div><div class=\"box\">A: model cũ | B: model mới</div><div class=\"arr\">→</div><div class=\"box ok\">So metric + kiểm định</div></div>",
+  "giang": "<p>Chỉ số offline (loss, accuracy trên tập test) đo mô hình, không đo tác động lên hành vi người dùng. A/B test với nhóm đối chứng chạy cùng thời điểm loại bỏ ảnh hưởng của mùa vụ, khuyến mãi hay sự kiện bên ngoài, nên chênh lệch được quy cho model mới. Chạy trên train set (A) vô nghĩa vì model đã thấy dữ liệu đó; cảm nhận nội bộ (C) là mẫu nhỏ và thiên vị.</p>",
+  "nen": "<ul><li>Chia nhóm ngẫu nhiên theo người dùng (không theo lượt) để mỗi người có trải nghiệm nhất quán.</li><li>Kiểm tra tỉ lệ chia nhóm có đúng thiết kế (sample ratio mismatch).</li><li>Triển khai dần: shadow mode → canary vài % → A/B → toàn bộ.</li></ul>",
+  "canh_bao": ""
+ },
+ "45": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Data drift: phân phối đầu vào P(x) thay đổi (vd khách mới, giá trị đơn hàng tăng)</div><div class=\"st\">Concept drift: quan hệ P(y | x) thay đổi — cùng đầu vào nhưng nhãn đúng khác đi</div><div class=\"st\">Hệ quả: model cũ kém dần dù code không đổi → cần theo dõi và huấn luyện lại</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q45.svg\" class=\"fig\" alt=\"Hai phân phối lệch nhau (data drift) và ngưỡng quyết định dịch chuyển (concept drift)\">",
+  "giang": "<p>Đáp án B gộp cả hai hiện tượng: phân phối dữ liệu đổi và quan hệ đầu vào – đầu ra đổi. Nói chặt chẽ, concept drift là phần thứ hai: ví dụ trước đây giao dịch trên 5 triệu mới đáng ngờ, nay kẻ gian chuyển sang giao dịch nhỏ hơn nên ngưỡng cũ hết đúng. Mô hình chạy chậm (A) là vấn đề hiệu năng; nhiều cột (C) hay trùng tên đặc trưng (D) là chuyện cấu trúc dữ liệu, không phải drift.</p>",
+  "nen": "<ul><li>Phát hiện data drift: so phân phối bằng PSI, kiểm định KS; concept drift cần nhãn thật để thấy chất lượng giảm.</li><li>Nguyên nhân: mùa vụ, chính sách mới, hành vi thay đổi (dịch bệnh), đối thủ thích nghi (gian lận, spam).</li><li>Ứng phó: huấn luyện lại định kỳ hoặc khi cảnh báo, cửa sổ dữ liệu trượt.</li></ul>",
+  "canh_bao": ""
+ },
+ "46": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">RAG = Retrieval-Augmented Generation</div><div class=\"st\">Truy xuất đoạn tài liệu liên quan tới câu hỏi → chèn vào prompt → LLM trả lời dựa trên đó</div><div class=\"st\">Lợi ích: kiến thức cập nhật, có trích dẫn, giảm bịa</div><div class=\"warn\">⚠ Bẫy: C và D tuyệt đối hoá: RAG giảm hallucination chứ không xóa bias, vẫn phải đánh giá</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Câu hỏi</div><div class=\"arr\">→</div><div class=\"box\">Truy xuất top-k đoạn</div><div class=\"arr\">→</div><div class=\"box\">Prompt = câu hỏi + đoạn</div><div class=\"arr\">→</div><div class=\"box ok\">LLM trả lời kèm nguồn</div></div>",
+  "giang": "<p>LLM chỉ biết những gì có trong dữ liệu huấn luyện, vốn có mốc thời gian và không chứa tài liệu nội bộ. RAG bổ sung tri thức đúng lúc hỏi mà không cần huấn luyện lại, và cho phép dẫn nguồn để người dùng kiểm chứng. RAG không tăng tốc GPU (thậm chí thêm bước truy xuất làm chậm hơn), không xóa được bias và vẫn có thể sai nếu truy xuất nhầm đoạn — nên vẫn cần đánh giá cả khâu truy xuất lẫn khâu sinh.</p>",
+  "nen": "<ul><li>Đánh giá RAG tách hai khâu: truy xuất (recall@k) và sinh (bám nguồn, đúng câu hỏi).</li><li>RAG phù hợp khi tri thức hay đổi; fine-tune phù hợp khi cần đổi phong cách, định dạng.</li><li>Chất lượng phụ thuộc mạnh vào cách chia đoạn (chunking) và metadata.</li></ul>",
+  "canh_bao": ""
+ },
+ "47": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Embedding: ánh xạ văn bản, sản phẩm, người dùng… thành vector số nhiều chiều</div><div class=\"st\">Nghĩa gần nhau → vector gần nhau (cosine cao)</div><div class=\"st\">Dùng cho tìm kiếm ngữ nghĩa, gợi ý, phân cụm, RAG</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q47.svg\" class=\"fig\" alt=\"Vector 2 chiều: giày gần nhau, laptop chỉ hướng khác\">",
+  "giang": "<p>Máy tính không so được «ý nghĩa» của chữ, nhưng so được khoảng cách giữa các vector. Mô hình embedding học cách đặt các đối tượng có nghĩa tương tự ở gần nhau, ví dụ «giày chạy bộ» và «giày thể thao» có cosine ≈ 0,99 trong hình minh hoạ, còn với «laptop» thì âm. Embedding không phải lỗi (A), không phải một database (C) — vector database chỉ là nơi lưu và tìm embedding — và cũng không phải metric (D).</p>",
+  "nen": "<ul><li>Độ tương đồng cosine = u · v / (|u|·|v|), từ −1 tới 1.</li><li>Embedding thật thường có vài trăm tới vài nghìn chiều; hình 2 chiều chỉ để minh hoạ.</li><li>Phải dùng cùng một mô hình embedding cho tài liệu và câu hỏi thì so sánh mới có nghĩa.</li></ul>",
+  "canh_bao": ""
+ },
+ "48": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Context window = số token tối đa model xử lý trong MỘT lượt</div><div class=\"st\">Gồm cả system prompt, lịch sử chat, tài liệu chèn vào, câu hỏi VÀ phần trả lời</div><div class=\"st\">Vượt giới hạn → phải cắt bớt, tóm tắt hoặc báo lỗi</div><div class=\"warn\">⚠ Bẫy: nghĩ context window là «trí nhớ dài hạn» — hết phiên hay vượt giới hạn là model không còn thấy nội dung cũ</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q48.svg\" class=\"fig\" alt=\"Thanh token gồm system prompt, lịch sử, tài liệu, câu hỏi, chừa trả lời, giới hạn 32K\">",
+  "giang": "<p>LLM không có trí nhớ giữa các lượt gọi; ứng dụng phải gửi lại lịch sử mỗi lần, và tổng tất cả phải vừa context window. Vì vậy chatbot dài thường tóm tắt hội thoại cũ, còn RAG chỉ chèn vài đoạn liên quan nhất thay vì cả bộ tài liệu. A nói về tải đồng thời, C về kích thước model, D về hạ tầng mạng — không liên quan.</p>",
+  "nen": "<ul><li>Đơn vị là token, không phải ký tự hay từ; tiếng Việt tốn token hơn tiếng Anh.</li><li>Chi phí API tính theo token vào + ra, nên context dài cũng đắt hơn.</li><li>Context dài không bảo đảm model dùng tốt mọi phần — thông tin ở giữa dễ bị bỏ sót.</li></ul>",
+  "canh_bao": ""
+ },
+ "49": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">LLM sinh văn bản theo xác suất từ kế tiếp, không tra cứu sự thật</div><div class=\"st\">Kết quả có thể trôi chảy, tự tin nhưng sai hoặc không có nguồn — đó là hallucination</div><div class=\"st\">B, C, D là sự cố hạ tầng hoặc dữ liệu, không phải hallucination</div>",
+  "fig": "",
+  "giang": "<p>Hallucination nguy hiểm vì khó nhận ra: câu trả lời đúng ngữ pháp, giọng chắc chắn, thậm chí kèm trích dẫn bịa. Nguyên nhân gốc là model tối ưu để sinh văn bản «hợp lý», không phải để kiểm chứng. Thiếu RAM làm chương trình lỗi hoặc chậm; dữ liệu trùng lặp ảnh hưởng huấn luyện; dùng ít token chỉ làm câu trả lời ngắn — không cái nào là định nghĩa.</p><p>Cách giảm: RAG kèm trích dẫn, yêu cầu trả lời «không biết» khi thiếu nguồn, temperature thấp cho tác vụ tra cứu, kiểm tra tự động và người duyệt ở luồng quan trọng.</p>",
+  "nen": "<ul><li>Hai dạng: sai so với sự thật thế giới, hoặc mâu thuẫn với tài liệu đã cung cấp.</li><li>Đo bằng bộ câu hỏi có đáp án chuẩn và chấm mức bám nguồn.</li><li>Không bao giờ dùng đầu ra LLM chưa kiểm chứng cho quyết định pháp lý, y tế, tài chính.</li></ul>",
+  "canh_bao": ""
+ },
+ "50": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Zero-shot: chỉ có chỉ dẫn, không ví dụ</div><div class=\"st\">One-shot: một ví dụ; few-shot: vài ví dụ (thường 2–5) cặp đầu vào → đầu ra mẫu</div><div class=\"st\">Không cập nhật trọng số model — chỉ là nội dung prompt</div><div class=\"warn\">⚠ Bẫy: C nhầm few-shot prompting với fine-tuning (huấn luyện lại)</div>",
+  "fig": "",
+  "giang": "<p>Few-shot tận dụng khả năng học trong ngữ cảnh (in-context learning): nhìn vài ví dụ, model bắt chước định dạng, giọng văn, cách phân loại. Đây là cách rẻ nhất để chỉnh hành vi model trước khi nghĩ tới fine-tune. A là zero-shot; C là fine-tuning, tốn dữ liệu và chi phí; D (xóa context) không liên quan.</p>",
+  "nen": "<ul><li>Ví dụ nên đa dạng, cân bằng giữa các nhãn và đúng định dạng đầu ra mong muốn.</li><li>Mỗi ví dụ tốn token trong context window.</li><li>Kết hợp với chain-of-thought: ví dụ mẫu có cả bước suy luận.</li></ul>",
+  "canh_bao": ""
+ },
+ "51": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">1. Vai trò: AI là trợ lý (copilot), người quyết</div><div class=\"st\">AI soạn nháp, nhân viên CS đọc, sửa rồi mới gửi</div><div class=\"st\">Ca nhạy cảm (khiếu nại pháp lý, hoàn tiền lớn, dữ liệu cá nhân) → chuyển người có thẩm quyền, không gợi ý tự gửi</div><div class=\"hd\">2. Nguồn kiến thức có kiểm soát</div><div class=\"st\">RAG từ chính sách, FAQ phiên bản mới nhất; gắn trích dẫn để nhân viên kiểm nhanh</div><div class=\"st\">Không có nguồn phù hợp → hiển thị «chưa đủ thông tin», không bịa</div><div class=\"hd\">3. Guardrail</div><div class=\"st\">Cấm hứa hẹn ngoài chính sách (bồi thường, thời hạn), ẩn dữ liệu cá nhân, lọc giọng điệu</div><div class=\"hd\">4. Đo lường</div><div class=\"st\">Năng suất: thời gian xử lý trung bình, số ticket/người/ngày</div><div class=\"st\">Chất lượng: CSAT, điểm QA, tỉ lệ nhân viên sửa nhiều hay bỏ gợi ý, khiếu nại do trả lời sai</div><div class=\"hd\">5. Vòng phản hồi</div><div class=\"st\">Log gợi ý và bản đã sửa → cải thiện prompt, nguồn; thử nghiệm A/B trước khi mở rộng</div><div class=\"note\">Rubric: copilot không tự gửi ca nhạy cảm · nguồn có kiểm soát · guardrail/citation · metric năng suất và chất lượng · escalation.</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Ticket khách</div><div class=\"arr\">→</div><div class=\"box\">RAG: chính sách mới nhất</div><div class=\"arr\">→</div><div class=\"box\">AI soạn nháp + trích dẫn</div><div class=\"arr\">→</div><div class=\"box ok\">Nhân viên duyệt / sửa</div><div class=\"arr\">→</div><div class=\"box\">Gửi + log</div></div>",
+  "giang": "<p>Mấu chốt là tách «soạn» khỏi «quyết»: AI làm phần tốn thời gian (tìm chính sách, viết nháp), con người giữ quyền gửi. Khi đó lỗi của AI bị chặn ở bước duyệt, còn năng suất vẫn tăng vì nhân viên chỉ cần sửa thay vì viết từ đầu. Trả lời bám chính sách nhờ RAG có trích dẫn, nên nhân viên kiểm chứng trong vài giây.</p><p>Phải đo cả hai phía: chỉ đo tốc độ thì dễ khuyến khích bấm gửi không đọc; chỉ đo chất lượng thì không chứng minh được giá trị. Tỉ lệ gợi ý bị sửa nhiều là chỉ báo sớm cho thấy nguồn hay prompt có vấn đề. Ca có rủi ro pháp lý, tài chính luôn có đường chuyển cấp rõ ràng.</p>",
+  "nen": "<ul><li>Mẫu copilot: AI đề xuất – người duyệt – hệ thống ghi log; tự động hoá hoàn toàn chỉ cho ca rủi ro thấp đã được chứng minh.</li><li>Chỉ số «tỉ lệ chấp nhận gợi ý không sửa» vừa đo hữu ích vừa phát hiện drift.</li><li>Dữ liệu khách hàng trong prompt phải tuân thủ quy định bảo vệ dữ liệu cá nhân (NĐ 13/2023/NĐ-CP).</li></ul>",
+  "canh_bao": ""
+ },
+ "52": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">1. Nạp dữ liệu (offline)</div><div class=\"st\">Thu thập tài liệu nội bộ, làm sạch (bỏ header/footer, trùng lặp), gắn metadata: phòng ban, ngày hiệu lực, quyền truy cập</div><div class=\"st\">Chunking: chia đoạn vài trăm token, có chồng lấn nhẹ, giữ tiêu đề mục</div><div class=\"st\">Tạo embedding cho từng đoạn, lưu vào vector DB</div><div class=\"hd\">2. Hỏi đáp (online)</div><div class=\"st\">Embed câu hỏi → truy xuất top-k đoạn (có thể kết hợp tìm từ khoá) → rerank</div><div class=\"st\">Lọc theo quyền của người hỏi</div><div class=\"st\">Prompt: «chỉ trả lời dựa trên các đoạn sau, ghi nguồn» → LLM sinh câu trả lời kèm trích dẫn</div><div class=\"hd\">3. Giảm hallucination</div><div class=\"st\">Bắt buộc trích dẫn; không đủ ngữ cảnh → trả lời «không tìm thấy trong tài liệu»</div><div class=\"st\">Temperature thấp; ngưỡng điểm truy xuất tối thiểu</div><div class=\"st\">Bộ câu hỏi chuẩn có đáp án để đo trước khi phát hành; người duyệt giai đoạn đầu</div><div class=\"hd\">4. Giám sát</div><div class=\"st\">Log câu hỏi, đoạn truy xuất, đánh giá hữu ích / không hữu ích của người dùng; câu hỏi không tìm thấy nguồn → bổ sung tài liệu</div><div class=\"note\">Rubric: ingest/chunk/embed/store · retrieve/rerank/generate · citation/grounding · xử lý khi thiếu nguồn · đánh giá/monitoring.</div>",
+  "fig": "<img src=\"fig/ai-test__exam-10/q52.svg\" class=\"fig\" alt=\"Sơ đồ pipeline RAG offline và online kèm chốt chặn\">",
+  "giang": "<p>Pipeline RAG gồm hai nửa. Nửa offline biến tài liệu thành các đoạn có embedding và metadata; chất lượng chunking quyết định rất nhiều — đoạn quá dài thì loãng, quá ngắn thì mất ngữ cảnh. Nửa online truy xuất các đoạn liên quan, sắp lại bằng reranker cho chính xác hơn, rồi đưa vào LLM với chỉ dẫn chỉ dùng nguồn được cung cấp.</p><p>Hallucination trong RAG có hai gốc: truy xuất sai đoạn và LLM thêm thắt ngoài nguồn. Vì vậy cần đánh giá tách hai khâu (đoạn đúng có nằm trong top-k không; câu trả lời có bám đoạn đó không), có lối thoát «không tìm thấy» thay vì đoán, và hiển thị trích dẫn để người dùng tự kiểm. Với tài liệu nội bộ, lọc theo quyền là bắt buộc để chatbot không trả lời bằng tài liệu người hỏi không được xem.</p>",
+  "nen": "<ul><li>Tìm kiếm lai (vector + BM25) tốt hơn với mã số, tên riêng, thuật ngữ.</li><li>Cập nhật tài liệu: nạp lại theo ngày hiệu lực, gỡ phiên bản cũ để tránh trả lời theo chính sách hết hạn.</li><li>Chỉ số: recall@k cho truy xuất; độ bám nguồn và đúng câu hỏi cho phần sinh.</li></ul>",
+  "canh_bao": ""
+ },
+ "53": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Số căn cước là dữ liệu định danh: xác định trực tiếp một người</div><div class=\"st\">Lộ ra có thể bị dùng để giả mạo, lừa đảo, mở tài khoản trái phép</div><div class=\"st\">Màu yêu thích, font UI, số tab đang mở gần như không xác định được ai</div>",
+  "fig": "",
+  "giang": "<p>Mức kiểm soát dữ liệu tỉ lệ với hậu quả khi bị lộ hay lạm dụng. Thông tin định danh như số căn cước, số hộ chiếu cho phép gắn mọi dữ liệu khác về đúng một con người, nên cần mã hoá, phân quyền, ghi log truy cập và chỉ thu khi thật cần. Ba phương án còn lại là dữ liệu sở thích hay kỹ thuật, rủi ro thấp — dù vậy, gộp nhiều dữ liệu tưởng vô hại vẫn có thể nhận diện được người, nên đừng chủ quan.</p>",
+  "nen": "<ul><li>Việt Nam: NĐ 13/2023/NĐ-CP phân dữ liệu cá nhân cơ bản và nhạy cảm, có yêu cầu bảo vệ riêng.</li><li>Biện pháp: tối thiểu hoá, che (masking), mã hoá, ẩn danh hoá trước khi đưa vào huấn luyện hay prompt.</li><li>Không gửi dữ liệu định danh vào API LLM bên ngoài khi chưa có thoả thuận xử lý dữ liệu.</li></ul>",
+  "canh_bao": ""
+ },
+ "54": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Quyết định tự động ảnh hưởng lớn (vay vốn, tuyển dụng) → rủi ro cao cho quyền lợi con người</div><div class=\"st\">Cần: người dùng khiếu nại được, giám sát định kỳ (độ chính xác, thiên lệch), trách nhiệm giải trình rõ</div><div class=\"st\">A, C, D đều làm giảm khả năng kiểm soát</div><div class=\"warn\">⚠ Bẫy: C nghe «kỹ thuật» nhưng tốc độ không phải vấn đề cốt lõi khi quyết định ảnh hưởng tới quyền lợi</div>",
+  "fig": "",
+  "giang": "<p>Khi một thuật toán từ chối khoản vay, người bị ảnh hưởng cần biết lý do và có đường khiếu nại để người thật xem lại. Tổ chức cần giám sát định kỳ xem mô hình có thiên lệch theo giới tính, vùng miền hay không, và phải có người hay bộ phận chịu trách nhiệm. Không giải thích (A) và không lưu audit log (D) khiến không thể kiểm tra hay sửa sai; tăng tốc inference (C) không giải quyết rủi ro nào.</p>",
+  "nen": "<ul><li>EU AI Act xếp chấm điểm tín dụng cá nhân vào nhóm rủi ro cao — kèm nghĩa vụ giám sát của con người, quản lý rủi ro, lưu vết.</li><li>Ba trụ: giải thích được – khiếu nại được – có người chịu trách nhiệm.</li><li>Audit log ghi đầu vào, phiên bản model, kết quả và ai duyệt — để tái hiện quyết định khi có tranh chấp.</li></ul>",
+  "canh_bao": ""
+ },
+ "55": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Đặt P: «hệ thống bị tấn công», Q: «log có dấu hiệu bất thường»</div><div class=\"st\">Giả thiết: P → Q và ¬Q</div><div class=\"st\">Phủ định hệ quả (modus tollens): P → Q, ¬Q ⊢ ¬P → không bị tấn công</div><div class=\"warn\">⚠ Bẫy: chọn D vì nghĩ «không bất thường thì chưa chắc» — trong logic hình thức, khi chấp nhận P → Q là đúng thì ¬Q suy ra ¬P</div>",
+  "fig": "<table class=\"tb\"><tr><th>Dạng</th><th>Tiền đề</th><th>Kết luận</th><th>Hợp lệ?</th></tr><tr><td>Modus ponens</td><td>P → Q, P</td><td>Q</td><td class=\"ok\">Có</td></tr><tr><td>Modus tollens</td><td>P → Q, ¬Q</td><td>¬P</td><td class=\"ok\">Có — câu này</td></tr><tr><td>Khẳng định hệ quả</td><td>P → Q, Q</td><td>P</td><td class=\"bad\">Không</td></tr><tr><td>Phủ định tiền đề</td><td>P → Q, ¬P</td><td>¬Q</td><td class=\"bad\">Không</td></tr></table>",
+  "giang": "<p>Nếu tấn công thì nhất định log bất thường. Log không bất thường, vậy nếu đã bị tấn công thì mâu thuẫn với giả thiết — nên không bị tấn công. A trái với kết luận; C trái với dữ kiện. D là phản xạ thực tế (kẻ tấn công có thể xóa dấu vết), nhưng điều đó nghĩa là mệnh đề gốc sai, không phải suy luận sai — đề hỏi kết luận hợp logic từ các tiền đề đã cho.</p><p>Bẫy ngược thường gặp: biết log bất thường (Q) rồi kết luận bị tấn công (P) — đó là ngụy biện khẳng định hệ quả.</p>",
+  "nen": "<ul><li>Modus ponens: P → Q, P ⊢ Q. Modus tollens: P → Q, ¬Q ⊢ ¬P.</li><li>Sai: khẳng định hệ quả (Q ⊢ P) và phủ định tiền đề (¬P ⊢ ¬Q).</li><li>P → Q tương đương ¬Q → ¬P (phản đảo).</li></ul>",
+  "canh_bao": ""
+ },
+ "56": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Mệnh đề: ∀ đơn hàng x, x được kiểm tra</div><div class=\"st\">Phủ định: ∃ đơn hàng x, x KHÔNG được kiểm tra</div><div class=\"st\">→ «Có ít nhất một đơn hàng không được kiểm tra»</div><div class=\"warn\">⚠ Bẫy: A «không có đơn nào được kiểm tra» là mệnh đề đối lập cực đoan, mạnh hơn phủ định</div>",
+  "fig": "<table class=\"tb\"><tr><th>Tình huống</th><th>Gốc «tất cả kiểm tra»</th><th>B «có ít nhất 1 không»</th><th>A «không đơn nào»</th></tr><tr><td>Kiểm cả 10/10</td><td>Đúng</td><td class=\"ok\">Sai</td><td>Sai</td></tr><tr><td>Kiểm 9/10</td><td>Sai</td><td class=\"ok\">Đúng</td><td class=\"bad\">Sai — A hụt</td></tr><tr><td>Kiểm 0/10</td><td>Sai</td><td class=\"ok\">Đúng</td><td>Đúng</td></tr></table><p class=\"cap\">B luôn ngược giá trị với mệnh đề gốc; A thì không.</p>",
+  "giang": "<p>Phủ định đúng phải đúng khi và chỉ khi mệnh đề gốc sai. «Tất cả được kiểm tra» sai ngay khi có một đơn bị sót, nên phủ định là «tồn tại ít nhất một đơn không được kiểm tra». A chỉ là một trường hợp đặc biệt (sót tất cả). C «một số được kiểm tra» có thể đúng cùng lúc với mệnh đề gốc, nên không phải phủ định. D nói về cách kiểm tra, không liên quan đến giá trị chân lý.</p>",
+  "nen": "<ul><li>¬(∀x P(x)) ≡ ∃x ¬P(x); ¬(∃x P(x)) ≡ ∀x ¬P(x).</li><li>«Không phải tất cả» = «có ít nhất một không».</li><li>Kiểm nhanh: phủ định và mệnh đề gốc phải luôn trái giá trị chân lý trong mọi tình huống.</li></ul>",
+  "canh_bao": ""
+ },
+ "57": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Doanh thu tăng SAU khi có AI → mới chỉ là thứ tự thời gian</div><div class=\"st\">Có thể do yếu tố khác: mùa cao điểm, khuyến mãi, chiến dịch marketing, thị trường chung</div><div class=\"st\">Muốn kết luận nhân quả cần nhóm đối chứng (A/B test) hoặc phân tích loại trừ yếu tố gây nhiễu</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Mùa cao điểm / khuyến mãi</div><div class=\"arr\">→</div><div class=\"box bad\">Doanh thu tăng</div><div class=\"arr\">→</div><div class=\"box\">đồng thời: triển khai AI</div><div class=\"arr\">→</div><div class=\"box ok\">Cần nhóm đối chứng để tách</div></div>",
+  "giang": "<p>Lỗi «post hoc ergo propter hoc» — sau cái này nên vì cái này. Hai sự kiện liên tiếp hay cùng tăng chưa đủ chứng minh cái này gây ra cái kia; nếu doanh thu tăng đúng mùa Tết thì AI có thể chẳng đóng góp gì. Công kích cá nhân (A) là tấn công người nói; strawman (C) là bóp méo lập luận đối phương; lập luận vòng (D) lấy kết luận làm tiền đề. Câu trong đề không có các yếu tố đó.</p>",
+  "nen": "<ul><li>Tương quan ≠ nhân quả; cần đối chứng ngẫu nhiên hoặc phương pháp như difference-in-differences.</li><li>Biến gây nhiễu (confounder) tác động đồng thời lên cả «nguyên nhân» lẫn «kết quả».</li><li>Hồi quy về trung bình: tháng tệ thường được theo sau bởi tháng tốt hơn, dù không làm gì.</li></ul>",
+  "canh_bao": ""
+ },
+ "58": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Data minimization: chỉ thu thập dữ liệu thật sự cần cho mục đích đã xác định</div><div class=\"st\">Giữ trong thời gian cần thiết, rồi xóa hoặc ẩn danh</div><div class=\"st\">Ít dữ liệu hơn → ít rủi ro khi bị lộ, dễ tuân thủ</div><div class=\"warn\">⚠ Bẫy: A «càng nhiều càng tốt» là thói quen của dự án ML nhưng ngược nguyên tắc bảo vệ dữ liệu</div>",
+  "fig": "",
+  "giang": "<p>Tối thiểu hoá dữ liệu là nguyên tắc nền của bảo vệ dữ liệu cá nhân: mỗi trường dữ liệu thu thập phải trả lời được «dùng để làm gì». Dữ liệu không thu thì không thể bị lộ. A đi ngược nguyên tắc; C (không cần đồng ý) vi phạm quyền của chủ thể dữ liệu; D (luôn chia sẻ cho đối tác) tăng rủi ro và cần căn cứ pháp lý riêng.</p>",
+  "nen": "<ul><li>Đi cùng giới hạn mục đích: dữ liệu thu cho mục đích A không tự ý dùng cho B.</li><li>Kỹ thuật: thu dải tuổi thay vì ngày sinh, mã hoá giả danh thay vì tên thật.</li><li>Có trong GDPR và trong nguyên tắc xử lý của NĐ 13/2023/NĐ-CP.</li></ul>",
+  "canh_bao": ""
+ },
+ "59": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Quyết định ảnh hưởng quyền lợi + model không chắc → nguy cơ sai cao, hậu quả lớn</div><div class=\"st\">Chuyển người xem lại hoặc luồng an toàn (mặc định thận trọng)</div><div class=\"st\">Ghi log để kiểm toán và cải thiện model</div>",
+  "fig": "",
+  "giang": "<p>Đây là cùng nguyên tắc với câu 37, nhìn từ góc trách nhiệm: con người chịu hậu quả của quyết định cần được bảo vệ khỏi sai sót của máy ở những ca máy không chắc. Tự động quyết cho nhanh (A) đẩy rủi ro sang người dùng; không lưu log (C) xóa khả năng giải trình; ẩn kết quả (D) đi ngược minh bạch.</p>",
+  "nen": "<ul><li>Human oversight là yêu cầu cốt lõi cho hệ thống AI rủi ro cao (EU AI Act).</li><li>Luồng an toàn có thể là: giữ nguyên trạng thái, hỏi thêm thông tin, hoặc chuyển chuyên viên.</li><li>Đo tỉ lệ ca chuyển người duyệt — quá cao thì model chưa đủ tốt, quá thấp có thể ngưỡng quá lỏng.</li></ul>",
+  "canh_bao": ""
+ },
+ "60": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">1. Mục đích và minh bạch</div><div class=\"st\">Nêu rõ mục đích HỖ TRỢ (phát hiện sớm để giúp đỡ), không dùng để kỷ luật hay loại bỏ</div><div class=\"st\">Thông báo cho học sinh/phụ huynh dữ liệu nào được dùng; giải thích các yếu tố chính của điểm rủi ro</div><div class=\"hd\">2. Quyền riêng tư và tối thiểu hoá dữ liệu</div><div class=\"st\">Chỉ dùng dữ liệu cần thiết (điểm, chuyên cần); tránh dữ liệu nhạy cảm như sức khoẻ, hoàn cảnh gia đình nếu không bắt buộc</div><div class=\"st\">Phân quyền truy cập, mã hoá, thời hạn lưu trữ</div><div class=\"hd\">3. Công bằng</div><div class=\"st\">Kiểm tra sai số theo nhóm (vùng miền, giới tính, hoàn cảnh kinh tế); tránh dùng biến đại diện gián tiếp cho nhóm yếu thế</div><div class=\"st\">Tránh dán nhãn gây kỳ thị — điểm không hiển thị công khai</div><div class=\"hd\">4. Con người giám sát</div><div class=\"st\">Giáo viên/cố vấn xem lại trước mọi can thiệp; điểm rủi ro chỉ là một tín hiệu tham khảo</div><div class=\"hd\">5. An ninh, trách nhiệm, khiếu nại</div><div class=\"st\">Audit log ai xem, ai quyết; có đầu mối chịu trách nhiệm</div><div class=\"st\">Học sinh được khiếu nại, yêu cầu sửa dữ liệu sai; đánh giá lại mô hình định kỳ</div><div class=\"note\">Rubric (6 ý): privacy/tối thiểu hoá · fairness/bias · minh bạch/giải thích · an ninh/audit · human oversight · trách nhiệm/khiếu nại/sửa sai.</div>",
+  "fig": "<div class=\"cards\"><div class=\"card ok\"><b>Hỗ trợ</b><br>phát hiện sớm, gợi ý cố vấn</div><div class=\"card bad\"><b>Trừng phạt</b><br>kỷ luật, loại bỏ, công khai nhãn</div><div class=\"card\"><b>Luôn có</b><br>giáo viên xem lại · khiếu nại · kiểm tra bias</div></div>",
+  "giang": "<p>Chấm điểm rủi ro học sinh tác động trực tiếp lên người chưa thành niên và có thể theo họ lâu dài, nên mọi nguyên tắc AI có trách nhiệm đều áp dụng ở mức chặt nhất. Rủi ro lớn nhất là lời tiên tri tự ứng nghiệm: học sinh bị gắn nhãn «rủi ro cao» có thể bị đối xử khác, càng tụt lại. Vì vậy mục đích phải là hỗ trợ, điểm không công khai, và mọi can thiệp đều qua giáo viên.</p><p>Dữ liệu lịch sử có thể chứa thiên lệch (học sinh vùng khó khăn có điểm thấp hơn vì thiếu điều kiện, không phải vì năng lực), nên phải đo sai số theo nhóm và loại các biến đại diện gián tiếp. Bài làm đạt điểm cao khi phủ đủ 6 ý trong rubric, mỗi ý có biện pháp cụ thể chứ không chỉ nêu tên khái niệm.</p>",
+  "nen": "<ul><li>EU AI Act xếp hệ thống AI dùng trong giáo dục để đánh giá, tuyển chọn người học vào nhóm rủi ro cao.</li><li>Dữ liệu trẻ em: cần sự đồng ý của cha mẹ/người giám hộ theo quy định bảo vệ dữ liệu cá nhân.</li><li>Khung trả lời dạng này: Mục đích → Dữ liệu → Công bằng → Minh bạch → Con người → Trách nhiệm.</li></ul>",
+  "canh_bao": ""
+ }
+}

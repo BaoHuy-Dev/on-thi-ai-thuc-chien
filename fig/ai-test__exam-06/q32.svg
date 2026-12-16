@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="187.2pt" viewBox="0 0 460.8 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:35:00.826884</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2 
+L 460.8 187.2 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.76 157.996758 
+L 440.3376 157.996758 
+L 440.3376 27.24 
+L 14.76 27.24 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 14.76 157.996758 
+L 227.5488 157.996758 
+L 227.5488 27.24 
+L 14.76 27.24 
+z
+" clip-path="url(#p39adb784d9)" style="fill: #6e7781; opacity: 0.08; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 227.5488 157.996758 
+L 440.3376 157.996758 
+L 440.3376 27.24 
+L 227.5488 27.24 
+z
+" clip-path="url(#p39adb784d9)" style="fill: #1a7f37; opacity: 0.08; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m53310dca86" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m53310dca86" x="14.76" y="157.996758" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="14.76" y="173.005059" transform="rotate(-0 14.76 173.005059)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m53310dca86" x="99.87552" y="157.996758" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="99.87552" y="173.005059" transform="rotate(-0 99.87552 173.005059)">0,2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m53310dca86" x="184.99104" y="157.996758" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="184.99104" y="173.005059" transform="rotate(-0 184.99104 173.005059)">0,4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m53310dca86" x="270.10656" y="157.996758" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="270.10656" y="173.005059" transform="rotate(-0 270.10656 173.005059)">0,6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m53310dca86" x="355.22208" y="157.996758" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="355.22208" y="173.005059" transform="rotate(-0 355.22208 173.005059)">0,8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m53310dca86" x="440.3376" y="157.996758" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="440.3376" y="173.005059" transform="rotate(-0 440.3376 173.005059)">1</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_7">
+    <path d="M 227.5488 157.996758 
+L 227.5488 27.24 
+" clip-path="url(#p39adb784d9)" style="fill: none; stroke: #cf222e; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 14.76 157.996758 
+L 440.3376 157.996758 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="99.87552" y="72.328537" transform="rotate(-0 99.87552 72.328537)">0,2 → 0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: end; fill: #6e7781" x="202.014144" y="72.328537" transform="rotate(-0 202.014144 72.328537)">0,45 → 0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #1a7f37" x="231.804576" y="72.328537" transform="rotate(-0 231.804576 72.328537)">0,5 → 1</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="312.66432" y="72.328537" transform="rotate(-0 312.66432 72.328537)">0,7 → 1</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="397.77984" y="72.328537" transform="rotate(-0 397.77984 72.328537)">0,9 → 1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #cf222e" x="236.060352" y="135.452489" transform="rotate(-0 236.060352 135.452489)">threshold = 0,5 — dùng ≥ nên 0,5 → 1</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="121.1544" y="45.275415" transform="rotate(-0 121.1544 45.275415)">nhãn 0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="333.9432" y="45.275415" transform="rotate(-0 333.9432 45.275415)">nhãn 1</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="227.5488" y="21.24" transform="rotate(-0 227.5488 21.24)">label_by_threshold: score ≥ ngưỡng → 1</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="C0_0_4c79d130dc" d="M 0 5.477226 
+C 1.452577 5.477226 2.845856 4.900111 3.872983 3.872983 
+C 4.900111 2.845856 5.477226 1.452577 5.477226 -0 
+C 5.477226 -1.452577 4.900111 -2.845856 3.872983 -3.872983 
+C 2.845856 -4.900111 1.452577 -5.477226 0 -5.477226 
+C -1.452577 -5.477226 -2.845856 -4.900111 -3.872983 -3.872983 
+C -4.900111 -2.845856 -5.477226 -1.452577 -5.477226 0 
+C -5.477226 1.452577 -4.900111 2.845856 -3.872983 3.872983 
+C -2.845856 4.900111 -1.452577 5.477226 0 5.477226 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p39adb784d9)">
+     <use xlink:href="#C0_0_4c79d130dc" x="99.87552" y="94.872806" style="fill: #6e7781; stroke: #6e7781"/>
+    </g>
+    <g clip-path="url(#p39adb784d9)">
+     <use xlink:href="#C0_0_4c79d130dc" x="206.26992" y="94.872806" style="fill: #6e7781; stroke: #6e7781"/>
+    </g>
+    <g clip-path="url(#p39adb784d9)">
+     <use xlink:href="#C0_0_4c79d130dc" x="227.5488" y="94.872806" style="fill: #1a7f37; stroke: #1a7f37"/>
+    </g>
+    <g clip-path="url(#p39adb784d9)">
+     <use xlink:href="#C0_0_4c79d130dc" x="312.66432" y="94.872806" style="fill: #1a7f37; stroke: #1a7f37"/>
+    </g>
+    <g clip-path="url(#p39adb784d9)">
+     <use xlink:href="#C0_0_4c79d130dc" x="397.77984" y="94.872806" style="fill: #1a7f37; stroke: #1a7f37"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p39adb784d9">
+   <rect x="14.76" y="27.24" width="425.5776" height="130.756758"/>
+  </clipPath>
+ </defs>
+</svg>

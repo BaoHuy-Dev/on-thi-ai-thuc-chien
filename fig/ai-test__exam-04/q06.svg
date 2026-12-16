@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="446.4pt" height="201.6pt" viewBox="0 0 446.4 201.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:35:06.338712</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 201.6 
+L 446.4 201.6 
+L 446.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.007692 131.7456 
+L 426.392308 131.7456 
+L 426.392308 67.3296 
+L 20.007692 67.3296 
+z
+" clip-path="url(#p273b827ab6)" style="fill: #eef3fb; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.007692 131.7456 
+L 223.2 131.7456 
+L 223.2 67.3296 
+L 20.007692 67.3296 
+z
+" clip-path="url(#p273b827ab6)" style="fill: #1f6feb; opacity: 0.25; stroke: #1f6feb; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 20.007692 131.7456 
+L 60.646154 131.7456 
+L 60.646154 67.3296 
+L 20.007692 67.3296 
+z
+" clip-path="url(#p273b827ab6)" style="fill: #cf222e; opacity: 0.75; stroke: #cf222e; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(31.206923 96.914431)">A∩B</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(31.615126 107.077761)">0,10</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="141.923077" y="102.38428" transform="rotate(-0 141.923077 102.38428)">B (0,50)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #6e7781" transform="translate(286.946935 96.356643)">ngoài B — bị loại</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #6e7781" transform="translate(283.067248 107.91387)">khi đã biết B xảy ra</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 23.125529 147.8496 
+Q 121.604477 147.8496 220.083426 147.8496 
+" style="fill: none; stroke: #1f6feb; stroke-linecap: round"/>
+    <path d="M 27.525529 150.0496 
+L 23.125529 147.8496 
+L 27.525529 145.6496 
+" style="fill: none; stroke: #1f6feb; stroke-linecap: round"/>
+    <path d="M 215.683426 145.6496 
+L 220.083426 147.8496 
+L 215.683426 150.0496 
+" style="fill: none; stroke: #1f6feb; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="121.603846" y="170.3952" transform="rotate(-0 121.603846 170.3952)">không gian mới = B</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="223.2" y="48.0048" transform="rotate(-0 223.2 48.0048)">P(A | B) = 0,10 / 0,50 = 0,2 — A chiếm 1/5 vùng B</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="223.2" y="22.68" transform="rotate(-0 223.2 22.68)">Điều kiện B: thu không gian mẫu về vùng B</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p273b827ab6">
+   <rect x="11.88" y="28.68" width="422.64" height="161.04"/>
+  </clipPath>
+ </defs>
+</svg>

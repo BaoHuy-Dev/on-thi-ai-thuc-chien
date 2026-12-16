@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="475.2pt" height="194.4pt" viewBox="0 0 475.2 194.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:37:01.889707</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 194.4 
+L 475.2 194.4 
+L 475.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.406 117.168511 
+L 281.916 117.168511 
+L 281.916 59.078298 
+L 23.406 59.078298 
+z
+" clip-path="url(#pbcac4e3cf9)" style="fill: #1f6feb; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 281.916 117.168511 
+L 337.311 117.168511 
+L 337.311 59.078298 
+L 281.916 59.078298 
+z
+" clip-path="url(#pbcac4e3cf9)" style="fill: #bc4c00; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 337.311 117.168511 
+L 392.706 117.168511 
+L 392.706 59.078298 
+L 337.311 59.078298 
+z
+" clip-path="url(#pbcac4e3cf9)" style="fill: #1a7f37; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 337.311 120.799149 
+L 392.706 120.799149 
+L 392.706 55.44766 
+L 337.311 55.44766 
+L 337.311 120.799149 
+z
+" clip-path="url(#pbcac4e3cf9)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="152.661" y="90.760221" transform="rotate(-0 152.661 90.760221)">Train 70%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="152.661" y="152.592668" transform="rotate(-0 152.661 152.592668)">học tham số</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(302.542406 85.4236)">Val</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(299.526 96.121842)">15%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(283.622094 146.989524)">chọn model,</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(283.06768 157.732688)">siêu tham số</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(355.676469 85.362174)">Test</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI'; fill: #ffffff" transform="translate(354.921 96.060416)">15%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #1a7f37" transform="translate(400.092 86.038971)">đo MỘT lần</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #1a7f37" transform="translate(400.092 96.782135)">cuối cùng</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="237.6" y="33.66383" transform="rotate(-0 237.6 33.66383)">Dùng test để chọn model nhiều lần = test đã «rò» vào quá trình chọn → điểm đẹp ảo</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbcac4e3cf9">
+   <rect x="16.02" y="11.88" width="443.16" height="170.64"/>
+  </clipPath>
+ </defs>
+</svg>

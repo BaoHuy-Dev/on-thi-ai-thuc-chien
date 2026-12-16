@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="208.8pt" viewBox="0 0 432 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:38:12.881998</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.8 
+L 432 208.8 
+L 432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 60.5448 96.654545 
+L 112.48344 96.654545 
+L 112.48344 46.521818 
+L 60.5448 46.521818 
+z
+" clip-path="url(#p185a3dc886)" style="fill: #ddf4ff; stroke: #1f6feb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 112.48344 96.654545 
+L 164.42208 96.654545 
+L 164.42208 46.521818 
+L 112.48344 46.521818 
+z
+" clip-path="url(#p185a3dc886)" style="fill: #ffffff; stroke: #6e7781; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 60.5448 146.787273 
+L 112.48344 146.787273 
+L 112.48344 96.654545 
+L 60.5448 96.654545 
+z
+" clip-path="url(#p185a3dc886)" style="fill: #ddf4ff; stroke: #1f6feb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 112.48344 146.787273 
+L 164.42208 146.787273 
+L 164.42208 96.654545 
+L 112.48344 96.654545 
+z
+" clip-path="url(#p185a3dc886)" style="fill: #ffffff; stroke: #6e7781; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="86.51412" y="75.211229" transform="rotate(-0 86.51412 75.211229)">1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="138.45276" y="75.211229" transform="rotate(-0 138.45276 75.211229)">2</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #6e7781" x="44.56368" y="74.055955" transform="rotate(-0 44.56368 74.055955)">hàng 0</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="86.51412" y="125.343956" transform="rotate(-0 86.51412 125.343956)">3</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="138.45276" y="125.343956" transform="rotate(-0 138.45276 125.343956)">4</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #6e7781" x="44.56368" y="124.188683" transform="rotate(-0 44.56368 124.188683)">hàng 1</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="86.51412" y="38.809091" transform="rotate(-0 86.51412 38.809091)">cột 0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="138.45276" y="38.809091" transform="rotate(-0 138.45276 38.809091)">cột 1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(220.356 77.593349)">a[:, 0]</text>
+    <text style="font-size: 12px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(220.356 90.777411)">«mọi hàng, cột 0»</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'Segoe UI'; text-anchor: start; fill: #1a7f37" x="220.356" y="138.841229" transform="rotate(-0 220.356 138.841229)">→ [1, 3]</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start; fill: #cf222e" x="220.356" y="176.379474" transform="rotate(-0 220.356 176.379474)">a[0, :] (hàng 0) mới là [1, 2]</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="220.356" y="21.24" transform="rotate(-0 220.356 21.24)">Chỉ số [hàng, cột]: «:» nghĩa là lấy tất cả</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p185a3dc886">
+   <rect x="20.592" y="27.24" width="399.528" height="169.68"/>
+  </clipPath>
+ </defs>
+</svg>

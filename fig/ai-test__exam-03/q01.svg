@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="446.4pt" height="244.8pt" viewBox="0 0 446.4 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:36:54.986466</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 446.4 244.8 
+L 446.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 50.483242 214.965059 
+L 434.52 214.965059 
+L 434.52 27.24 
+L 50.483242 27.24 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 98.487837 214.965059 
+L 167.065829 214.965059 
+L 167.065829 85.904081 
+L 98.487837 85.904081 
+z
+" clip-path="url(#p7a2ad7cc8b)" style="fill: #6e7781"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 235.643822 214.965059 
+L 304.221814 214.965059 
+L 304.221814 54.225477 
+L 235.643822 54.225477 
+z
+" clip-path="url(#p7a2ad7cc8b)" style="fill: #1f6feb"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 235.643822 85.904081 
+L 304.221814 85.904081 
+L 304.221814 54.225477 
+L 235.643822 54.225477 
+z
+" clip-path="url(#p7a2ad7cc8b)" style="fill: #bc4c00"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="md4ed99e68b" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#md4ed99e68b" x="132.776833" y="214.965059" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="132.776833" y="230.644746" transform="rotate(-0 132.776833 230.644746)">Giá cũ (gốc)</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#md4ed99e68b" x="269.932818" y="214.965059" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="269.932818" y="230.26834" transform="rotate(-0 269.932818 230.26834)">Giá mới</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <defs>
+       <path id="me87a2d4a96" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="214.965059" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="218.969209" transform="rotate(-0 43.483242 218.969209)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="191.499426" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="195.503577" transform="rotate(-0 43.483242 195.503577)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="168.033794" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="172.037944" transform="rotate(-0 43.483242 172.037944)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="144.568162" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="148.572312" transform="rotate(-0 43.483242 148.572312)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="121.102529" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="125.10668" transform="rotate(-0 43.483242 125.10668)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="97.636897" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="101.641047" transform="rotate(-0 43.483242 101.641047)">100</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="74.171265" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="78.175415" transform="rotate(-0 43.483242 78.175415)">120</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="50.705632" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="54.709783" transform="rotate(-0 43.483242 54.709783)">140</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#me87a2d4a96" x="50.483242" y="27.24" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: end" x="43.483242" y="31.24415" transform="rotate(-0 43.483242 31.24415)">160</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="19.379238" y="121.102529" transform="rotate(-90 19.379238 121.102529)">Giá</text>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 50.483242 214.965059 
+L 50.483242 27.24 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 50.483242 214.965059 
+L 434.52 214.965059 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="132.776833" y="81.242576" transform="rotate(-0 132.776833 81.242576)">110</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="269.932818" y="49.563973" transform="rotate(-0 269.932818 49.563973)">137</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="269.932818" y="72.911459" transform="rotate(-0 269.932818 72.911459)">+27</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 347.98863 96.09967 
+Q 326.969392 83.878017 306.91668 72.218352 
+" style="fill: none; stroke: #bc4c00; stroke-linecap: round"/>
+    <path d="M 309.491944 76.144929 
+L 306.91668 72.218352 
+L 311.603101 72.514087 
+z
+" style="fill: #bc4c00; stroke: #bc4c00; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(331.653011 107.438584)">27 / 110 ≈ 24,5%</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(331.653011 121.102529)">(chia cho giá GỐC)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(331.653011 161.868171)">27 / 137 ≈ 19,7%</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(331.653011 173.900202)">(bẫy: chia giá mới)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="242.501621" y="21.24" transform="rotate(-0 242.501621 21.24)">Mức tăng 27 so với gốc 110</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a2ad7cc8b">
+   <rect x="50.483242" y="27.24" width="384.036758" height="187.725059"/>
+  </clipPath>
+ </defs>
+</svg>

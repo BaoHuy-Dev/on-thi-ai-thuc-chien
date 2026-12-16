@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="230.4pt" viewBox="0 0 518.4 230.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:35:56.476454</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.4 
+L 518.4 230.4 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.88 186.873516 
+L 245.782529 186.873516 
+L 245.782529 27.24 
+L 11.88 27.24 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m88e161c717" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m88e161c717" x="22.511933" y="186.873516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="22.511933" y="201.881816" transform="rotate(-0 22.511933 201.881816)">−4</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m88e161c717" x="57.95171" y="186.873516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="57.95171" y="201.881816" transform="rotate(-0 57.95171 201.881816)">−2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m88e161c717" x="93.391487" y="186.873516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="93.391487" y="201.881816" transform="rotate(-0 93.391487 201.881816)">0</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m88e161c717" x="128.831265" y="186.873516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="128.831265" y="201.881816" transform="rotate(-0 128.831265 201.881816)">2</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m88e161c717" x="164.271042" y="186.873516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="164.271042" y="201.881816" transform="rotate(-0 164.271042 201.881816)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m88e161c717" x="199.710819" y="186.873516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="199.710819" y="201.881816" transform="rotate(-0 199.710819 201.881816)">6</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m88e161c717" x="235.150596" y="186.873516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="235.150596" y="201.881816" transform="rotate(-0 235.150596 201.881816)">8</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="128.831265" y="216.340195" transform="rotate(-0 128.831265 216.340195)">đặc trưng x</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_8">
+    <path d="M 22.511933 179.56876 
+L 29.623594 179.393764 
+L 33.890591 179.10057 
+L 37.446421 178.623694 
+L 40.291086 177.9889 
+L 42.424584 177.298204 
+L 44.558082 176.362104 
+L 46.69158 175.113934 
+L 48.113913 174.070889 
+L 49.536245 172.830139 
+L 50.958577 171.365176 
+L 52.380909 169.648453 
+L 53.803241 167.651942 
+L 55.225574 165.347819 
+L 56.647906 162.709295 
+L 58.070238 159.71156 
+L 59.49257 156.332845 
+L 61.626068 150.513405 
+L 63.759567 143.763082 
+L 65.893065 136.0828 
+L 68.026563 127.5181 
+L 70.871228 114.897935 
+L 74.427058 97.761624 
+L 80.116387 69.995598 
+L 82.249885 60.514431 
+L 84.383384 52.075614 
+L 85.805716 47.190933 
+L 87.228048 43.002212 
+L 88.65038 39.586117 
+L 90.072712 37.006394 
+L 90.783878 36.046065 
+L 91.495045 35.311892 
+L 92.206211 34.807401 
+L 92.917377 34.535022 
+L 93.628543 34.496069 
+L 94.339709 34.69073 
+L 95.050875 35.118065 
+L 95.762041 35.776016 
+L 96.473207 36.661418 
+L 97.184373 37.770031 
+L 98.606706 40.634744 
+L 100.029038 44.316146 
+L 101.45137 48.745946 
+L 102.873702 53.843675 
+L 105.0072 62.543263 
+L 107.140699 72.209492 
+L 110.696529 89.528517 
+L 115.674692 113.794053 
+L 118.519356 126.515553 
+L 120.652855 135.173534 
+L 122.786353 142.955221 
+L 124.919851 149.809668 
+L 127.053349 155.731379 
+L 129.186848 160.752136 
+L 130.60918 163.627542 
+L 132.031512 166.151724 
+L 133.453844 168.350263 
+L 134.876176 170.250395 
+L 136.298509 171.880094 
+L 137.720841 173.2673 
+L 139.143173 174.439268 
+L 141.276671 175.850231 
+L 143.41017 176.916176 
+L 145.543668 177.708384 
+L 147.677166 178.287677 
+L 150.521831 178.814677 
+L 154.077661 179.205472 
+L 158.344658 179.44201 
+L 165.456319 179.580272 
+L 183.946637 179.617137 
+L 235.150596 179.617447 
+L 235.150596 179.617447 
+" clip-path="url(#p38e9fbfcdb)" style="fill: none; stroke: #1f6feb; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 22.511933 179.61739 
+L 60.914902 179.506053 
+L 68.026563 179.282793 
+L 73.004726 178.934508 
+L 77.271723 178.404703 
+L 80.827553 177.711068 
+L 83.672217 176.926465 
+L 86.516882 175.876431 
+L 88.65038 174.875546 
+L 90.783878 173.658217 
+L 92.917377 172.192345 
+L 95.050875 170.44491 
+L 97.184373 168.383013 
+L 99.317872 165.975145 
+L 101.45137 163.192695 
+L 103.584868 160.011641 
+L 105.718366 156.414386 
+L 107.851865 152.391652 
+L 109.985363 147.944347 
+L 112.830027 141.378229 
+L 115.674692 134.149568 
+L 119.230522 124.360603 
+L 124.919851 107.779751 
+L 129.186848 95.585884 
+L 132.031512 88.088729 
+L 134.16501 83.001812 
+L 136.298509 78.503247 
+L 137.720841 75.883945 
+L 139.143173 73.601734 
+L 140.565505 71.681587 
+L 141.987837 70.144808 
+L 143.41017 69.008633 
+L 144.832502 68.285912 
+L 146.254834 67.984864 
+L 147.677166 68.108923 
+L 149.099498 68.656674 
+L 150.521831 69.621877 
+L 151.944163 70.993587 
+L 153.366495 72.756361 
+L 154.788827 74.890547 
+L 156.211159 77.372646 
+L 158.344658 81.688452 
+L 160.478156 86.623203 
+L 163.32282 93.968729 
+L 166.878651 103.979691 
+L 176.12381 130.644521 
+L 178.968474 138.14155 
+L 181.813139 145.022492 
+L 184.657803 151.198563 
+L 186.791302 155.339803 
+L 188.9248 159.054718 
+L 191.058298 162.349938 
+L 193.191796 165.240942 
+L 195.325295 167.750153 
+L 197.458793 169.905088 
+L 199.592291 171.736607 
+L 201.72579 173.277363 
+L 203.859288 174.560456 
+L 205.992786 175.61833 
+L 208.837451 176.731655 
+L 211.682115 177.566553 
+L 214.526779 178.181962 
+L 218.08261 178.717939 
+L 222.349606 179.119993 
+L 228.038935 179.40337 
+L 235.150596 179.548963 
+L 235.150596 179.548963 
+" clip-path="url(#p38e9fbfcdb)" style="fill: none; stroke: #cf222e; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 11.88 186.873516 
+L 11.88 27.24 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 11.88 186.873516 
+L 245.782529 186.873516 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="128.831265" y="21.24" transform="rotate(-0 128.831265 21.24)">Data drift: P(x) đổi</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_10">
+     <path d="M 180.556436 38.983594 
+L 189.556436 38.983594 
+L 198.556436 38.983594 
+" style="fill: none; stroke: #1f6feb; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start" x="205.756436" y="42.133594" transform="rotate(-0 205.756436 42.133594)">lúc train</text>
+    </g>
+    <g id="line2d_11">
+     <path d="M 180.556436 52.189512 
+L 189.556436 52.189512 
+L 198.556436 52.189512 
+" style="fill: none; stroke: #cf222e; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start" x="205.756436" y="55.339512" transform="rotate(-0 205.756436 55.339512)">hiện tại</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 272.617471 186.873516 
+L 506.52 186.873516 
+L 506.52 27.24 
+L 272.617471 27.24 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="text_12">
+     <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="389.568735" y="199.199141" transform="rotate(-0 389.568735 199.199141)">x (vd thu nhập)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="text_13">
+     <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="266.029033" y="107.056758" transform="rotate(-90 266.029033 107.056758)">y (vd khả năng mua)</text>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <path d="M 283.249404 179.617447 
+L 287.588968 176.655786 
+L 291.928533 173.694125 
+L 296.268098 170.732464 
+L 300.607662 167.770804 
+L 304.947227 164.809143 
+L 309.286791 161.847482 
+L 313.626356 158.885821 
+L 317.96592 155.924161 
+L 322.305485 152.9625 
+L 326.645049 150.000839 
+L 330.984614 147.039178 
+L 335.324178 144.077517 
+L 339.663743 141.115857 
+L 344.003308 138.154196 
+L 348.342872 135.192535 
+L 352.682437 132.230874 
+L 357.022001 129.269214 
+L 361.361566 126.307553 
+L 365.70113 123.345892 
+L 370.040695 120.384231 
+L 374.380259 117.422571 
+L 378.719824 114.46091 
+L 383.059389 111.499249 
+L 387.398953 108.537588 
+L 391.738518 105.575927 
+L 396.078082 102.614267 
+L 400.417647 99.652606 
+L 404.757211 96.690945 
+L 409.096776 93.729284 
+L 413.43634 90.767624 
+L 417.775905 87.805963 
+L 422.115469 84.844302 
+L 426.455034 81.882641 
+L 430.794599 78.92098 
+L 435.134163 75.95932 
+L 439.473728 72.997659 
+L 443.813292 70.035998 
+L 448.152857 67.074337 
+L 452.492421 64.112677 
+L 456.831986 61.151016 
+L 461.17155 58.189355 
+L 465.511115 55.227694 
+L 469.85068 52.266034 
+L 474.190244 49.304373 
+L 478.529809 46.342712 
+L 482.869373 43.381051 
+L 487.208938 40.41939 
+L 491.548502 37.45773 
+L 495.888067 34.496069 
+" clip-path="url(#pb54964bce9)" style="fill: none; stroke: #1f6feb; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 283.249404 107.056758 
+L 287.588968 105.872094 
+L 291.928533 104.687429 
+L 296.268098 103.502765 
+L 300.607662 102.318101 
+L 304.947227 101.133436 
+L 309.286791 99.948772 
+L 313.626356 98.764108 
+L 317.96592 97.579443 
+L 322.305485 96.394779 
+L 326.645049 95.210115 
+L 330.984614 94.02545 
+L 335.324178 92.840786 
+L 339.663743 91.656122 
+L 344.003308 90.471457 
+L 348.342872 89.286793 
+L 352.682437 88.102129 
+L 357.022001 86.917465 
+L 361.361566 85.7328 
+L 365.70113 84.548136 
+L 370.040695 83.363472 
+L 374.380259 82.178807 
+L 378.719824 80.994143 
+L 383.059389 79.809479 
+L 387.398953 78.624814 
+L 391.738518 77.44015 
+L 396.078082 76.255486 
+L 400.417647 75.070821 
+L 404.757211 73.886157 
+L 409.096776 72.701493 
+L 413.43634 71.516829 
+L 417.775905 70.332164 
+L 422.115469 69.1475 
+L 426.455034 67.962836 
+L 430.794599 66.778171 
+L 435.134163 65.593507 
+L 439.473728 64.408843 
+L 443.813292 63.224178 
+L 448.152857 62.039514 
+L 452.492421 60.85485 
+L 456.831986 59.670185 
+L 461.17155 58.485521 
+L 465.511115 57.300857 
+L 469.85068 56.116193 
+L 474.190244 54.931528 
+L 478.529809 53.746864 
+L 482.869373 52.5622 
+L 487.208938 51.377535 
+L 491.548502 50.192871 
+L 495.888067 49.008207 
+" clip-path="url(#pb54964bce9)" style="fill: none; stroke: #cf222e; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 272.617471 186.873516 
+L 272.617471 27.24 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 272.617471 186.873516 
+L 506.52 186.873516 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="389.568735" y="21.24" transform="rotate(-0 389.568735 21.24)">Concept drift: P(y | x) đổi</text>
+   </g>
+   <g id="legend_2">
+    <g id="line2d_14">
+     <path d="M 280.717471 39.001875 
+L 289.717471 39.001875 
+L 298.717471 39.001875 
+" style="fill: none; stroke: #1f6feb; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start" x="305.917471" y="42.151875" transform="rotate(-0 305.917471 42.151875)">quan hệ cũ</text>
+    </g>
+    <g id="line2d_15">
+     <path d="M 280.717471 52.38375 
+L 289.717471 52.38375 
+L 298.717471 52.38375 
+" style="fill: none; stroke: #cf222e; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start" x="305.917471" y="55.53375" transform="rotate(-0 305.917471 55.53375)">quan hệ mới</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p38e9fbfcdb">
+   <rect x="11.88" y="27.24" width="233.902529" height="159.633516"/>
+  </clipPath>
+  <clipPath id="pb54964bce9">
+   <rect x="272.617471" y="27.24" width="233.902529" height="159.633516"/>
+  </clipPath>
+ </defs>
+</svg>
