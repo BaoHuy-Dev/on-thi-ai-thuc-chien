@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="489.6pt" height="216pt" viewBox="0 0 489.6 216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:35:50.791366</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 216 
+L 489.6 216 
+L 489.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.214815 101.61 
+L 432.481481 101.61 
+L 432.481481 81.51 
+L 46.214815 81.51 
+z
+" clip-path="url(#pa2b3ba0b48)" style="fill: #1a7f37; opacity: 0.25"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 174.97037 75.48 
+L 432.481481 75.48 
+L 432.481481 55.38 
+L 174.97037 55.38 
+z
+" clip-path="url(#pa2b3ba0b48)" style="fill: #bc4c00; opacity: 0.25"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 432.481481 101.61 
+L 466.816296 101.61 
+L 466.816296 55.38 
+L 432.481481 55.38 
+z
+" clip-path="url(#pa2b3ba0b48)" style="fill: #1f6feb; opacity: 0.3"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 46.214815 120.504 
+L 46.214815 110.856 
+" clip-path="url(#pa2b3ba0b48)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 174.97037 120.504 
+L 174.97037 110.856 
+" clip-path="url(#pa2b3ba0b48)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 432.481481 120.504 
+L 432.481481 110.856 
+" clip-path="url(#pa2b3ba0b48)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 48.213981 115.68 
+Q 256.513919 115.68 463.136807 115.68 
+" style="fill: none; stroke: #6e7781; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 458.736807 113.48 
+L 463.136807 115.68 
+L 458.736807 117.88 
+" style="fill: none; stroke: #6e7781; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'" transform="translate(32.152588 126.30001)">ngày 0</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'" transform="translate(26.713838 137.79)">triển khai</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle" x="174.97037" y="137.79" transform="rotate(-0 174.97037 137.79)">ngày 30</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle" x="432.481481" y="137.79" transform="rotate(-0 432.481481 137.79)">ngày 90</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="239.348148" y="91.56" transform="rotate(-0 239.348148 91.56)">có ngay: drift đầu vào, PSI điểm dự đoán, chất lượng dữ liệu</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #bc4c00" x="303.725926" y="65.43" transform="rotate(-0 303.725926 65.43)">chỉ số sớm: trễ hạn kỳ đầu</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(425.928576 35.16667)">nhãn vỡ nợ</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(435.073811 45.33)">→ AUC</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="239.348148" y="180" transform="rotate(-0 239.348148 180)">chỉ chờ AUC = 90 ngày «mù» nếu mô hình hỏng ngay từ đầu</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="243.64" y="21.24" transform="rotate(-0 243.64 21.24)">Nhãn đến chậm: giám sát thứ có trước nhãn</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa2b3ba0b48">
+   <rect x="11.88" y="27.24" width="463.52" height="176.88"/>
+  </clipPath>
+ </defs>
+</svg>
