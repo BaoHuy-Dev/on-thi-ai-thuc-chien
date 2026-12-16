@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="403.2pt" height="244.8pt" viewBox="0 0 403.2 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:39:25.642979</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 403.2 244.8 
+L 403.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 195.48 212.352 
+C 237.679117 212.352 278.155549 203.683303 307.994831 188.255089 
+C 337.834113 172.826875 354.6 151.898789 354.6 130.08 
+C 354.6 108.261211 337.834113 87.333125 307.994831 71.904911 
+C 278.155549 56.476697 237.679117 47.808 195.48 47.808 
+C 153.280883 47.808 112.804451 56.476697 82.965169 71.904911 
+C 53.125887 87.333125 36.36 108.261211 36.36 130.08 
+C 36.36 151.898789 53.125887 172.826875 82.965169 188.255089 
+C 112.804451 203.683303 153.280883 212.352 195.48 212.352 
+z
+" clip-path="url(#p8b7551ae84)" style="fill: #e6f4ea; stroke: #1a7f37; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 232.2 181.5 
+C 251.676516 181.5 270.357946 177.165652 284.129922 169.451545 
+C 297.901898 161.737438 305.64 151.273395 305.64 140.364 
+C 305.64 129.454605 297.901898 118.990562 284.129922 111.276455 
+C 270.357946 103.562348 251.676516 99.228 232.2 99.228 
+C 212.723484 99.228 194.042054 103.562348 180.270078 111.276455 
+C 166.498102 118.990562 158.76 129.454605 158.76 140.364 
+C 158.76 151.273395 166.498102 161.737438 180.270078 169.451545 
+C 194.042054 177.165652 212.723484 181.5 232.2 181.5 
+z
+" clip-path="url(#p8b7551ae84)" style="fill: #dbe9ff; stroke: #1f6feb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <defs>
+     <path id="mbdf0826327" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #cf222e"/>
+    </defs>
+    <g clip-path="url(#p8b7551ae84)">
+     <use xlink:href="#mbdf0826327" x="262.8" y="158.361" style="fill: #cf222e; stroke: #cf222e"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11.5px; font-family: 'Segoe UI'; text-anchor: start; fill: #1a7f37" x="70.02" y="112.083" transform="rotate(-0 70.02 112.083)">đã eKYC</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(207.318281 110.591209)">được nâng</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(212.114648 122.367)">hạn mức</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #cf222e" x="271.98" y="166.074" transform="rotate(-0 271.98 166.074)">Lan</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #6e7781" transform="translate(84.129961 147.687416)">eKYC nhưng</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #6e7781" transform="translate(87.817148 158.361)">chưa nâng</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="201.6" y="21.24" transform="rotate(-0 201.6 21.24)">«Chỉ eKYC mới được nâng»: tập «được nâng» nằm trong «eKYC»</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8b7551ae84">
+   <rect x="11.88" y="27.24" width="379.44" height="205.68"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -108,7 +108,7 @@ img.fig { max-width: 100%; display: block; margin: 8px auto; }
 .tb { border-collapse: collapse; } .tb td.ok { background: var(--ok-soft); } .tb td.bad { background: var(--bad-soft); }
 .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
 .flow { display: flex; gap: 4px; align-items: stretch; flex-wrap: wrap; margin: 8px 0; }
-.flow .box { flex: 1 1 120px; border: 1.5px solid var(--line); background: var(--card); font-size: 14px; display: flex; align-items: center; margin: 0; }
+.flow .box { flex: 1 1 120px; border: 1.5px solid var(--line); background: var(--card); font-size: 14px; display: block; margin: 0; }
 .flow .box.ok { border-color: var(--ok); background: var(--ok-soft); } .flow .box.bad { border-color: var(--bad); background: var(--bad-soft); }
 .flow .arr { align-self: center; color: var(--muted); }
 .cards { display: flex; gap: 10px; flex-wrap: wrap; } .card { border: 2px solid var(--line); border-radius: 8px; padding: 10px 14px; text-align: center; }
