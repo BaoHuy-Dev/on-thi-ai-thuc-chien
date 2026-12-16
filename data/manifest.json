@@ -44,7 +44,7 @@
    "n": 60,
    "points": 100.0,
    "parts": null,
-   "detail": false
+   "detail": true
   },
   {
    "id": "ai-test__exam-03",
@@ -440,7 +440,7 @@
    "n": 10,
    "points": 20,
    "parts": null,
-   "detail": false
+   "detail": true
   },
   {
    "id": "sat-that__de-sat-that-01",

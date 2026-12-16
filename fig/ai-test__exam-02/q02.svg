@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="475.2pt" height="172.8pt" viewBox="0 0 475.2 172.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:35:45.164286</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 172.8 
+L 475.2 172.8 
+L 475.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.485106 118.3728 
+L 66.629106 118.3728 
+L 66.629106 65.1888 
+L 21.485106 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1f6feb; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 69.510638 118.3728 
+L 114.654638 118.3728 
+L 114.654638 65.1888 
+L 69.510638 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1f6feb; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 117.53617 118.3728 
+L 162.68017 118.3728 
+L 162.68017 65.1888 
+L 117.53617 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1f6feb; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 165.561702 118.3728 
+L 210.705702 118.3728 
+L 210.705702 65.1888 
+L 165.561702 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1f6feb; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 213.587234 118.3728 
+L 258.731234 118.3728 
+L 258.731234 65.1888 
+L 213.587234 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1f6feb; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 261.612766 118.3728 
+L 306.756766 118.3728 
+L 306.756766 65.1888 
+L 261.612766 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1a7f37; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 309.638298 118.3728 
+L 354.782298 118.3728 
+L 354.782298 65.1888 
+L 309.638298 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1a7f37; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 357.66383 118.3728 
+L 402.80783 118.3728 
+L 402.80783 65.1888 
+L 357.66383 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1a7f37; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 405.689362 118.3728 
+L 450.833362 118.3728 
+L 450.833362 65.1888 
+L 405.689362 65.1888 
+z
+" clip-path="url(#p5b84e4eee3)" style="fill: #1a7f37; opacity: 0.85; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="44.057106" y="94.886269" transform="rotate(-0 44.057106 94.886269)">6</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="92.082638" y="94.886269" transform="rotate(-0 92.082638 94.886269)">6</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="140.10817" y="94.886269" transform="rotate(-0 140.10817 94.886269)">6</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="188.133702" y="94.886269" transform="rotate(-0 188.133702 94.886269)">6</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="236.159234" y="94.886269" transform="rotate(-0 236.159234 94.886269)">6</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="284.184766" y="94.886269" transform="rotate(-0 284.184766 94.886269)">6</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="332.210298" y="94.886269" transform="rotate(-0 332.210298 94.886269)">6</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="380.23583" y="94.886269" transform="rotate(-0 380.23583 94.886269)">6</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="428.261362" y="94.886269" transform="rotate(-0 428.261362 94.886269)">6</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="141.548936" y="49.2336" transform="rotate(-0 141.548936 49.2336)">Dev: 5 phần = 5 × 6 = 30</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="357.66383" y="49.2336" transform="rotate(-0 357.66383 49.2336)">Tester: 4 phần = 4 × 6 = 24</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle" x="237.6" y="142.3056" transform="rotate(-0 237.6 142.3056)">tổng 9 phần = 54 người  →  1 phần = 54 / 9 = 6</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="237.6" y="21.96" transform="rotate(-0 237.6 21.96)">Chia theo tỉ lệ: đổi «phần» ra người</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5b84e4eee3">
+   <rect x="11.88" y="27.96" width="451.44" height="132.96"/>
+  </clipPath>
+ </defs>
+</svg>
