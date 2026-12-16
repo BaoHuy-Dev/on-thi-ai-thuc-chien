@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="489.6pt" height="201.6pt" viewBox="0 0 489.6 201.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:17:33.734089</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 201.6 
+L 489.6 201.6 
+L 489.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.88 66.474286 
+L 467.1504 66.474286 
+L 467.1504 47.217143 
+L 11.88 47.217143 
+z
+" clip-path="url(#pecba9a9351)" style="fill: #eaeef2; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 175.777344 66.474286 
+L 216.75168 66.474286 
+L 216.75168 47.217143 
+L 175.777344 47.217143 
+z
+" clip-path="url(#pecba9a9351)" style="fill: #cf222e; opacity: 0.6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 11.88 104.988571 
+L 193.98816 104.988571 
+L 193.98816 85.731429 
+L 11.88 85.731429 
+z
+" clip-path="url(#pecba9a9351)" style="fill: #1f6feb; opacity: 0.35"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 193.98816 104.988571 
+L 376.09632 104.988571 
+L 376.09632 85.731429 
+L 193.98816 85.731429 
+z
+" clip-path="url(#pecba9a9351)" style="fill: #1a7f37; opacity: 0.35"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 11.88 162.76 
+L 221.304384 162.76 
+L 221.304384 143.502857 
+L 11.88 143.502857 
+z
+" clip-path="url(#pecba9a9351)" style="fill: #1f6feb; opacity: 0.35"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 166.671936 183.942857 
+L 376.09632 183.942857 
+L 376.09632 164.685714 
+L 166.671936 164.685714 
+z
+" clip-path="url(#pecba9a9351)" style="fill: #1a7f37; opacity: 0.35"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 166.671936 183.942857 
+L 221.304384 183.942857 
+L 221.304384 143.502857 
+L 166.671936 143.502857 
+L 166.671936 183.942857 
+z
+" clip-path="url(#pecba9a9351)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #bc4c00; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle" x="239.5152" y="37.588571" transform="rotate(-0 239.5152 37.588571)">tài liệu</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #ffffff" x="196.264512" y="59.168024" transform="rotate(-0 196.264512 59.168024)">câu X</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle" x="102.93408" y="97.707031" transform="rotate(-0 102.93408 97.707031)">không overlap: chunk 1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle" x="285.04224" y="97.744385" transform="rotate(-0 285.04224 97.744385)">chunk 2</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="193.98816" y="118.468571" transform="rotate(-0 193.98816 118.468571)">câu X bị cắt đôi</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle" x="102.93408" y="155.427835" transform="rotate(-0 102.93408 155.427835)">overlap 15%: chunk 1</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: middle" x="294.147648" y="176.69867" transform="rotate(-0 294.147648 176.69867)">chunk 2</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(394.307136 152.086416)">vùng chung chứa</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(394.307136 162.76)">trọn câu X</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="239.5152" y="21.96" transform="rotate(-0 239.5152 21.96)">Overlap giữ ý nằm ở ranh giới chunk</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pecba9a9351">
+   <rect x="11.88" y="27.96" width="455.2704" height="161.76"/>
+  </clipPath>
+ </defs>
+</svg>

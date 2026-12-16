@@ -317,7 +317,7 @@ function revealHTML(q, i) {
   if (q.long) h += `<div class="sec">Giải thích chi tiết</div><div class="long">${md(q.long)}</div>`;
   const d = DET && DET[i + 1];
   if (d) {
-    h += `<div class="detail"><div class="sec">Lời giải chi tiết (bổ sung)</div>${d.steps}`;
+    h += `<div class="detail"><div class="sec">Lời giải chi tiết (bổ sung)</div>${d.canh_bao ? `<div class="box warn"><b>Lưu ý về đáp án gốc:</b> ${d.canh_bao}</div>` : ''}${d.steps}`;
     if (d.fig) h += `<div class="sec">Hình minh hoạ</div><div>${d.fig}</div>`;
     if (d.giang) h += `<div class="sec">Giảng giải</div>${d.giang}`;
     if (d.nen) h += `<div class="sec">Kiến thức nền</div>${d.nen}`;
