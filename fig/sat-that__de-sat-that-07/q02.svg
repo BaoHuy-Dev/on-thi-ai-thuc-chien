@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="446.4pt" height="244.8pt" viewBox="0 0 446.4 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:39:23.687114</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 446.4 244.8 
+L 446.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 185.111111 197.37037 
+C 204.640275 197.37037 223.372203 189.611352 237.181407 175.802148 
+C 250.990611 161.992944 258.74963 143.261015 258.74963 123.731852 
+C 258.74963 104.202688 250.990611 85.47076 237.181407 71.661556 
+C 223.372203 57.852352 204.640275 50.093333 185.111111 50.093333 
+C 165.581948 50.093333 146.850019 57.852352 133.040815 71.661556 
+C 119.231611 85.47076 111.472593 104.202688 111.472593 123.731852 
+C 111.472593 143.261015 119.231611 161.992944 133.040815 175.802148 
+C 146.850019 189.611352 165.581948 197.37037 185.111111 197.37037 
+z
+" clip-path="url(#p70fbe19e14)" style="fill: #1f6feb; opacity: 0.18; stroke: #1f6feb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 261.288889 197.37037 
+C 280.818052 197.37037 299.549981 189.611352 313.359185 175.802148 
+C 327.168389 161.992944 334.927407 143.261015 334.927407 123.731852 
+C 334.927407 104.202688 327.168389 85.47076 313.359185 71.661556 
+C 299.549981 57.852352 280.818052 50.093333 261.288889 50.093333 
+C 241.759725 50.093333 223.027797 57.852352 209.218593 71.661556 
+C 195.409389 85.47076 187.65037 104.202688 187.65037 123.731852 
+C 187.65037 143.261015 195.409389 161.992944 209.218593 175.802148 
+C 223.027797 189.611352 241.759725 197.37037 261.288889 197.37037 
+z
+" clip-path="url(#p70fbe19e14)" style="fill: #bc4c00; opacity: 0.18; stroke: #bc4c00; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(129.592185 115.036158)">chỉ Toán</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(128.541169 126.804225)">0,3 − 0,1</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #1f6feb" transform="translate(137.170153 138.572291)">= 0,2</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(275.603362 115.036158)">chỉ Code</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(275.818206 126.804225)">0,2 − 0,1</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(284.44719 138.572291)">= 0,1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI'; fill: #8250df" transform="translate(208.248594 120.920192)">cả hai</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI'; fill: #8250df" transform="translate(215.383125 132.688258)">0,1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="141.943704" y="42.475556" transform="rotate(-0 141.943704 42.475556)">Trượt Toán 0,3</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #bc4c00" x="304.456296" y="42.475556" transform="rotate(-0 304.456296 42.475556)">Trượt Code 0,2</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="223.2" y="217.684444" transform="rotate(-0 223.2 217.684444)">P(ít nhất một) = 0,2 + 0,1 + 0,1 = 0,4</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="223.2" y="21.24" transform="rotate(-0 223.2 21.24)">Phần giao chỉ được đếm một lần</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p70fbe19e14">
+   <rect x="60.687407" y="27.24" width="325.025185" height="205.68"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="446.4pt" height="244.8pt" viewBox="0 0 446.4 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:39:37.127368</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 446.4 244.8 
+L 446.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 223.2 203.64 
+C 262.025734 203.64 299.266493 194.898811 326.720433 179.341579 
+C 354.174372 163.784346 369.6 142.681249 369.6 120.68 
+C 369.6 98.678751 354.174372 77.575654 326.720433 62.018421 
+C 299.266493 46.461189 262.025734 37.72 223.2 37.72 
+C 184.374266 37.72 147.133507 46.461189 119.679567 62.018421 
+C 92.225628 77.575654 76.8 98.678751 76.8 120.68 
+C 76.8 142.681249 92.225628 163.784346 119.679567 179.341579 
+C 147.133507 194.898811 184.374266 203.64 223.2 203.64 
+z
+" clip-path="url(#pc3a12744e4)" style="fill: #1f6feb; opacity: 0.12; stroke: #1f6feb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 169.52 164.6 
+C 186.344485 164.6 202.482147 159.972312 214.378854 151.73613 
+C 226.275561 143.499948 232.96 132.32772 232.96 120.68 
+C 232.96 109.03228 226.275561 97.860052 214.378854 89.62387 
+C 202.482147 81.387688 186.344485 76.76 169.52 76.76 
+C 152.695515 76.76 136.557853 81.387688 124.661146 89.62387 
+C 112.764439 97.860052 106.08 109.03228 106.08 120.68 
+C 106.08 132.32772 112.764439 143.499948 124.661146 151.73613 
+C 136.557853 159.972312 152.695515 164.6 169.52 164.6 
+z
+" clip-path="url(#pc3a12744e4)" style="fill: #1a7f37; opacity: 0.25; stroke: #1a7f37; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <defs>
+     <path id="m43e7a08e2c" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #8250df"/>
+    </defs>
+    <g clip-path="url(#pc3a12744e4)">
+     <use xlink:href="#m43e7a08e2c" x="159.76" y="137.76" style="fill: #8250df; stroke: #8250df"/>
+    </g>
+   </g>
+   <g id="line2d_2">
+    <g clip-path="url(#pc3a12744e4)">
+     <use xlink:href="#m43e7a08e2c" x="291.52" y="135.32" style="fill: #8250df; stroke: #8250df"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #1f6feb" x="301.28" y="59.68" transform="rotate(-0 301.28 59.68)">Nộp đủ 10 bài</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="169.52" y="108.48" transform="rotate(-0 169.52 108.48)">Đạt chứng chỉ</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #8250df" x="167.08" y="142.64" transform="rotate(-0 167.08 142.64)">Lan?</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #8250df" x="298.84" y="140.2" transform="rotate(-0 298.84 140.2)">Lan?</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="223.2" y="220.72" transform="rotate(-0 223.2 220.72)">Lan nằm trong vùng xanh dương, nhưng có thể ở trong hoặc ngoài vùng xanh lá</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="223.2" y="21.96" transform="rotate(-0 223.2 21.96)">«Đạt → nộp đủ»: tập Đạt nằm trong tập Nộp đủ</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc3a12744e4">
+   <rect x="57.28" y="27.96" width="331.84" height="204.96"/>
+  </clipPath>
+ </defs>
+</svg>
