@@ -130,3 +130,14 @@ img.fig { max-width: 100%; display: block; margin: 8px auto; }
 .modal .row { justify-content: flex-end; margin-top: 14px; }
 .choose label { display: block; border: 1.5px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 8px 0; cursor: pointer; }
 .choose label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+
+/* điện thoại: thanh trên gọn, chỉ giữ giờ và nút */
+@media (max-width: 700px) {
+  .top { padding: 6px 10px; gap: 4px 8px; }
+  .brand { font-size: 15px; width: 100%; }
+  .bar { justify-content: flex-start; gap: 6px; flex-wrap: nowrap; overflow-x: auto; }
+  .bar > .muted, .bar > .pill { display: none; }
+  .bar .btn.small { padding: 3px 8px; font-size: 13px; white-space: nowrap; }
+  .timer { font-size: 15px; padding: 2px 8px; }
+  .wrap { padding: 12px; } .q { padding: 14px; } .side { max-height: none; }
+}
