@@ -1,0 +1,554 @@
+{
+ "groups": [
+  {
+   "id": "sat-that",
+   "name": "Đề sát thật (Sổ tay)"
+  },
+  {
+   "id": "luyen-nhanh",
+   "name": "Luyện nhanh"
+  },
+  {
+   "id": "hieubui__1",
+   "name": "ĐGNL — bộ đề anh Hiếu"
+  },
+  {
+   "id": "hieubui__2",
+   "name": "Chuyên đề — bộ đề anh Hiếu"
+  },
+  {
+   "id": "ai-test",
+   "name": "AI-TEST"
+  }
+ ],
+ "sets": [
+  {
+   "id": "ai-test__exam-01",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-01.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #01",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-02",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-02.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #02",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-03",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-03.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #03",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-04",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-04.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #04",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-05",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-05.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #05",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-06",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-06.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #06",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-07",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-07.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #07",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-08",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-08.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #08",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-09",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-09.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #09",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "ai-test__exam-10",
+   "group": "ai-test",
+   "path": "exams/ai-test/exam-10.json",
+   "title": "Bài kiểm tra ôn tập AI thực chiến #10",
+   "desc": "60 câu theo 4 module: toán định lượng, Python/NumPy/Pandas, AI/product AI, logic & responsible AI.",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "hieubui__1-e01",
+   "group": "hieubui__1",
+   "path": "exams/hieubui/1-e01.json",
+   "title": "ĐGNL-01 · Đánh giá đầu vào",
+   "desc": "Toán và tư duy định lượng — 20% (12 trắc nghiệm · 2 tự luận) · Lập trình và xử lý dữ liệu — 30% (16 trắc nghiệm · 2 code) · Kiến thức AI và sản phẩm AI — 32% (19 trắc nghiệm · 1 tự luận) · Logic, đạo đức và hành vi — 18% (7 trắc nghiệm · 1 tự luận)",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "hieubui__1-e02",
+   "group": "hieubui__1",
+   "path": "exams/hieubui/1-e02.json",
+   "title": "ĐGNL-02 · Chuẩn cấu trúc AI-TEST",
+   "desc": "Toán và tư duy định lượng — 10% (10 trắc nghiệm) · Lập trình và xử lý dữ liệu — 35% (20 trắc nghiệm · 2 code) · Kiến thức AI và sản phẩm AI — 35% (18 trắc nghiệm · 2 tự luận) · Logic, đạo đức và hành vi — 20% (7 trắc nghiệm · 1 tự luận)",
+   "minutes": 90,
+   "n": 60,
+   "points": 100,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "hieubui__1-e03",
+   "group": "hieubui__1",
+   "path": "exams/hieubui/1-e03.json",
+   "title": "ĐGNL-03 · Tổng hợp mốc 1 tháng",
+   "desc": "Toán và tư duy định lượng — 16% (12 trắc nghiệm) · Lập trình và xử lý dữ liệu — 30% (17 trắc nghiệm · 1 code) · Kiến thức AI và sản phẩm AI — 36% (19 trắc nghiệm · 1 tự luận) · Logic, đạo đức và hành vi — 18% (9 trắc nghiệm · 1 tự luận)",
+   "minutes": 90,
+   "n": 60,
+   "points": 100,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "hieubui__1-e04",
+   "group": "hieubui__1",
+   "path": "exams/hieubui/1-e04.json",
+   "title": "ĐGNL-04 · Năng lực theo 5 lĩnh vực AI",
+   "desc": "Agentic — 22% (13 câu) · RAG & Data — 23% (14 câu) · MLOps & Infra — 22% (13 câu) · Product & ROI — 20% (12 câu) · Fundamentals & Eval — 13% (8 câu)",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "hieubui__1-e05",
+   "group": "hieubui__1",
+   "path": "exams/hieubui/1-e05.json",
+   "title": "ĐGNL-05 · Tình huống nghề nghiệp (SFIA L3–L4)",
+   "desc": "Toán và tư duy định lượng — 20% (12 trắc nghiệm) · Lập trình và xử lý dữ liệu — 25% (16 trắc nghiệm) · Kiến thức AI và sản phẩm AI — 35% (19 trắc nghiệm · 1 tự luận) · Logic, đạo đức và hành vi — 20% (11 trắc nghiệm · 1 tự luận)",
+   "minutes": 90,
+   "n": 60,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "hieubui__1-e06",
+   "group": "hieubui__1",
+   "path": "exams/hieubui/1-e06.json",
+   "title": "ĐGNL-06 · Tổng hợp nâng cao mốc 3 tháng",
+   "desc": "Toán và tư duy định lượng — 15% (10 trắc nghiệm) · Lập trình và xử lý dữ liệu — 28% (17 trắc nghiệm · 1 code) · Kiến thức AI và sản phẩm AI — 40% (20 trắc nghiệm · 2 tự luận) · Logic, đạo đức và hành vi — 17% (10 trắc nghiệm)",
+   "minutes": 90,
+   "n": 60,
+   "points": 100,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t01",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t01.json",
+   "title": "CĐ-01 · Đại số tuyến tính",
+   "desc": "Vector, tích vô hướng, chuẩn, cosine — 20% · Ma trận: nhân, chuyển vị, hạng, định thức, nghịch đảo — 30% · Hệ phương trình, độc lập tuyến tính — 15% · Trị riêng, vector riêng, chéo hóa — 20% · SVD, PCA, xấp xỉ hạng thấp — 15%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t02",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t02.json",
+   "title": "CĐ-02 · Giải tích và tối ưu",
+   "desc": "Đạo hàm, quy tắc chuỗi — 25% · Đạo hàm riêng, gradient, Jacobian, Hessian — 25% · Gradient descent, learning rate, momentum, Adam — 25% · Hàm mất mát, sigmoid, softmax, lan truyền ngược — 25%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t03",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t03.json",
+   "title": "CĐ-03 · Xác suất",
+   "desc": "Tổ hợp, xác suất cơ bản — 15% · Xác suất có điều kiện, Bayes, tỉ lệ nền — 30% · Biến ngẫu nhiên, kỳ vọng, phương sai — 25% · Phân phối Bernoulli, nhị thức, Poisson, chuẩn — 30%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t04",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t04.json",
+   "title": "CĐ-04 · Thống kê và kiểm định A/B",
+   "desc": "Thống kê mô tả: trung vị, phân vị, độ lệch — 15% · Sai số chuẩn, khoảng tin cậy — 20% · Kiểm định, p-value, sai lầm loại I/II, power — 25% · Thiết kế A/B: cỡ mẫu, SRM, nhìn trộm, đa so sánh — 30% · Tương quan, nhân quả, nghịch lý Simpson — 10%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t05",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t05.json",
+   "title": "CĐ-05 · Lập trình Python",
+   "desc": "Kiểu dữ liệu, list/dict/set/tuple, slicing — 25% · Mutability, aliasing, tham số mặc định — 20% · Hàm, comprehension, generator, closure — 25% · Ngoại lệ, chuỗi, regex — 15% · OOP, dataclass — 15%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t06",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t06.json",
+   "title": "CĐ-06 · Xử lý dữ liệu với pandas",
+   "desc": "Đọc, lọc dữ liệu (loc, iloc, query) — 25% · groupby, agg, pivot, transform — 30% · merge, concat — 20% · Dữ liệu thiếu, kiểu dữ liệu, thời gian — 25%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t07",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t07.json",
+   "title": "CĐ-07 · NumPy và độ phức tạp thuật toán",
+   "desc": "ndarray, shape, axis, broadcasting — 30% · Vector hóa so với vòng lặp — 15% · Big-O: vòng lặp, đệ quy, cấu trúc dữ liệu — 30% · Tìm kiếm, sắp xếp, hash, heap, hai con trỏ — 25%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t08",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t08.json",
+   "title": "CĐ-08 · SQL cho phân tích dữ liệu",
+   "desc": "SELECT, WHERE, ORDER BY, NULL — 15% · Các loại JOIN — 25% · GROUP BY, HAVING, hàm gộp — 25% · Window function (ROW_NUMBER, LAG, SUM OVER) — 20% · CTE, truy vấn con, index — 15%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t09",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t09.json",
+   "title": "CĐ-09 · Học máy và đánh giá mô hình",
+   "desc": "Chia dữ liệu, rò rỉ dữ liệu — 20% · Hồi quy, logistic, cây, ensemble, kNN, k-means — 25% · Overfitting, bias–variance, regularization, cross-validation — 20% · Precision/recall/F1, ROC/PR-AUC, RMSE, ngưỡng — 25% · Mất cân bằng lớp, đặc trưng — 10%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t10",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t10.json",
+   "title": "CĐ-10 · LLM, RAG và Agent",
+   "desc": "Transformer, attention, token, sampling — 20% · Embedding, tìm kiếm vector, hybrid, rerank — 20% · RAG: chunking, đánh giá (recall@k, nDCG, faithfulness) — 25% · Agent: gọi tool, ReAct, giới hạn bước, HITL — 20% · Prompt injection, guardrails — 15%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t11",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t11.json",
+   "title": "CĐ-11 · MLOps và vận hành mô hình",
+   "desc": "Serving: batching, cache, lượng tử hóa, p95, TTFT — 25% · CI/CD, cổng eval, quản lý phiên bản dữ liệu và model — 20% · Giám sát: drift, canary, rollback — 25% · Chi phí/1K request, GPU, ROI — 20% · Docker, tái lập kết quả — 10%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "hieubui__2-t12",
+   "group": "hieubui__2",
+   "path": "exams/hieubui/2-t12.json",
+   "title": "CĐ-12 · Logic, đạo đức và pháp lý AI",
+   "desc": "Logic mệnh đề, phản đảo, lượng từ, De Morgan — 30% · Ngụy biện, tương quan và nhân quả — 15% · Dữ liệu cá nhân (Luật BVDLCN 2025, nguyên tắc GDPR) — 20% · Công bằng, minh bạch, giám sát con người — 20% · EU AI Act theo mức rủi ro, OWASP LLM Top 10 — 15%",
+   "minutes": 45,
+   "n": 30,
+   "points": 100.0,
+   "parts": {
+    "A": "Nhận biết",
+    "B": "Thông hiểu",
+    "C": "Vận dụng",
+    "D": "Vận dụng cao"
+   },
+   "detail": false
+  },
+  {
+   "id": "luyen-nhanh__1-toan-tinh-tay",
+   "group": "luyen-nhanh",
+   "path": "exams/luyen-nhanh/1-toan-tinh-tay.json",
+   "title": "Luyện nhanh · Toán tính tay (32 câu điền số)",
+   "desc": "Đủ các dạng tính tay của Phần A, sắp từ dễ đến khó. Mỗi câu có lời giải từng bước.",
+   "minutes": 40,
+   "n": 32,
+   "points": 32,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "luyen-nhanh__2-code-viet-tay",
+   "group": "luyen-nhanh",
+   "path": "exams/luyen-nhanh/2-code-viet-tay.json",
+   "title": "Luyện nhanh · Code viết tay (10 bài)",
+   "desc": "10 mẫu code hay ra nhất: dict đếm, khử trùng, top-k, hai con trỏ, pandas groupby/transform, SQL LEFT JOIN và window. Viết ra giấy trước rồi mới gõ.",
+   "minutes": 60,
+   "n": 10,
+   "points": 20,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-01",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-01.json",
+   "title": "Đề sát thật 01 · Tổng hợp",
+   "desc": "55 câu theo đúng cấu trúc 4 phần và thang điểm 20/30/32/18, ngữ cảnh ngân hàng, TMĐT, bảo hiểm.",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": true
+  },
+  {
+   "id": "sat-that__de-sat-that-02",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-02.json",
+   "title": "Đề sát thật 02 · Tổng hợp",
+   "desc": "55 câu theo đúng cấu trúc 4 phần, ngữ cảnh giáo dục, y tế, logistics; nhiều câu điền số tính tay.",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-03",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-03.json",
+   "title": "Đề sát thật 03 · Viễn thông",
+   "desc": "Ngữ cảnh nhà mạng. Nhiều câu đảo chiều câu hỏi (hỏi NPV thay vì PPV, hỏi giá gốc thay vì giá sau giảm).",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-04",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-04.json",
+   "title": "Đề sát thật 04 · Y tế",
+   "desc": "Ngữ cảnh bệnh viện. Nhiều câu đảo điều kiện (P(A|B) vs P(B|A)), bẫy quên bias, quên chi phí vận hành, NULL trong NOT IN.",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-05",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-05.json",
+   "title": "Đề sát thật 05 · Ngân hàng",
+   "desc": "Ngữ cảnh ngân hàng, thẻ, cho vay. Nhiều câu cài 'mồi nhử' bằng con số đẹp (accuracy tổng, 0 lỗi, p = 0,03 ở phân khúc).",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-06",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-06.json",
+   "title": "Đề sát thật 06 · TMĐT và logistics",
+   "desc": "Ngữ cảnh sàn TMĐT, kho vận. Nhiều câu có đáp án 'đúng một nửa' và chi tiết đánh lạc hướng (cùng số chiều, dict tra O(1), +6% chuyển đổi).",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-07",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-07.json",
+   "title": "Đề sát thật 07 · Giáo dục",
+   "desc": "Ngữ cảnh trung tâm đào tạo, edtech. Bẫy thứ tự phép logic, MDE tương đối, peeking, RANGE trong window function, Simpson.",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-08",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-08.json",
+   "title": "Đề sát thật 08 · Sản xuất",
+   "desc": "Ngữ cảnh nhà máy, kiểm lỗi, bảo trì. Nhiều câu kiểm tra 'đúng một nửa': đạt độ trễ mà hỏng lỗi hiếm, chỉ số tổng tăng mà lát cắt quan trọng tụt.",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  },
+  {
+   "id": "sat-that__de-sat-that-09",
+   "group": "sat-that",
+   "path": "exams/sat-that/de-sat-that-09.json",
+   "title": "Đề sát thật 09 · Tổng hợp nâng cao",
+   "desc": "Đề khó nhất: nhiều câu vận dụng cao ghép 2–3 dạng (Bayes hai tầng, Holm, CI chênh lệch, join đếm trùng, CoW pandas, bộ ba nguy hiểm). Làm sau cùng.",
+   "minutes": 90,
+   "n": 55,
+   "points": 100.0,
+   "parts": null,
+   "detail": false
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="532.8pt" height="187.2pt" viewBox="0 0 532.8 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T14:54:15.644139</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2 
+L 532.8 187.2 
+L 532.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.574 50.697 
+L 64.905 50.697 
+L 64.905 30.267 
+L 41.574 30.267 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 64.905 50.697 
+L 88.236 50.697 
+L 88.236 30.267 
+L 64.905 30.267 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 151.866 50.697 
+L 175.197 50.697 
+L 175.197 30.267 
+L 151.866 30.267 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 175.197 50.697 
+L 198.528 50.697 
+L 198.528 30.267 
+L 175.197 30.267 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 198.528 50.697 
+L 221.859 50.697 
+L 221.859 30.267 
+L 198.528 30.267 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 41.574 132.417 
+L 64.905 132.417 
+L 64.905 111.987 
+L 41.574 111.987 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 64.905 132.417 
+L 88.236 132.417 
+L 88.236 111.987 
+L 64.905 111.987 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 151.866 111.987 
+L 175.197 111.987 
+L 175.197 91.557 
+L 151.866 91.557 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 175.197 111.987 
+L 198.528 111.987 
+L 198.528 91.557 
+L 175.197 91.557 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 198.528 111.987 
+L 221.859 111.987 
+L 221.859 91.557 
+L 198.528 91.557 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 151.866 152.847 
+L 175.197 152.847 
+L 175.197 132.417 
+L 151.866 132.417 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 175.197 152.847 
+L 198.528 152.847 
+L 198.528 132.417 
+L 175.197 132.417 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 198.528 152.847 
+L 221.859 152.847 
+L 221.859 132.417 
+L 198.528 132.417 
+z
+" clip-path="url(#p5ca86ee1a0)" style="fill: #ffffff; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Segoe UI'; text-anchor: start" x="20.364" y="40.482" transform="rotate(-0 20.364 40.482)">m</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="53.2395" y="43.32868" transform="rotate(-0 53.2395 43.32868)">•</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="76.5705" y="43.32868" transform="rotate(-0 76.5705 43.32868)">•</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="163.5315" y="43.32868" transform="rotate(-0 163.5315 43.32868)">1</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="186.8625" y="43.32868" transform="rotate(-0 186.8625 43.32868)">0</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="210.1935" y="43.32868" transform="rotate(-0 210.1935 43.32868)">0</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 54.65385 41.355229 
+Q 101.757005 8.044327 149.257761 38.775628 
+" style="fill: none; stroke: #cf222e; stroke-linecap: round"/>
+    <path d="M 146.758523 34.538434 
+L 149.257761 38.775628 
+L 144.368464 38.232702 
+z
+" style="fill: #cf222e; stroke: #cf222e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 78.353932 42.471007 
+Q 114.111648 41.503515 148.75174 40.566262 
+" style="fill: none; stroke: #cf222e; stroke-linecap: round"/>
+    <path d="M 144.293846 38.486074 
+L 148.75174 40.566262 
+L 144.412853 42.884464 
+z
+" style="fill: #cf222e; stroke: #cf222e; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #cf222e" x="232.464" y="44.288172" transform="rotate(-0 232.464 44.288172)">← hai hàng cùng trỏ MỘT list</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Segoe UI'; text-anchor: start" x="20.364" y="122.202" transform="rotate(-0 20.364 122.202)">n</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="53.2395" y="125.04868" transform="rotate(-0 53.2395 125.04868)">•</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="76.5705" y="125.04868" transform="rotate(-0 76.5705 125.04868)">•</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="163.5315" y="104.61868" transform="rotate(-0 163.5315 104.61868)">1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="186.8625" y="104.61868" transform="rotate(-0 186.8625 104.61868)">0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="210.1935" y="104.61868" transform="rotate(-0 210.1935 104.61868)">0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="163.5315" y="145.47868" transform="rotate(-0 163.5315 145.47868)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="186.8625" y="145.47868" transform="rotate(-0 186.8625 145.47868)">0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="210.1935" y="145.47868" transform="rotate(-0 210.1935 145.47868)">0</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 54.984988 121.797365 
+Q 102.44539 111.987271 148.810903 102.403491 
+" style="fill: none; stroke: #1a7f37; stroke-linecap: round"/>
+    <path d="M 144.056662 101.139689 
+L 148.810903 102.403491 
+L 144.947317 105.448602 
+z
+" style="fill: #1a7f37; stroke: #1a7f37; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 78.289411 122.724471 
+Q 114.114438 132.417605 148.860237 141.818734 
+" style="fill: none; stroke: #1a7f37; stroke-linecap: round"/>
+    <path d="M 145.187548 138.545913 
+L 148.860237 141.818734 
+L 144.038367 142.793193 
+z
+" style="fill: #1a7f37; stroke: #1a7f37; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #1a7f37" x="232.464" y="125.645516" transform="rotate(-0 232.464 125.645516)">← mỗi hàng là một list riêng</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5ca86ee1a0">
+   <rect x="11.88" y="11.88" width="509.04" height="163.44"/>
+  </clipPath>
+ </defs>
+</svg>

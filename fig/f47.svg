@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="388.8pt" height="244.8pt" viewBox="0 0 388.8 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T14:54:17.372202</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 388.8 244.8 
+L 388.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 194.4 229.46625 
+C 221.878356 229.46625 248.234969 218.548983 267.665101 199.118851 
+C 287.095233 179.688719 298.0125 153.332106 298.0125 125.85375 
+C 298.0125 98.375394 287.095233 72.018781 267.665101 52.588649 
+C 248.234969 33.158517 221.878356 22.24125 194.4 22.24125 
+C 166.921644 22.24125 140.565031 33.158517 121.134899 52.588649 
+C 101.704767 72.018781 90.7875 98.375394 90.7875 125.85375 
+C 90.7875 153.332106 101.704767 179.688719 121.134899 199.118851 
+C 140.565031 218.548983 166.921644 229.46625 194.4 229.46625 
+z
+" clip-path="url(#p8e523e11be)" style="fill: #ddf4ff; stroke: #1f6feb; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 215.1225 191.475 
+C 227.945733 191.475 240.245486 186.380276 249.312881 177.312881 
+C 258.380276 168.245486 263.475 155.945733 263.475 143.1225 
+C 263.475 130.299267 258.380276 117.999514 249.312881 108.932119 
+C 240.245486 99.864724 227.945733 94.77 215.1225 94.77 
+C 202.299267 94.77 189.999514 99.864724 180.932119 108.932119 
+C 171.864724 117.999514 166.77 130.299267 166.77 143.1225 
+C 166.77 155.945733 171.864724 168.245486 180.932119 177.312881 
+C 189.999514 186.380276 202.299267 191.475 215.1225 191.475 
+z
+" clip-path="url(#p8e523e11be)" style="fill: #ffebe9; stroke: #cf222e; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="194.4" y="48.144375" transform="rotate(-0 194.4 48.144375)">q: có xác thực sinh trắc học</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(186.867109 139.857305)">p: giao dịch</text>
+    <text style="font-size: 11px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(191.320391 152.216191)">&gt; 50 triệu</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: start" x="25.16625" y="220.831875" transform="rotate(-0 25.16625 220.831875)">Ngoài vòng xanh (¬q) thì chắc chắn ngoài vòng đỏ (¬p)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8e523e11be">
+   <rect x="21.7125" y="11.88" width="345.375" height="221.04"/>
+  </clipPath>
+ </defs>
+</svg>

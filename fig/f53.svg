@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="475.2pt" height="244.8pt" viewBox="0 0 475.2 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T14:54:17.680564</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 475.2 244.8 
+L 475.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 174.3984 67.14 
+L 300.8016 67.14 
+L 323.3736 67.14 
+L 151.8264 67.14 
+L 174.3984 67.14 
+z
+" clip-path="url(#p9d4d384a85)" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 160.8552 88.239273 
+L 314.3448 88.239273 
+L 314.3448 46.040727 
+L 160.8552 46.040727 
+z
+" clip-path="url(#p9d4d384a85)" style="fill: #cf222e; opacity: 0.18; stroke: #cf222e; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 122.4828 117.376364 
+L 352.7172 117.376364 
+L 375.2892 117.376364 
+L 99.9108 117.376364 
+L 122.4828 117.376364 
+z
+" clip-path="url(#p9d4d384a85)" style="fill: none"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 108.9396 138.475636 
+L 366.2604 138.475636 
+L 366.2604 96.277091 
+L 108.9396 96.277091 
+z
+" clip-path="url(#p9d4d384a85)" style="fill: #bc4c00; opacity: 0.35; stroke: #bc4c00; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 70.5672 167.612727 
+L 404.6328 167.612727 
+L 427.2048 167.612727 
+L 47.9952 167.612727 
+L 70.5672 167.612727 
+z
+" clip-path="url(#p9d4d384a85)" style="fill: none"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 57.024 188.712 
+L 418.176 188.712 
+L 418.176 146.513455 
+L 57.024 146.513455 
+z
+" clip-path="url(#p9d4d384a85)" style="fill: #1f6feb; opacity: 0.18; stroke: #1f6feb; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 18.6516 217.849091 
+L 456.5484 217.849091 
+L 476.2 217.849091 
+M 476.2 217.849091 
+L -1 217.849091 
+M -1 217.849091 
+L 18.6516 217.849091 
+" clip-path="url(#p9d4d384a85)" style="fill: none"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 5.1084 238.948364 
+L 470.0916 238.948364 
+L 470.0916 196.749818 
+L 5.1084 196.749818 
+z
+" clip-path="url(#p9d4d384a85)" style="fill: #1a7f37; opacity: 0.18; stroke: #1a7f37; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="237.6" y="70.329375" transform="rotate(-0 237.6 70.329375)">Bị cấm — chấm điểm xã hội, thao túng</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="237.6" y="121.4607" transform="rotate(-0 237.6 121.4607)">Rủi ro cao — CHẤM ĐIỂM TÍN DỤNG, tuyển dụng</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="237.6" y="170.519915" transform="rotate(-0 237.6 170.519915)">Rủi ro hạn chế — chatbot: phải báo đang dùng AI</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="237.6" y="221.038466" transform="rotate(-0 237.6 221.038466)">Tối thiểu — lọc spam, game</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9d4d384a85">
+   <rect x="11.88" y="11.88" width="451.44" height="221.04"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="489.6pt" height="151.2pt" viewBox="0 0 489.6 151.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T14:54:16.121548</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 151.2 
+L 489.6 151.2 
+L 489.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 76.1544 92.043871 
+L 468.79632 92.043871 
+L 468.79632 63.267097 
+L 76.1544 63.267097 
+z
+" clip-path="url(#pff3cd68ac7)" style="fill: #ffebe9"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 40.45968 92.043871 
+L 76.1544 92.043871 
+L 76.1544 63.267097 
+L 40.45968 63.267097 
+z
+" clip-path="url(#pff3cd68ac7)" style="fill: #dafbe1"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 76.1544 102.32129 
+L 76.1544 52.989677 
+" clip-path="url(#pff3cd68ac7)" style="fill: none; stroke: #1a7f37; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 343.8648 102.32129 
+L 343.8648 52.989677 
+" clip-path="url(#pff3cd68ac7)" style="fill: none; stroke: #cf222e; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.462933 77.655484 
+Q 254.629432 77.655484 465.677897 77.655484 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 461.277897 75.455484 
+L 465.677897 77.655484 
+L 461.277897 79.855484 
+z
+" style="stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="76.1544" y="42.712258" transform="rotate(-0 76.1544 42.712258)">Giải ngân = lúc dự đoán</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="343.8648" y="42.712258" transform="rotate(-0 343.8648 42.712258)">Ngày 30: biết số ngày quá hạn</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="58.30704" y="118.765161" transform="rotate(-0 58.30704 118.765161)">được dùng</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="272.47536" y="118.765161" transform="rotate(-0 272.47536 118.765161)">TƯƠNG LAI — không được dùng làm đặc trưng</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pff3cd68ac7">
+   <rect x="31.536" y="11.88" width="446.184" height="127.44"/>
+  </clipPath>
+ </defs>
+</svg>
