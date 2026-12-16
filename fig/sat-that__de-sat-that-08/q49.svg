@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="489.6pt" height="201.6pt" viewBox="0 0 489.6 201.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:47:26.622668</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 201.6 
+L 489.6 201.6 
+L 489.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.231 124.664348 
+L 114.753 124.664348 
+Q 122.517 124.664348 122.517 117.631304 
+L 122.517 57.850435 
+Q 122.517 50.817391 114.753 50.817391 
+L 33.231 50.817391 
+Q 25.467 50.817391 25.467 57.850435 
+L 25.467 117.631304 
+Q 25.467 124.664348 33.231 124.664348 
+z
+" clip-path="url(#p9524c5afab)" style="fill: #ffebe9; stroke: #cf222e; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 147.75 124.664348 
+L 229.272 124.664348 
+Q 237.036 124.664348 237.036 117.631304 
+L 237.036 57.850435 
+Q 237.036 50.817391 229.272 50.817391 
+L 147.75 50.817391 
+Q 139.986 50.817391 139.986 57.850435 
+L 139.986 117.631304 
+Q 139.986 124.664348 147.75 124.664348 
+z
+" clip-path="url(#p9524c5afab)" style="fill: #f6f8fa; stroke: #6e7781; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 262.269 124.664348 
+L 343.791 124.664348 
+Q 351.555 124.664348 351.555 117.631304 
+L 351.555 57.850435 
+Q 351.555 50.817391 343.791 50.817391 
+L 262.269 50.817391 
+Q 254.505 50.817391 254.505 57.850435 
+L 254.505 117.631304 
+Q 254.505 124.664348 262.269 124.664348 
+z
+" clip-path="url(#p9524c5afab)" style="fill: #f6f8fa; stroke: #6e7781; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 376.788 124.664348 
+L 458.31 124.664348 
+Q 466.074 124.664348 466.074 117.631304 
+L 466.074 57.850435 
+Q 466.074 50.817391 458.31 50.817391 
+L 376.788 50.817391 
+Q 369.024 50.817391 369.024 57.850435 
+L 369.024 117.631304 
+Q 369.024 124.664348 376.788 124.664348 
+z
+" clip-path="url(#p9524c5afab)" style="fill: #ffebe9; stroke: #cf222e; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="73.992" y="71.916522" transform="rotate(-0 73.992 71.916522)">(1)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="73.992" y="100.048696" transform="rotate(-0 73.992 100.048696)">đã mở tủ</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(49.895398 149.962386)">P: phải xem</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(45.090477 160.701282)">có chứng chỉ?</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="188.511" y="71.916522" transform="rotate(-0 188.511 71.916522)">(2)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="188.511" y="100.048696" transform="rotate(-0 188.511 100.048696)">chưa mở tủ</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="188.511" y="155.426834" transform="rotate(-0 188.511 155.426834)">¬P: không cần</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="303.03" y="71.916522" transform="rotate(-0 303.03 71.916522)">(3)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="303.03" y="100.048696" transform="rotate(-0 303.03 100.048696)">có chứng chỉ</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="303.03" y="155.426834" transform="rotate(-0 303.03 155.426834)">Q: không cần</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="417.549" y="71.916522" transform="rotate(-0 417.549 71.916522)">(4)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="417.549" y="100.048696" transform="rotate(-0 417.549 100.048696)">không chứng chỉ</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(389.282047 150.080487)">¬Q: phải xem</text>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(396.614117 160.819383)">có mở tủ?</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="244.8" y="21.96" transform="rotate(-0 244.8 21.96)">Quy tắc: mở tủ (P) → có chứng chỉ (Q). Chỉ lật P và ¬Q</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9524c5afab">
+   <rect x="11.88" y="27.96" width="465.84" height="161.76"/>
+  </clipPath>
+ </defs>
+</svg>

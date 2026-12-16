@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="489.6pt" height="244.8pt" viewBox="0 0 489.6 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:47:16.385455</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 489.6 244.8 
+L 489.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.578 69.595471 
+L 216.162 69.595471 
+L 152.6076 174.849056 
+L 98.1324 174.849056 
+z
+" clip-path="url(#p4501922364)" style="fill: #ffebe9; stroke: #cf222e; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 98.1324 203.884528 
+L 152.6076 203.884528 
+L 152.6076 174.849056 
+L 98.1324 174.849056 
+z
+" clip-path="url(#p4501922364)" style="fill: #f6f8fa; stroke: #6e7781; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(108.159844 94.903092)">400 E2E</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #cf222e" transform="translate(82.915313 105.889811)">45 phút, chập chờn</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #6e7781" x="125.37" y="189.366792" transform="rotate(-0 125.37 189.366792)">30 unit</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="125.37" y="45.448301" transform="rotate(-0 125.37 45.448301)">Hiện tại: kim tự tháp ngược</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 341.532 69.595471 
+L 386.928 69.595471 
+L 409.626 105.889811 
+L 318.834 105.889811 
+z
+" clip-path="url(#pa439e729e0)" style="fill: #fff1e5; stroke: #bc4c00; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 318.834 105.889811 
+L 409.626 105.889811 
+L 432.324 149.443018 
+L 296.136 149.443018 
+z
+" clip-path="url(#pa439e729e0)" style="fill: #ddf4ff; stroke: #1f6feb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 296.136 149.443018 
+L 432.324 149.443018 
+L 464.1012 207.513962 
+L 264.3588 207.513962 
+z
+" clip-path="url(#pa439e729e0)" style="fill: #dafbe1; stroke: #1a7f37; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #bc4c00" x="364.23" y="91.372075" transform="rotate(-0 364.23 91.372075)">ít E2E</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="364.23" y="129.481131" transform="rotate(-0 364.23 129.481131)">integration</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #1a7f37" transform="translate(332.485469 171.141518)">nhiều unit test</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #1a7f37" transform="translate(331.514375 182.107924)">logic định mức</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1a7f37" x="364.23" y="45.448301" transform="rotate(-0 364.23 45.448301)">Đích: kim tự tháp</text>
+   </g>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="244.8" y="15.232875" transform="rotate(-0 244.8 15.232875)">Dồn kiểm thử xuống đáy: nhanh, ổn định, bắt đúng lỗi logic</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4501922364">
+   <rect x="11.88" y="51.448301" width="226.98" height="181.471699"/>
+  </clipPath>
+  <clipPath id="pa439e729e0">
+   <rect x="250.74" y="51.448301" width="226.98" height="181.471699"/>
+  </clipPath>
+ </defs>
+</svg>

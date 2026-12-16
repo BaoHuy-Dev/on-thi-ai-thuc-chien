@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="230.4pt" viewBox="0 0 460.8 230.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T15:47:27.242165</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.4 
+L 460.8 230.4 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 51.2136 83.2224 
+L 164.844 83.2224 
+Q 171.3996 83.2224 171.3996 77.5056 
+L 171.3996 54.6384 
+Q 171.3996 48.9216 164.844 48.9216 
+L 51.2136 48.9216 
+Q 44.658 48.9216 44.658 54.6384 
+L 44.658 77.5056 
+Q 44.658 83.2224 51.2136 83.2224 
+z
+" clip-path="url(#p05efb96e24)" style="fill: #ffffff; stroke: #1f6feb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 51.2136 201.3696 
+L 164.844 201.3696 
+Q 171.3996 201.3696 171.3996 195.6528 
+L 171.3996 165.1632 
+Q 171.3996 159.4464 164.844 159.4464 
+L 51.2136 159.4464 
+Q 44.658 159.4464 44.658 165.1632 
+L 44.658 195.6528 
+Q 44.658 201.3696 51.2136 201.3696 
+z
+" clip-path="url(#p05efb96e24)" style="fill: #ffffff; stroke: #bc4c00; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 287.2152 142.296 
+L 400.8456 142.296 
+Q 407.4012 142.296 407.4012 136.5792 
+L 407.4012 109.9008 
+Q 407.4012 104.184 400.8456 104.184 
+L 287.2152 104.184 
+Q 280.6596 104.184 280.6596 109.9008 
+L 280.6596 136.5792 
+Q 280.6596 142.296 287.2152 142.296 
+z
+" clip-path="url(#p05efb96e24)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 108.0288 159.4464 
+L 108.0288 130.8624 
+" clip-path="url(#p05efb96e24)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #cf222e; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 108.0288 113.712 
+L 108.0288 83.2224 
+" clip-path="url(#p05efb96e24)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #cf222e; stroke-width: 1.5"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="108.0288" y="69.212156" transform="rotate(-0 108.0288 69.212156)">lắp camera AI</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(68.020519 177.698815)">đổi nhà cung cấp</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #bc4c00" transform="translate(81.039698 189.495935)">nguyên liệu</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle" x="344.0304" y="126.27772" transform="rotate(-0 344.0304 126.27772)">khiếu nại −30%</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 173.270171 72.50654 
+Q 226.032503 92.751514 277.437855 112.475812 
+" style="fill: none; stroke: #1f6feb; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 274.117996 108.845587 
+L 277.437855 112.475812 
+L 272.541759 112.953565 
+z
+" style="fill: #1f6feb; stroke: #1f6feb; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #1f6feb" x="226.0296" y="87.0336" transform="rotate(-0 226.0296 87.0336)">?</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 173.270171 173.97346 
+Q 226.032503 153.728486 277.437855 134.004188 
+" style="fill: none; stroke: #bc4c00; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 272.541759 133.526435 
+L 277.437855 134.004188 
+L 274.117996 137.634413 
+z
+" style="fill: #bc4c00; stroke: #bc4c00; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #bc4c00" x="226.0296" y="148.0128" transform="rotate(-0 226.0296 148.0128)">?</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #cf222e" x="108.0288" y="123.24" transform="rotate(-0 108.0288 123.24)">cùng tháng</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Segoe UI'; text-anchor: middle" x="230.4" y="21.96" transform="rotate(-0 230.4 21.96)">Hai nguyên nhân đổi cùng lúc: không tách được phần của camera</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p05efb96e24">
+   <rect x="11.88" y="27.96" width="437.04" height="190.56"/>
+  </clipPath>
+ </defs>
+</svg>

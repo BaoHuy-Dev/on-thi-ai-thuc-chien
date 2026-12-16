@@ -1,0 +1,442 @@
+{
+ "1": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Công suất một máy trong ca: 1.200 × 5 = 6.000 sản phẩm</div><div class=\"st\">Số máy cần: 9.000 / 6.000 = 1,5</div><div class=\"st\">Số máy là số nguyên và phải đủ công suất → làm tròn LÊN: 2 máy</div><div class=\"warn\">⚠ Bẫy: chọn 1,5 (không có nửa máy) hoặc làm tròn xuống 1 (thiếu 3.000 sản phẩm)</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q01.svg\" class=\"fig\" alt=\"Cột công suất 1 máy 6.000, 2 máy 12.000 so với yêu cầu 9.000\">",
+  "giang": "<p>Bài toán năng lực luôn hỏi «tối thiểu bao nhiêu để đủ», nên kết quả lẻ phải làm tròn lên: 1 máy chỉ được 6.000, thiếu 3.000 sản phẩm; 2 máy được 12.000, dư 3.000. Phương án 1,5 là đáp số phép chia nhưng không phải số máy; phương án 3 là thừa một máy.</p><p>Cách nghĩ này dùng lại khi tính số GPU, số worker hay số replica: chia tải cần xử lý cho công suất một đơn vị, rồi lấy trần.</p>",
+  "nen": "<ul><li>Số đơn vị tối thiểu = ⌈tải cần / công suất một đơn vị⌉.</li><li>Thực tế nên cộng thêm biên an toàn (bảo trì, sự cố), ví dụ chỉ cho chạy ở 80% công suất: 9.000 / (6.000 × 0,8) = 1,875 → vẫn 2 máy.</li></ul>",
+  "canh_bao": ""
+ },
+ "2": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Phương trình chuẩn tạo ma trận XᵀX: κ(XᵀX) = κ(X)² = (10⁴)² = 10⁸</div><div class=\"st\">float32 chỉ có ≈ 7 chữ số thập phân có nghĩa (ε ≈ 1,2·10⁻⁷)</div><div class=\"st\">Sai số tương đối cỡ κ·ε ≈ 10⁸ · 10⁻⁷ = 10 → mất toàn bộ độ chính xác</div><div class=\"st\">Sửa: giải trực tiếp trên X bằng QR/SVD (np.linalg.lstsq), dùng float64 → sai số cỡ κ(X)·ε</div><div class=\"note\">Chạy thật với κ(X) = 10⁴: nghịch đảo XᵀX bằng float32 sai số tương đối ≈ 6,7 (sai hoàn toàn); lstsq float64 ≈ 10⁻¹⁴.</div><div class=\"warn\">⚠ Bẫy: nghĩ «nghịch đảo hai lần để kiểm tra» hay «chạy GD lâu hơn» chữa được — vấn đề là mất chữ số khi làm tròn, không phải số vòng lặp</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q02.svg\" class=\"fig\" alt=\"Sai số theo điều kiện số cho ba cách giải, chạy thật bằng numpy\"><p class=\"cap\">Dữ liệu tổng hợp 200 × 3 với κ(X) cho trước, w thật = (1, 2, 3). Đường đỏ vọt lên khi κ(X) ≥ 10³.</p>",
+  "giang": "<p>Điều kiện số đo mức khuếch đại sai số làm tròn khi giải hệ. Phương trình chuẩn nhân X với chính nó nên bình phương điều kiện số: X có κ = 10⁴ (giải được ổn trong float32) nhưng XᵀX có κ = 10⁸, vượt quá 7 chữ số của float32. QR và SVD làm việc trực tiếp trên X nên chỉ chịu κ(X); thêm float64 (≈ 16 chữ số) thì dư sức.</p><p>Phương án A lặp lại đúng phép tính kém ổn định; B (float16, ≈ 3 chữ số) làm tệ hơn; C đổi sang thuật toán lặp nhưng GD trên bài toán điều kiện xấu hội tụ rất chậm theo hướng có trị riêng nhỏ và không sửa gốc rễ. Trong thực tế còn nên chuẩn hoá đặc trưng hoặc thêm ridge (λI) để giảm κ.</p>",
+  "nen": "<ul><li>κ(A) = σ_max / σ_min; κ(XᵀX) = κ(X)². Quy tắc nhẩm: mất khoảng log₁₀ κ chữ số chính xác.</li><li>Đừng gọi inv(A) @ b; dùng solve / lstsq. Ridge: XᵀX + λI có trị riêng σᵢ² + λ, κ giảm rõ rệt.</li><li>Độ chính xác máy: float16 ≈ 10⁻³, float32 ≈ 10⁻⁷, float64 ≈ 10⁻¹⁶.</li></ul>",
+  "canh_bao": ""
+ },
+ "3": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Hàm bậc hai: mỗi bước, sai số theo hướng trị riêng λ nhân với (1 − ηλ)</div><div class=\"st\">Hội tụ khi |1 − ηλ| &lt; 1 với MỌI λ ⇔ η &lt; 2/λ_max</div><div class=\"st\">λ = 2: |1 − 0,2| = 0,8 → co lại; λ = 40: |1 − 4| = 3 → đổi dấu và phình gấp 3 mỗi bước</div><div class=\"st\">Giới hạn: η &lt; 2/40 = 0,05 → giảm η; chuẩn hoá đặc trưng để λ_max/λ_min nhỏ lại</div><div class=\"warn\">⚠ Bẫy: lấy λ nhỏ nhất (η &lt; 2/2 = 1) để kết luận η = 0,1 an toàn — đó là phương án C</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q03.svg\" class=\"fig\" alt=\"Hệ số |1 − ηλ| theo η cho λ = 2 và λ = 40\">",
+  "giang": "<p>Dấu hiệu «dao động mạnh và tăng dần» là chữ ký của bước quá lớn theo hướng dốc nhất: thừa số −3 làm tham số nhảy qua lại hai bên đáy với biên độ ngày càng lớn. Hướng λ = 2 vẫn ổn, nên A sai; B nói ngược hiện tượng; C dùng sai trị riêng.</p><p>Chuẩn hoá đặc trưng giúp vì Hessian của đặc trưng chưa chuẩn hoá thường rất lệch (một đặc trưng đơn vị mm, một đặc trưng đơn vị m). Khi các trị riêng gần nhau, có thể chọn η lớn mà không phân kỳ ở hướng nào, và hội tụ nhanh ở mọi hướng.</p>",
+  "nen": "<ul><li>Tốc độ hội tụ tốt nhất với η* = 2/(λ_min + λ_max), hệ số co (κ − 1)/(κ + 1) với κ = λ_max/λ_min = 20 → ≈ 0,90 mỗi bước.</li><li>Các thuật toán thích nghi (Adam, RMSProp) chia gradient theo từng chiều, phần nào giảm vấn đề điều kiện xấu.</li></ul>",
+  "canh_bao": ""
+ },
+ "4": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Quy về 10.000 sản phẩm: 200 lỗi, 9.800 tốt</div><div class=\"st\">Lỗi bị loại đúng: 200 × 0,95 = 190</div><div class=\"st\">Tốt bị loại nhầm: 9.800 × 0,03 = 294</div><div class=\"st\">P(lỗi | bị loại) = 190 / (190 + 294) = 190/484 ≈ 0,393 ≈ 39%</div><div class=\"warn\">⚠ Bẫy: chọn 95% — nhầm P(bị loại | lỗi) với P(lỗi | bị loại)</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q04.svg\" class=\"fig\" alt=\"Cây tần suất 10.000 sản phẩm: 190 lỗi bị loại, 294 hàng tốt bị loại nhầm\">",
+  "giang": "<p>Tỉ lệ lỗi gốc chỉ 2%, nên dù tỉ lệ loại nhầm chỉ 3% thì số hàng tốt bị loại (294) vẫn nhiều hơn số hàng lỗi bị bắt (190). Vì vậy chỉ khoảng 39% hàng bị loại là lỗi thật. Phương án A là độ nhạy (recall), D là tỉ lệ nền; B không ứng với phép tính hợp lý nào.</p><p>Hệ quả thực tế: khu vực chứa hàng bị loại cần kiểm lại bằng tay trước khi huỷ, nếu không nhà máy vứt đi khá nhiều hàng tốt.</p>",
+  "nen": "<ul><li>Bayes: P(L|+) = P(+|L)·P(L) / [P(+|L)·P(L) + P(+|¬L)·P(¬L)].</li><li>Đây chính là precision của bộ kiểm: TP/(TP + FP). Precision phụ thuộc mạnh vào tỉ lệ nền, recall thì không.</li><li>Mẹo nhanh: quy về một tổng số tròn (10.000) rồi đếm — ít sai hơn nhân xác suất.</li></ul>",
+  "canh_bao": ""
+ },
+ "5": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Đặc trưng đã chuẩn hoá → tổng trị riêng = số chiều = 6 (kiểm: 2,4 + 1,8 + 0,9 + 0,5 + 0,3 + 0,1 = 6)</div><div class=\"st\">Cộng dồn: 2,4 (40%) → 4,2 (70%) → 5,1 (85%) → 5,6 (≈ 93,3%)</div><div class=\"st\">Số thành phần nhỏ nhất đạt ≥ 90% là 4</div><div class=\"warn\">⚠ Bẫy: dừng ở 3 thành phần vì 85% «gần đủ», hoặc chọn 5 cho chắc — đề hỏi số ít nhất đạt ngưỡng</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q05.svg\" class=\"fig\" alt=\"Biểu đồ tỉ lệ phương sai và đường cộng dồn qua ngưỡng 90% tại 4 thành phần\">",
+  "giang": "<p>Tỉ lệ phương sai giữ lại bằng tổng các trị riêng được giữ chia cho tổng tất cả trị riêng. Với dữ liệu đã chuẩn hoá, ma trận hiệp phương sai là ma trận tương quan, có đường chéo toàn 1, nên tổng trị riêng (bằng vết) đúng bằng 6. Ba thành phần chỉ đạt 85%, bốn thành phần đạt 93%; năm thành phần (98%) đạt nhưng không phải tối thiểu, còn hai thành phần (70%) quá thiếu.</p>",
+  "nen": "<ul><li>Tỉ lệ giải thích của thành phần k = λₖ / Σλ; Σλ = vết ma trận hiệp phương sai.</li><li>Dữ liệu chuẩn hoá: Σλ = số đặc trưng. Quy tắc Kaiser (giữ λ &gt; 1) ở đây chỉ giữ 2 thành phần — tiêu chí khác cho kết quả khác.</li></ul>",
+  "canh_bao": ""
+ },
+ "6": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">L1 = Σ|wᵢ| = |−3| + |4| + |0| + |12| = 3 + 4 + 0 + 12 = 19</div><div class=\"st\">L2 = √(Σwᵢ²) = √(9 + 16 + 0 + 144) = √169 = 13</div><div class=\"warn\">⚠ Bẫy: 169 là quên lấy căn; 13 cho L1 là cộng sai dấu (−3 + 4 + 12 = 13) — L1 phải lấy trị tuyệt đối</div>",
+  "fig": "<table class=\"tb\"><tr><th>wᵢ</th><th>|wᵢ|</th><th>wᵢ²</th></tr><tr><td>−3</td><td>3</td><td>9</td></tr><tr><td>4</td><td>4</td><td>16</td></tr><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>12</td><td>12</td><td>144</td></tr><tr><th>Tổng</th><td class=\"ok\">L1 = 19</td><td class=\"ok\">169 → √ = 13</td></tr></table>",
+  "giang": "<p>Hai chuẩn đo «độ lớn» của vector theo hai cách: L1 cộng độ lớn từng thành phần, L2 là độ dài hình học. Luôn có L2 ≤ L1, nên phương án D (L1 = 13 &lt; L2 = 19) sai ngay từ dấu hiệu này. Phương án A quên căn, B lấy tổng có dấu.</p><p>Trong học máy, phạt L1 (Lasso) đẩy nhiều trọng số về đúng 0 — chọn đặc trưng; phạt L2 (Ridge, weight decay) làm trọng số nhỏ đều mà hiếm khi bằng 0.</p>",
+  "nen": "<ul><li>‖w‖₂ ≤ ‖w‖₁ ≤ √n · ‖w‖₂ (ở đây 13 ≤ 19 ≤ 2 · 13).</li><li>‖w‖∞ = max|wᵢ| = 12. Phạt L2 trong loss thường dùng ‖w‖₂² = 169 (không lấy căn).</li></ul>",
+  "canh_bao": ""
+ },
+ "7": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Chi phí biến đổi: 100.000 × 200đ = 20 triệu</div><div class=\"st\">Tổng chi phí tháng: 30 + 20 = 50 triệu</div><div class=\"st\">Hoà vốn: n × 50.000 ≥ 50.000.000 → n ≥ 1.000 sản phẩm lỗi</div><div class=\"warn\">⚠ Bẫy: chỉ lấy chi phí cố định: 30.000.000 / 50.000 = 600 — quên 20 triệu chi phí theo sản lượng</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q07.svg\" class=\"fig\" alt=\"Đường tiết kiệm cắt đường tổng chi phí 50 triệu tại 1.000 lỗi\">",
+  "giang": "<p>Điểm hoà vốn là nơi lợi ích bằng tổng chi phí. Chi phí xử lý 200đ/sản phẩm nhìn nhỏ nhưng nhân với 100.000 sản phẩm thành 20 triệu, tức 40% tổng chi phí. Phương án D quên khoản này; A và C không ứng với cách tính nào đúng.</p><p>Nếu tỉ lệ lỗi khoảng 1% (1.000 / 100.000) thì hệ thống chỉ vừa hoà vốn khi bắt được gần hết lỗi — một con số đáng kiểm tra trước khi đầu tư.</p>",
+  "nen": "<ul><li>Hoà vốn: n* = (chi phí cố định + chi phí biến đổi) / lợi ích mỗi đơn vị.</li><li>Chi phí biến đổi tính theo số sản phẩm KIỂM (100.000), không theo số lỗi phát hiện.</li></ul>",
+  "canh_bao": ""
+ },
+ "8": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">E[X] = 0·0,5 + 1·0,3 + 2·0,2 = 0,7 lần</div><div class=\"st\">E[X²] = 0·0,5 + 1·0,3 + 4·0,2 = 1,1 → Var(X) = 1,1 − 0,7² = 0,61</div><div class=\"st\">T = 20X (phút): E[T] = 20 · 0,7 = 14 phút</div><div class=\"st\">Var(T) = 20² · Var(X) = 400 · 0,61 = 244 phút²</div><div class=\"warn\">⚠ Bẫy: nhân phương sai với 20 → 12,2 (phương án B); hoặc quên đổi sang phút → D</div>",
+  "fig": "<table class=\"tb\"><tr><th>X (lần)</th><th>T = 20X (phút)</th><th>P</th><th>(T − E[T])²</th></tr><tr><td>0</td><td>0</td><td>0,5</td><td>(0 − 14)² = 196</td></tr><tr><td>1</td><td>20</td><td>0,3</td><td>(20 − 14)² = 36</td></tr><tr><td>2</td><td>40</td><td>0,2</td><td>(40 − 14)² = 676</td></tr><tr><th></th><th></th><th>Σ</th><td class=\"ok\">E[T] = 14; Var(T) = 244</td></tr></table><p class=\"cap\">Tính lại trực tiếp trên T cho cùng kết quả 244 phút².</p>",
+  "giang": "<p>Phép biến đổi tuyến tính T = aX + b làm kỳ vọng thành aE[X] + b nhưng phương sai thành a²Var(X), vì phương sai có đơn vị bình phương (phút²). Độ lệch chuẩn thì nhân với |a|: SD(T) = 20 · √0,61 ≈ 15,6 phút.</p><p>Phương án C (61) là nhân 100 — không có cơ sở; D là kết quả cho số lần dừng chứ không phải thời gian dừng.</p>",
+  "nen": "<ul><li>E[aX + b] = aE[X] + b; Var(aX + b) = a²Var(X); hằng số b không ảnh hưởng phương sai.</li><li>Var(X) = E[X²] − (E[X])². Kiểm lại trực tiếp: Σ(t − 14)²·p = 196·0,5 + 36·0,3 + 676·0,2 = 98 + 10,8 + 135,2 = 244.</li></ul>",
+  "canh_bao": ""
+ },
+ "9": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Khoảng cách tới biên: 50,4 − 50 = 0,4 = 2σ (σ = 0,2); tương tự 49,6</div><div class=\"st\">P(|Z| ≤ 2) ≈ 0,9545 → ngoài dung sai ≈ 4,55% ≈ 5%</div><div class=\"st\">Mỗi phía ≈ 2,28%, cộng hai phía</div><div class=\"warn\">⚠ Bẫy: chỉ tính một phía (2,5%), nhầm σ = 0,2² (đề ghi phương sai 0,2²), hoặc dùng ±1σ (32%)</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q09.svg\" class=\"fig\" alt=\"Đường chuẩn với hai đuôi đỏ ngoài ±2σ, mỗi đuôi khoảng 2,3%\">",
+  "giang": "<p>Ký hiệu N(50; 0,2²) cho phương sai 0,04, tức độ lệch chuẩn 0,2 mm. Dung sai ±0,4 mm là ±2σ, nên theo quy tắc 68–95–99,7 khoảng 95% trục nằm trong dung sai và 5% nằm ngoài, chia đều hai phía. Phương án B (0,3%) ứng với ±3σ; D ứng với ±1σ; C quên một nửa.</p><p>Trong quản lý chất lượng, ±2σ còn quá rộng — các quy trình chuẩn hướng tới dung sai ±3σ trở lên (chỉ số Cp = (USL − LSL)/6σ ≥ 1,33).</p>",
+  "nen": "<ul><li>Quy tắc 68–95–99,7: ±1σ, ±2σ, ±3σ. Chính xác hơn: ±1,96σ chứa 95%.</li><li>Ở đây Cp = 0,8 / (6 · 0,2) ≈ 0,67 &lt; 1: quy trình chưa đạt năng lực.</li></ul>",
+  "canh_bao": ""
+ },
+ "10": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">12 giá trị → nửa dưới 6 số: 10, 12, 12, 13, 14, 15 → Q1 = (12 + 13)/2 = 12,5</div><div class=\"st\">Nửa trên: 15, 16, 17, 18, 30, 45 → Q3 = (17 + 18)/2 = 17,5</div><div class=\"st\">IQR = 5 → ngưỡng trên = 17,5 + 1,5 · 5 = 25</div><div class=\"st\">Giá trị &gt; 25: 30 và 45 → 2 điểm</div><div class=\"note\">Kiểm bằng numpy: np.percentile (nội suy tuyến tính) cho Q1 = 12,75, Q3 = 17,25 → ngưỡng 24 — vẫn đúng 2 điểm. Đề đã nói rõ quy ước, cứ theo đề.</div><div class=\"warn\">⚠ Bẫy: nghĩ 45 «kéo» thống kê nên chỉ 45 là ngoại lai — tứ phân vị vững với giá trị cực đoan, 30 cũng vượt 25</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q10.svg\" class=\"fig\" alt=\"Hộp Tukey với Q1 = 12,5, Q3 = 17,5 và ngưỡng 25; 30 và 45 tô đỏ\">",
+  "giang": "<p>Quy tắc Tukey dùng tứ phân vị nên không bị ảnh hưởng bởi chính các điểm cực đoan. Ngưỡng 25 tách rõ 30 và 45 khỏi phần còn lại; 18 nằm dưới ngưỡng nên phương án B sai. Trung bình 18,1 bị 30 và 45 kéo lên so với trung vị 15 — đó là lý do không dùng «trung bình ± k·SD» khi dữ liệu có ngoại lai.</p><p>Với cảm biến nhiệt, 30°C và 45°C có thể là sự cố thật hoặc lỗi đo; quy tắc chỉ gắn cờ, còn quyết định phải dựa vào bối cảnh.</p>",
+  "nen": "<ul><li>Ngoại lai Tukey: &lt; Q1 − 1,5·IQR hoặc &gt; Q3 + 1,5·IQR; «cực đoan» dùng 3·IQR.</li><li>Các thư viện tính tứ phân vị theo quy ước khác nhau (numpy, pandas, Excel); với ít điểm kết quả có thể lệch, nên đọc kỹ quy ước đề cho.</li></ul>",
+  "canh_bao": ""
+ },
+ "11": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">(a) Hệ số</div><div class=\"st\">x̄ = (1 + 2 + 3 + 4)/4 = 2,5; ȳ = (2 + 3 + 5 + 6)/4 = 4</div><div class=\"st\">Sxy = Σ(x − x̄)(y − ȳ) = (−1,5)(−2) + (−0,5)(−1) + (0,5)(1) + (1,5)(2) = 3 + 0,5 + 0,5 + 3 = 7</div><div class=\"st\">Sxx = Σ(x − x̄)² = 2,25 + 0,25 + 0,25 + 2,25 = 5</div><div class=\"st\">b = Sxy / Sxx = 7/5 = 1,4; a = ȳ − b·x̄ = 4 − 1,4 · 2,5 = 0,5</div><div class=\"hd\">(b) Dự đoán</div><div class=\"st\">ŷ(5) = 0,5 + 1,4 · 5 = 7,5</div><div class=\"hd\">(c) MSE</div><div class=\"st\">ŷ tại x = 1..4: 1,9; 3,3; 4,7; 6,1 → phần dư y − ŷ: 0,1; −0,3; 0,3; −0,1</div><div class=\"st\">SSE = 0,01 + 0,09 + 0,09 + 0,01 = 0,2 → MSE = 0,2/4 = 0,05</div><div class=\"note\">Kiểm bằng np.polyfit: b = 1,4; a = 0,5; MSE = 0,05; R² = 0,98. Tổng phần dư = 0 — phép thử nhanh cho hồi quy có hệ số chặn.</div><div class=\"warn\">⚠ Bẫy: dùng Σxy = 47 thay cho Sxy = 7 (quên trừ trung bình); hoặc chia SSE cho n − 2 rồi gọi là MSE — đề hỏi MSE trên 4 điểm nên chia 4</div><div class=\"note\">Rubric: x̄, ȳ, Sxy = 7, Sxx = 5 · b = 1,4, a = 0,5 · ŷ(5) = 7,5 · phần dư và MSE = 0,05</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q11.svg\" class=\"fig\" alt=\"Bốn điểm, đường hồi quy y = 0,5 + 1,4x, phần dư màu đỏ và dự đoán 7,5 tại x = 5\">",
+  "giang": "<p>Bình phương nhỏ nhất chọn a, b làm tổng bình phương phần dư nhỏ nhất; đạo hàm theo a, b bằng 0 cho b = Sxy/Sxx và a = ȳ − b·x̄, nghĩa là đường thẳng luôn đi qua điểm trung bình (2,5; 4). Trình bày đủ x̄, ȳ, bảng độ lệch rồi mới ra b sẽ giữ điểm từng bước kể cả khi lỡ sai số học ở cuối.</p><p>Câu (b) là ngoại suy: x = 5 nằm ngoài khoảng đã hiệu chuẩn (1–4). Với cảm biến, quan hệ có thể không còn tuyến tính ngoài dải đo, nên trong báo cáo nên ghi chú điều này. Câu (c) kiểm bằng hai tính chất: tổng phần dư bằng 0 và các phần dư đối xứng, tức đường thẳng khớp tốt (R² = 0,98).</p>",
+  "nen": "<ul><li>b = Sxy / Sxx = r · (s_y / s_x); a = ȳ − b·x̄.</li><li>Công thức tương đương: b = (nΣxy − ΣxΣy) / (nΣx² − (Σx)²) = (4·47 − 10·16)/(4·30 − 100) = 28/20 = 1,4.</li><li>MSE = SSE/n; ước lượng không chệch của phương sai nhiễu là SSE/(n − 2) = 0,1.</li></ul>",
+  "canh_bao": ""
+ },
+ "12": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\"><code>np.array([1, 2, 3])[:, None]</code> thêm trục mới → cột shape (3, 1)</div><div class=\"st\">b shape (2,) được coi là (1, 2)</div><div class=\"st\">Broadcast (3, 1) + (1, 2) → (3, 2); c[i, j] = a[i] + b[j]</div><div class=\"st\">c[2, 1] = 3 + 20 = 23</div><div class=\"warn\">⚠ Bẫy: nghĩ phép cộng giữ shape (3,) hoặc báo lỗi vì 3 ≠ 2 — chiều có kích thước 1 luôn được kéo giãn</div>",
+  "fig": "<table class=\"tb\"><tr><th></th><th>b = 10</th><th>b = 20</th></tr><tr><td>a = 1</td><td>11</td><td>21</td></tr><tr><td>a = 2</td><td>12</td><td>22</td></tr><tr><td>a = 3</td><td>13</td><td class=\"ok\">23 ← c[2, 1]</td></tr></table><p class=\"cap\">Chạy thật: c.shape = (3, 2).</p>",
+  "giang": "<p>Broadcasting so shape từ phải sang trái: hai chiều tương thích khi bằng nhau hoặc một trong hai bằng 1. Ở đây (3, 1) và (2,) → so 1 với 2 (kéo giãn), rồi 3 với «thiếu» (thêm 1) → kết quả (3, 2), giống một bảng cộng. Phương án B đảo thứ tự chiều; C chỉ đúng nếu a vẫn là (3,).</p><p>Kỹ thuật [:, None] dùng nhiều để tính ma trận khoảng cách cặp đôi: x[:, None] − y[None, :] cho mọi cặp mà không cần vòng lặp.</p>",
+  "nen": "<ul><li>None (hoặc np.newaxis) chèn trục kích thước 1; a.reshape(-1, 1) cho cùng kết quả.</li><li>(3,) + (2,) báo lỗi «operands could not be broadcast together» — chiều cuối 3 ≠ 2, không chiều nào bằng 1.</li></ul>",
+  "canh_bao": ""
+ },
+ "13": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Duyệt luồng log một lần; heap nhỏ nhất (min-heap) giữ 10 dòng nặng nhất đã thấy</div><div class=\"st\">Dòng mới nghiêm trọng hơn đỉnh heap (phần tử nhẹ nhất trong top-10) → heapreplace; ngược lại bỏ qua</div><div class=\"st\">Thời gian O(N log 10) ≈ O(N); bộ nhớ O(10) — không phải giữ 50 triệu dòng</div><pre><code>import heapq\nh = []\nfor dong in luong_log:\n    if len(h) &lt; 10:\n        heapq.heappush(h, (dong.severity, dong.id))\n    elif dong.severity &gt; h[0][0]:\n        heapq.heapreplace(h, (dong.severity, dong.id))</code></pre><div class=\"warn\">⚠ Bẫy: chọn sort toàn bộ vì «đúng» — đúng kết quả nhưng phá ràng buộc bộ nhớ</div>",
+  "fig": "<table class=\"tb\"><tr><th>Cách</th><th>Thời gian (N = 5·10⁷)</th><th>Bộ nhớ</th></tr><tr><td>Sort toàn bộ</td><td>O(N log N) ≈ 25 so sánh/dòng</td><td class=\"bad\">O(N) — 50 triệu dòng</td></tr><tr><td>Min-heap cỡ 10</td><td>O(N log 10) ≈ 3,3 so sánh/dòng</td><td class=\"ok\">O(10)</td></tr><tr><td>Hai vòng lặp</td><td class=\"bad\">O(N²) ≈ 2,5·10¹⁵</td><td>O(N)</td></tr></table><p class=\"cap\">Đã chạy thử heap trên 100.000 giá trị ngẫu nhiên: trùng khớp top-10 của sort.</p>",
+  "giang": "<p>Đề cài hai ràng buộc: dữ liệu khổng lồ và bộ nhớ hạn chế. Sắp xếp toàn bộ (C) cần O(N) bộ nhớ và log₂(5·10⁷) ≈ 25 phép so sánh mỗi phần tử, trong khi heap 10 phần tử chỉ cần ≈ log₂10 ≈ 3,3. Set (A) chỉ khử trùng, không sắp theo mức nghiêm trọng; hai vòng lặp (D) là O(N²) — khoảng 2,5·10¹⁵ phép so, không khả thi.</p><p>Cần min-heap (không phải max-heap) vì phải biết nhanh phần tử YẾU nhất trong top-k để loại. Python có sẵn heapq.nlargest(10, luong, key=…) làm đúng việc này.</p>",
+  "nen": "<ul><li>Top-k trên luồng: min-heap cỡ k, O(N log k) thời gian, O(k) bộ nhớ.</li><li>Nếu có cả dữ liệu trong RAM và cần đúng thứ tự top-k: np.argpartition O(N) rồi sắp k phần tử.</li></ul>",
+  "canh_bao": ""
+ },
+ "14": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">rolling(3) mặc định min_periods = 3, cửa sổ căn phải (gồm vị trí hiện tại và 2 vị trí trước)</div><div class=\"st\">Vị trí 0, 1: chưa đủ 3 giá trị → NaN</div><div class=\"st\">Vị trí 2: (1+2+3)/3 = 2,0; vị trí 3: 3,0; vị trí 4: 4,0</div><div class=\"st\">Độ dài kết quả giữ nguyên 5 → [nan, nan, 2.0, 3.0, 4.0]</div><div class=\"warn\">⚠ Bẫy: nghĩ rolling cắt bớt phần đầu (B) — pandas giữ chỉ mục và điền NaN</div>",
+  "fig": "<table class=\"tb\"><tr><th>vị trí</th><th>cửa sổ</th><th>mean</th></tr><tr><td>0</td><td>[1]</td><td>nan</td></tr><tr><td>1</td><td>[1, 2]</td><td>nan</td></tr><tr><td>2</td><td>[1, 2, 3]</td><td class=\"ok\">2.0</td></tr><tr><td>3</td><td>[2, 3, 4]</td><td class=\"ok\">3.0</td></tr><tr><td>4</td><td>[3, 4, 5]</td><td class=\"ok\">4.0</td></tr></table><p class=\"cap\">Chạy thật pandas 3.1: [nan, nan, 2.0, 3.0, 4.0].</p>",
+  "giang": "<p>Cửa sổ trượt của pandas căn theo cuối cửa sổ, nghĩa là giá trị tại thời điểm t chỉ dùng t và quá khứ — an toàn cho dự báo. Phương án C là kết quả khi đặt min_periods=1; D giống cửa sổ nhìn về tương lai; B là kiểu «valid» của np.convolve.</p><p>Giữ nguyên độ dài và chỉ mục giúp gán thẳng kết quả làm cột mới của DataFrame mà không lệch dòng.</p>",
+  "nen": "<ul><li>rolling(w, min_periods=m, center=False): center=True lấy đối xứng — cho [nan, 2.0, 3.0, 4.0, nan] ở đây, và có thể gây rò rỉ thời gian (xem câu 29).</li><li>Trung bình luỹ tiến: s.expanding().mean(); trung bình mũ: s.ewm(span=3).mean().</li></ul>",
+  "canh_bao": ""
+ },
+ "15": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Nhóm M1: các dòng 0, 1, 3 → ca = [1, 1, 2]</div><div class=\"st\">count = số giá trị không thiếu = 3</div><div class=\"st\">nunique = số giá trị khác nhau {1, 2} = 2</div><div class=\"st\">.loc[\"M1\"].tolist() → [3, 2] (thứ tự theo danh sách hàm agg)</div><div class=\"warn\">⚠ Bẫy: đảo thứ tự cột, hoặc nghĩ count đếm số giá trị khác nhau</div>",
+  "fig": "<table class=\"tb\"><tr><th>may</th><th>count</th><th>nunique</th></tr><tr><td>M1</td><td class=\"ok\">3</td><td class=\"ok\">2</td></tr><tr><td>M2</td><td>1</td><td>1</td></tr></table><p class=\"cap\">Kết quả chạy thật của df.groupby(\"may\")[\"ca\"].agg([\"count\", \"nunique\"]).</p>",
+  "giang": "<p>agg với một list hàm trả về DataFrame mỗi hàm một cột, theo đúng thứ tự trong list: count rồi nunique. M1 xuất hiện ở 3 dòng thuộc ca 1, 1, 2 nên đếm được 3, nhưng chỉ có 2 ca khác nhau. Phương án A đảo thứ tự; B và C mỗi cái sai một con số.</p><p>Trong vận hành, cặp count/nunique trả lời hai câu khác nhau: «máy M1 có bao nhiêu bản ghi» và «M1 chạy ở bao nhiêu ca».</p>",
+  "nen": "<ul><li>count bỏ NaN; size đếm cả NaN; nunique mặc định bỏ NaN (dropna=True).</li><li>Đặt tên cột kết quả: agg(so_dong=\"count\", so_ca=\"nunique\") (named aggregation).</li></ul>",
+  "canh_bao": ""
+ },
+ "16": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Cột khoá ma_may: int64 ở bảng don, chuỗi ở bảng may</div><div class=\"st\">pandas kiểm kiểu khoá trước khi ghép và ném ValueError</div><div class=\"st\">Chạy thật (pandas 3.1): «You are trying to merge on int64 and str columns for key 'ma_may'»</div><div class=\"st\">Sửa: ép cùng kiểu, ví dụ may[\"ma_may\"] = may[\"ma_may\"].astype(int) rồi merge</div><div class=\"warn\">⚠ Bẫy: nghĩ pandas tự đổi kiểu (C) hoặc âm thầm trả 0 dòng (B) — với số và chuỗi, pandas chủ động báo lỗi</div>",
+  "fig": "<table class=\"tb\"><tr><th>Cột</th><th>Kiểu</th><th>Giá trị thử</th></tr><tr><td>don.ma_may</td><td>int64</td><td>1, 2, 3</td></tr><tr><td>may.ma_may</td><td class=\"bad\">str</td><td>\"1\", \"2\", \"4\"</td></tr><tr><th>merge</th><td class=\"bad\">ValueError</td><td></td></tr><tr><th>sau astype(int)</th><td class=\"ok\">ghép được 2 dòng</td><td>mã 1, 2</td></tr></table><p class=\"cap\">Thử thật trên hai bảng nhỏ.</p>",
+  "giang": "<p>Số 1 và chuỗi \"1\" không bằng nhau, nên nếu pandas cứ ghép thì kết quả sẽ rỗng mà không ai biết. Vì vậy thư viện chọn cách báo lỗi sớm. Ở pandas 2.x thông báo ghi «int64 and object columns», từ pandas 3 chuỗi có kiểu str riêng nên ghi «int64 and str» — cùng một lỗi.</p><p>Khi ép kiểu cần cẩn thận dữ liệu bẩn: mã kiểu \"007\" hay \" 12\" sẽ thành 7 và lỗi khoảng trắng. An toàn hơn là chuẩn hoá cả hai về chuỗi đã strip, hoặc dùng pd.to_numeric(..., errors=\"coerce\") rồi kiểm số dòng NaN. Sau merge nên đối chiếu số dòng, hoặc dùng validate=\"many_to_one\".</p>",
+  "nen": "<ul><li>Kiểm trước khi ghép: don.dtypes, may.dtypes.</li><li>merge(..., validate=\"m:1\") báo lỗi nếu bảng phải có khoá trùng — chặn lỗi nhân dòng (phương án A thường do khoá trùng, không do khác kiểu).</li><li>indicator=True thêm cột _merge để đếm dòng chỉ có ở trái/phải.</li></ul>",
+  "canh_bao": ""
+ },
+ "17": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">CROSS JOIN = tích Descartes: mỗi dòng của ca ghép với mỗi dòng của may</div><div class=\"st\">Số dòng = 3 × 5 = 15</div><div class=\"note\">Chạy thật trong sqlite3: SELECT COUNT(*) FROM ca CROSS JOIN may → 15.</div><div class=\"warn\">⚠ Bẫy: cộng 3 + 5 = 8 (nhầm với UNION ALL)</div>",
+  "fig": "<table class=\"tb\"><tr><th>ca \\ may</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><td>sáng</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>chiều</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>đêm</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr></table><p class=\"cap\">Mỗi ô là một dòng kết quả: 3 × 5 = 15.</p>",
+  "giang": "<p>CROSS JOIN không có điều kiện nối nên sinh mọi tổ hợp (ca, máy) — 15 dòng, mỗi dòng là một «máy trong một ca». Đây là cách dựng khung lịch đầy đủ, rồi LEFT JOIN với dữ liệu sản lượng để thấy cả các ô không có sản lượng (= 0) thay vì mất dòng.</p><p>Phương án C là phép cộng (UNION ALL hai bảng cùng cột mới ra 8); B và D chỉ là kích thước từng bảng.</p>",
+  "nen": "<ul><li>|A × B| = |A| · |B|. INNER JOIN thiếu điều kiện ON (ở một số CSDL) cũng thành tích Descartes — nguồn lỗi nổ số dòng.</li><li>Mẫu hay dùng: SELECT c.id, m.id, COALESCE(s.sl, 0) FROM ca c CROSS JOIN may m LEFT JOIN san_luong s ON …</li></ul>",
+  "canh_bao": ""
+ },
+ "18": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Vòng lặp: g[\"M1\"] = [\"nhiet\", \"rung\"], g[\"M2\"] = [\"rung\"]</div><div class=\"st\">print tính đối số từ trái sang phải: dict(g) được tạo TRƯỚC → chưa có M3</div><div class=\"st\">Sau đó g[\"M3\"]: defaultdict gọi list() → tạo khoá M3 = [] và trả về []</div><div class=\"st\">In ra: {'M1': ['nhiet', 'rung'], 'M2': ['rung']} []</div><div class=\"note\">Chạy thật: sau lệnh print, dict(g) đã có thêm 'M3': [] — tác dụng phụ của việc đọc.</div><div class=\"warn\">⚠ Bẫy: chọn C vì nghĩ M3 xuất hiện trong dict in ra; hoặc A vì nghĩ như dict thường</div>",
+  "fig": "<table class=\"tb\"><tr><th>Thời điểm</th><th>Trạng thái g</th></tr><tr><td>sau vòng lặp</td><td>{M1: [nhiet, rung], M2: [rung]}</td></tr><tr><td>dict(g) (đối số 1)</td><td class=\"ok\">chụp lại — chưa có M3</td></tr><tr><td>g[\"M3\"] (đối số 2)</td><td class=\"ok\">tạo M3 = [] và trả []</td></tr><tr><td>sau print</td><td>{M1: …, M2: …, M3: []}</td></tr></table>",
+  "giang": "<p>defaultdict khác dict ở chỗ truy cập khoá thiếu bằng [] không ném KeyError mà tạo khoá mới với giá trị mặc định. Đối số của print được tính lần lượt từ trái sang phải, và dict(g) là một bản chụp tại thời điểm đó, nên M3 không có trong bản in, dù sau lệnh này g đã chứa M3.</p><p>Phương án B sai vì append nối thêm chứ không ghi đè. Bug thực tế: dùng g[k] để «kiểm tra» trong vòng lặp làm phình dict với rất nhiều khoá rỗng; muốn kiểm tra thì dùng k in g hoặc g.get(k).</p>",
+  "nen": "<ul><li>defaultdict(list) / defaultdict(int) — mẫu gom nhóm và đếm không cần if.</li><li>k in g và g.get(k) KHÔNG tạo khoá; g[k] thì có.</li></ul>",
+  "canh_bao": ""
+ },
+ "19": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">a[::-1] = [9, 8, 7, 6, 5, 4, 3, 2, 1, 0]</div><div class=\"st\">[::3] lấy chỉ số 0, 3, 6, 9 của list đã đảo → 9, 6, 3, 0</div><div class=\"note\">Kiểm thêm: với range(11), a[::-1][::3] = [10, 7, 4, 1] còn a[::3][::-1] = [9, 6, 3, 0] — thứ tự thao tác đổi kết quả. Với range(10) hai cách tình cờ trùng.</div><div class=\"warn\">⚠ Bẫy: chọn A vì quên phần tử cuối (chỉ số 9 vẫn &lt; 10 nên được lấy)</div>",
+  "fig": "<table class=\"tb\"><tr><td>chỉ số trong list đảo</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>giá trị</td><td class=\"ok\">9</td><td>8</td><td>7</td><td class=\"ok\">6</td><td>5</td><td>4</td><td class=\"ok\">3</td><td>2</td><td>1</td><td class=\"ok\">0</td></tr></table><p class=\"cap\">Ô xanh là các vị trí 0, 3, 6, 9 được [::3] lấy.</p>",
+  "giang": "<p>Lát cắt [::3] bắt đầu từ phần tử đầu của list đang xét — sau khi đảo, đó là 9 — và lấy cách 3 cho tới hết: 9, 6, 3, 0 (bốn phần tử vì 10 phần tử chia bước 3 cho ⌈10/3⌉ = 4). Phương án B bắt đầu sai chỗ; C là a[::3] chưa đảo.</p><p>Viết gọn tương đương: a[::-3]. Với chuỗi, mẹo s[::-1] đảo chuỗi rất hay dùng để kiểm palindrome.</p>",
+  "nen": "<ul><li>Số phần tử của a[::k] (k &gt; 0) với n phần tử là ⌈n/k⌉.</li><li>Bước âm: bắt đầu mặc định từ cuối; a[::-3] = [9, 6, 3, 0].</li></ul>",
+  "canh_bao": ""
+ },
+ "20": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Mẫu (M\\d+):(\\d+)C có 2 nhóm bắt → findall trả list tuple 2 phần tử</div><div class=\"st\">\"M1:85C\" khớp → ('M1', '85'); \"M2:90C\" khớp → ('M2', '90')</div><div class=\"st\">\"M10:70F\" kết thúc bằng F, không có C → không khớp</div><div class=\"warn\">⚠ Bẫy: chọn C (findall không nhóm mới trả chuỗi đầy đủ) hoặc D (tưởng các nhóm bị trải phẳng)</div>",
+  "fig": "<table class=\"tb\"><tr><th>Đoạn</th><th>Kết quả</th></tr><tr><td>M1:85C</td><td class=\"ok\">('M1', '85')</td></tr><tr><td>M2:90C</td><td class=\"ok\">('M2', '90')</td></tr><tr><td>M10:70F</td><td class=\"bad\">không khớp (F ≠ C)</td></tr></table><p class=\"cap\">Chạy thật: [('M1', '85'), ('M2', '90')].</p>",
+  "giang": "<p>Kiểu trả về của re.findall phụ thuộc số nhóm: không nhóm → list chuỗi khớp đầy đủ; một nhóm → list chuỗi của nhóm đó; từ hai nhóm → list tuple. Ở đây có hai nhóm nên ra tuple; chữ C trong mẫu nằm ngoài nhóm nên chỉ dùng để khớp, không xuất hiện trong kết quả.</p><p>Phương án B là kết quả nếu mẫu cho phép cả F ([CF]) — đã thử thật. Đây là cách đọc nhanh log nhiệt độ; muốn dữ liệu có tên thì dùng nhóm có tên (?P&lt;may&gt;…) và finditer.</p>",
+  "nen": "<ul><li>findall: 0 nhóm → chuỗi; 1 nhóm → chuỗi nhóm; ≥ 2 nhóm → tuple.</li><li>Nhóm không bắt (?:…) dùng để gom mà không ảnh hưởng kết quả findall.</li></ul>",
+  "canh_bao": ""
+ },
+ "21": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">try: return 1 → giá trị 1 được chuẩn bị trả về</div><div class=\"st\">Trước khi rời hàm, khối finally LUÔN chạy</div><div class=\"st\">finally có return 2 → ghi đè, hàm trả 2</div><div class=\"note\">Chạy thật: f() in ra 2. Thêm một phép thử: nếu try ném ZeroDivisionError mà finally có return thì ngoại lệ bị nuốt mất, hàm vẫn trả về bình thường.</div><div class=\"warn\">⚠ Bẫy: nghĩ return trong try kết thúc hàm ngay (D), hoặc in hai lần (A)</div>",
+  "fig": "",
+  "giang": "<p>Python đảm bảo finally chạy trong mọi đường thoát khỏi try: return, break, ngoại lệ. Khi chính finally thực hiện return, lệnh đó thay thế mọi kết quả trước — kể cả một ngoại lệ đang lan truyền. Mã không có lỗi cú pháp nên B sai; hàm chỉ trả một giá trị nên A sai.</p><p>Vì nuốt được ngoại lệ, return trong finally là thói quen xấu; từ Python 3.14 trình thông dịch còn phát SyntaxWarning cho trường hợp này. finally chỉ nên dọn dẹp: đóng file, trả kết nối, mở khoá.</p>",
+  "nen": "<ul><li>Thứ tự: try → (except nếu có lỗi) → else (nếu không lỗi) → finally.</li><li>Dọn tài nguyên gọn hơn bằng with (context manager).</li></ul>",
+  "canh_bao": ""
+ },
+ "22": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">copy.copy(cfg): dict mới, nhưng giá trị là tham chiếu cũ → a[\"may\"] là CÙNG list với cfg[\"may\"]</div><div class=\"st\">deepcopy: sao chép đệ quy → b[\"may\"] là list riêng</div><div class=\"st\">cfg[\"may\"].append(\"M2\") sửa list dùng chung → a thấy ['M1', 'M2']; b vẫn ['M1']</div><div class=\"st\">cfg[\"nguong\"] = 90 gán lại khoá trong dict gốc → a vẫn 80</div><div class=\"note\">Chạy thật: ['M1', 'M2'] 80 ['M1']; a[\"may\"] is cfg[\"may\"] → True.</div><div class=\"warn\">⚠ Bẫy: nghĩ gán cfg[\"nguong\"] = 90 cũng lan sang bản sao nông (C) — gán lại là thay tham chiếu trong dict gốc, không sửa đối tượng</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q22.svg\" class=\"fig\" alt=\"Sơ đồ tham chiếu: cfg và a cùng trỏ tới một list, b có list riêng\">",
+  "giang": "<p>Phân biệt hai thao tác: sửa đối tượng (append vào list) và gán lại tên/khoá (cfg[\"nguong\"] = 90). Bản sao nông có bảng khoá riêng nhưng trỏ tới cùng các đối tượng con, nên mọi thao tác sửa đối tượng con hiện ra ở cả hai; còn gán lại khoá chỉ đổi bảng khoá của dict gốc. Số nguyên bất biến nên không thể «sửa tại chỗ».</p><p>Trong cấu hình nhà máy, bug kiểu này khiến sửa danh sách máy của một dây chuyền làm đổi luôn cấu hình mẫu dùng chung. Khi cấu hình lồng nhau, dùng deepcopy hoặc cấu trúc bất biến.</p>",
+  "nen": "<ul><li>copy.copy / dict.copy() / list[:] đều là sao chép nông.</li><li>deepcopy xử lý được tham chiếu vòng nhờ bảng memo; chậm hơn, nên chỉ dùng khi cần.</li></ul>",
+  "canh_bao": ""
+ },
+ "23": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">x.sort() sắp xếp TẠI CHỖ → x thành [1, 2, 3]</div><div class=\"st\">Phương thức sửa tại chỗ của Python trả về None → y = None</div><div class=\"st\">In: None [1, 2, 3]</div><div class=\"warn\">⚠ Bẫy: nghĩ sort() trả về list mới như sorted()</div>",
+  "fig": "",
+  "giang": "<p>Quy ước của Python: phương thức thay đổi đối tượng tại chỗ (list.sort, list.append, list.reverse, dict.update) trả về None để nhắc rằng không có đối tượng mới. sorted(x) mới trả về list mới và giữ nguyên x. Phương án A nghĩ x không đổi; C và D nghĩ y là list.</p><p>Hệ quả hay gặp: viết x = x.sort() làm mất luôn dữ liệu, rồi lỗi «NoneType object is not subscriptable» ở dòng sau.</p>",
+  "nen": "<ul><li>list.sort(key=…, reverse=…) tại chỗ; sorted(iterable, …) trả list mới, nhận mọi iterable.</li><li>Cả hai đều ổn định (stable): phần tử bằng nhau giữ thứ tự cũ — dùng để sắp nhiều khoá theo nhiều lượt.</li></ul>",
+  "canh_bao": ""
+ },
+ "24": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Triệu chứng: 400 E2E chậm (45 phút), đỏ vì môi trường → mọi người quen bỏ qua</div><div class=\"st\">Lỗi lọt là lỗi LOGIC tính định mức — loại lỗi unit test bắt tốt nhất</div><div class=\"st\">Đảo lại cấu trúc: nhiều unit test cho hàm tính định mức (biên, làm tròn, đơn vị), integration cho CSDL/API, ít E2E cho luồng chính</div><div class=\"warn\">⚠ Bẫy: thêm E2E (B) hoặc chạy lại tới khi xanh (C) — làm bộ kiểm thử chậm và kém tin cậy hơn, che lỗi thật</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q24.svg\" class=\"fig\" alt=\"Hai kim tự tháp: hiện tại ngược với 400 E2E, mục tiêu có đáy unit test rộng\">",
+  "giang": "<p>Bộ kiểm thử hiện tại là «cây kem ngược»: phần lớn kiểm thử nằm ở tầng đắt và chập chờn nhất. Khi kiểm thử thường đỏ vì môi trường, đội sẽ không tin kết quả nữa, và lỗi thật lọt qua. Logic tính định mức là hàm thuần: kiểm thử nó bằng unit test mất vài mili giây, chạy được hàng trăm ca biên mỗi lần commit.</p><p>A bỏ hết tự động hoá, đi ngược hướng; C (retry tới xanh) che giấu cả lỗi thật lẫn lỗi chập chờn. E2E vẫn cần nhưng chỉ cho vài luồng nghiệp vụ quan trọng nhất.</p>",
+  "nen": "<ul><li>Kim tự tháp kiểm thử: unit (nhiều, nhanh) → integration → E2E (ít, chậm).</li><li>Kiểm thử chập chờn (flaky) nên được cách ly và sửa, không retry mù.</li></ul>",
+  "canh_bao": ""
+ },
+ "25": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Cao điểm: đến 40/giây, CSDL ghi 15/giây → thiếu 25/giây</div><div class=\"st\">Ghi thẳng vào CSDL → phần vượt bị mất; cần bộ đệm bền</div><div class=\"st\">Hàng đợi bền (Kafka, RabbitMQ, SQS…): API đưa vào hàng đợi rồi xác nhận ngay</div><div class=\"st\">Worker đọc hàng đợi ghi CSDL ≤ 15/giây; tồn đọng được xả khi tải giảm về 8/giây (dư 7/giây)</div><div class=\"st\">Theo dõi độ dài tồn đọng (consumer lag), cảnh báo và tăng worker nếu cần</div><div class=\"warn\">⚠ Bẫy: cho máy đo gửi lại vô hạn (D) — dồn thêm tải đúng lúc CSDL quá tải</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q25.svg\" class=\"fig\" alt=\"Mô phỏng tải đến, tồn đọng hàng đợi và số kết quả mất nếu không có hàng đợi\"><p class=\"cap\">Mô phỏng từng giây với giả định cao điểm kéo dài 60 giây.</p>",
+  "giang": "<p>Tải trung bình 8/giây nhỏ hơn năng lực 15/giây, chỉ đỉnh mới vượt. Vấn đề như vậy giải bằng cách tách việc nhận khỏi việc ghi: hàng đợi hấp thụ đỉnh, worker ghi với tốc độ CSDL chịu được. Ví dụ trong hình: đỉnh 60 giây tích 1.500 kết quả tồn, xả hết trong khoảng 214 giây — không mất kết quả nào.</p><p>Tăng timeout (A) chỉ giữ kết nối lâu hơn, CSDL vẫn quá tải; B làm mất dữ liệu; D tạo «bão retry». Chú ý chữ «bền»: hàng đợi chỉ trong RAM mất dữ liệu khi sập.</p>",
+  "nen": "<ul><li>Điều kiện ổn định: tải trung bình &lt; năng lực xử lý; hàng đợi chỉ xử lý được dao động, không cứu được quá tải kéo dài.</li><li>Thời gian xả tồn = tồn đọng / (năng lực − tải hiện tại) = 1.500 / 7 ≈ 214 giây.</li><li>Retry phía client nên có backoff mũ + jitter và giới hạn số lần.</li></ul>",
+  "canh_bao": ""
+ },
+ "26": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">Ý tưởng</div><div class=\"st\">Một biến dem = độ dài chuỗi liên tiếp &gt; nguong đang chạy</div><div class=\"st\">Gặp giá trị không vượt → dem = 0</div><div class=\"st\">Đúng lúc dem chạm k (dem == k) → ghi chỉ số bắt đầu i − k + 1; chuỗi dài thêm không ghi lại</div><pre><code>def chuoi_vuot(xs, nguong, k):\n    kq, dem = [], 0\n    for i, x in enumerate(xs):\n        if x &gt; nguong:\n            dem += 1\n            if dem == k:\n                kq.append(i - k + 1)\n        else:\n            dem = 0\n    return kq</code></pre><div class=\"note\">Kiểm thật: ví dụ đề → [1, 8]; [] → []; ([5, 5, 5], 5, 1) → [] (5 không lớn hơn 5); ([5, 6, 7], 4, 1) → [0].</div><div class=\"warn\">⚠ Bẫy: dùng dem &gt;= k → chuỗi 5, 5, 5, 5 bị ghi hai lần: [1, 8, 9]</div><div class=\"warn\">⚠ Bẫy: dùng &gt;= nguong thay vì &gt; — đề yêu cầu lớn hơn hẳn</div><div class=\"note\">Rubric: đếm và đặt lại 0 · ghi i − k + 1 đúng một lần mỗi đoạn · so sánh &gt; · một lượt O(n), list rỗng trả []</div>",
+  "fig": "<table class=\"tb\"><tr><td>xs</td><td>1</td><td>5</td><td>6</td><td>7</td><td>2</td><td>8</td><td>9</td><td>1</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>dem</td><td>0</td><td>1</td><td>2</td><td class=\"ok\">3</td><td>0</td><td>1</td><td>2</td><td>0</td><td>1</td><td>2</td><td class=\"ok\">3</td><td class=\"bad\">4</td></tr><tr><td>ghi</td><td></td><td></td><td></td><td class=\"ok\">1</td><td></td><td></td><td></td><td></td><td></td><td></td><td class=\"ok\">8</td><td class=\"bad\">dem &gt;= k ghi thêm 9</td></tr></table><p class=\"cap\">Vết chạy với nguong = 4, k = 3 (chỉ số 0..11).</p>",
+  "giang": "<p>Mỗi phần tử chỉ được xét một lần và chỉ làm vài phép O(1), nên tổng là O(n), bộ nhớ thêm O(1) ngoài kết quả. Điều kiện dem == k là mấu chốt: chỉ đúng một thời điểm trong mỗi đoạn (lúc đoạn vừa đủ dài) thoả nó, nên mỗi đoạn ghi đúng một lần và ghi đúng chỉ số bắt đầu.</p><p>Trong ví dụ, đoạn 5, 6, 7 (chỉ số 1–3) và đoạn 5, 5, 5, 5 (chỉ số 8–11) đủ dài; đoạn 8, 9 chỉ dài 2 nên bị bỏ. Một lời giải sai hay gặp là với mỗi i kiểm tra all(x &gt; nguong for x in xs[i:i+k]) — vừa O(n·k), vừa ghi nhiều chỉ số cho cùng một đoạn.</p>",
+  "nen": "<ul><li>Mẫu «đếm chuỗi liên tiếp, đặt lại khi đứt» dùng cho: cảnh báo vượt ngưỡng N lần liên tiếp, chuỗi ngày không hoạt động, phát hiện dao động kéo dài.</li><li>pandas tương đương: nhóm đoạn bằng (s &lt;= nguong).cumsum() rồi đếm độ dài từng đoạn.</li></ul>",
+  "canh_bao": ""
+ },
+ "27": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">Ý tưởng</div><div class=\"st\">Sắp theo ts trước — dữ liệu có thể chưa theo thời gian</div><div class=\"st\">groupby(\"may\").tail(3): 3 dòng cuối (= mới nhất) của mỗi máy; máy ít hơn 3 dòng thì lấy hết</div><div class=\"st\">Trung bình nhiet theo máy, lọc &gt; nguong, trả list mã máy đã sắp</div><pre><code>def canh_bao(do, nguong):\n    tb = (do.sort_values(\"ts\")\n            .groupby(\"may\")\n            .tail(3)\n            .groupby(\"may\")[\"nhiet\"].mean())\n    return sorted(tb[tb &gt; nguong].index.tolist())</code></pre><div class=\"note\">Kiểm thật trên dữ liệu thử (bảng bên dưới, nguong = 80): có sắp → ['M1', 'M3']; bỏ sắp → ['M3'] — M1 bị bỏ sót.</div><div class=\"warn\">⚠ Bẫy: quên sort_values(\"ts\") — tail(3) lấy 3 dòng cuối FILE, không phải 3 lần đo mới nhất</div><div class=\"warn\">⚠ Bẫy: dùng head(3) sau khi sắp tăng — lấy 3 lần CŨ nhất</div><div class=\"note\">Rubric: sắp theo thời gian · groupby().tail(3) · trung bình và lọc &gt; ngưỡng · trả list đã sắp</div>",
+  "fig": "<table class=\"tb\"><tr><th>máy</th><th>các lần đo (thứ tự trong file)</th><th>có sắp ts</th><th>không sắp</th></tr><tr><td>M1</td><td>08:30 → 92 (ghi đầu file)<br>08:00 → 60<br>08:10 → 85<br>08:20 → 88</td><td class=\"ok\">85, 88, 92 → 88,3 ✓</td><td class=\"bad\">60, 85, 88 → 77,7 ✗</td></tr><tr><td>M2</td><td>08:00 → 70<br>08:10 → 75</td><td>70, 75 → 72,5 ✗</td><td>72,5 ✗</td></tr><tr><td>M3</td><td>08:05 → 95</td><td class=\"ok\">95 ✓</td><td>95 ✓</td></tr></table><p class=\"cap\">Dữ liệu thử tự dựng; chạy thật hai phiên bản hàm.</p>",
+  "giang": "<p>groupby().tail(n) giữ thứ tự hiện có của DataFrame trong mỗi nhóm, nên «gần nhất» chỉ đúng khi đã sắp theo thời gian. Máy có ít hơn 3 lần đo tự động lấy hết, không cần xử lý riêng — đúng yêu cầu đề. sorted() ở cuối bảo đảm thứ tự tăng dần dù thứ tự nhóm của pandas thay đổi.</p><p>Một cách khác: do.sort_values(\"ts\").groupby(\"may\")[\"nhiet\"].apply(lambda s: s.iloc[-3:].mean()). Nếu nhiều dòng trùng ts, nên thêm khoá phụ hoặc dùng kind=\"stable\" để kết quả ổn định.</p>",
+  "nen": "<ul><li>tail/head trong groupby trả về các dòng gốc (không gộp); nth(-1) lấy đúng dòng cuối.</li><li>Cửa sổ theo thời gian thay vì số lần: rolling(\"15min\", on=\"ts\") sau khi đặt ts làm cột thời gian đã sắp.</li></ul>",
+  "canh_bao": ""
+ },
+ "28": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Điều kiện then chốt: CHƯA có nhãn «hỏng» → loại mọi cách học có giám sát</div><div class=\"st\">Phát hiện bất thường: học phân phối âm thanh bình thường (autoencoder, Isolation Forest, mô hình mật độ…)</div><div class=\"st\">Điểm bất thường = mức lệch khỏi vùng bình thường (lỗi tái tạo, khoảng cách) → vượt ngưỡng thì cảnh báo</div><div class=\"warn\">⚠ Bẫy: chọn hồi quy thời gian còn lại (C) — vẫn cần nhãn: thời điểm hỏng thật của nhiều máy</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q28.svg\" class=\"fig\" alt=\"Đám điểm bình thường với biên elip; vài điểm xa được đánh dấu bất thường\"><p class=\"cap\">Dữ liệu minh hoạ.</p>",
+  "giang": "<p>Dữ liệu máy nén chạy bình thường thì có rất nhiều, chỉ thiếu ví dụ hỏng. Phát hiện bất thường tận dụng đúng điều đó: mô hình chỉ cần biết «bình thường trông thế nào» và gắn cờ những gì khác biệt. Phân loại có giám sát (B) và hồi quy thời gian hỏng (C) đều cần nhãn; học tăng cường (A) dành cho bài toán ra quyết định tuần tự có phần thưởng, không liên quan.</p><p>Khi cảnh báo được kỹ thuật viên xác nhận, nhà máy dần có nhãn thật — lúc đó có thể chuyển sang (hoặc kết hợp) mô hình có giám sát.</p>",
+  "nen": "<ul><li>Ngưỡng bất thường thường đặt theo phân vị điểm trên dữ liệu bình thường (ví dụ p99,5) rồi tinh chỉnh theo phản hồi.</li><li>Đánh giá vẫn cần vài ca hỏng thật (dù ít) hoặc ca hỏng mô phỏng để đo recall.</li></ul>",
+  "canh_bao": ""
+ },
+ "29": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Cửa sổ căn giữa tại thời điểm t dùng dữ liệu [t − 3h, t + 3h]</div><div class=\"st\">Lúc huấn luyện: 3 giờ «tương lai» có sẵn → đặc trưng đã chứa dấu hiệu rung tăng trước khi hỏng</div><div class=\"st\">Lúc chạy thật: 3 giờ tới chưa xảy ra → đặc trưng khác hẳn → mô hình kém</div><div class=\"st\">Sửa: cửa sổ chỉ nhìn quá khứ [t − 6h, t] (pandas rolling mặc định, không center=True)</div><div class=\"warn\">⚠ Bẫy: nghĩ rò rỉ chỉ đến từ cách chia train/test — ở đây nằm trong chính công thức đặc trưng</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q29.svg\" class=\"fig\" alt=\"Trung bình trượt căn giữa tăng trước sự cố 3 giờ, trung bình nhìn quá khứ chỉ tăng sau\"><p class=\"cap\">Dữ liệu minh hoạ: rung tăng vọt tại giờ 0; cửa sổ 7 điểm.</p>",
+  "giang": "<p>Rò rỉ thời gian xảy ra khi đặc trưng dùng thông tin không có tại thời điểm dự đoán. Cửa sổ căn giữa nhìn trước 3 giờ, nên khi máy sắp hỏng, đặc trưng đã «thấy» rung tăng trước khi nó xảy ra; mô hình học dựa vào tín hiệu tương lai này và đạt điểm offline cao giả tạo. Phương án A ngược hiện tượng (offline rất tốt), B và D không giải thích được khoảng cách offline–online.</p><p>Quy tắc kiểm tra: với mỗi đặc trưng, hỏi «tại thời điểm dự đoán, hệ thống thật có tính được con số này không?». Nên dùng chung một mã tính đặc trưng cho cả huấn luyện và phục vụ (feature store) để tránh lệch.</p>",
+  "nen": "<ul><li>Rò rỉ hay gặp: chuẩn hoá trên toàn bộ dữ liệu trước khi chia, cửa sổ căn giữa, nội suy hai chiều, đặc trưng tổng hợp theo cả kỳ.</li><li>Kiểm tra nhanh: điểm offline cao bất thường + một đặc trưng chiếm hầu hết mức quan trọng → nghi rò rỉ.</li></ul>",
+  "canh_bao": ""
+ },
+ "30": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Chia ngẫu nhiên theo bản ghi → mỗi máy có bản ghi ở cả train và test</div><div class=\"st\">Mô hình học «dấu vân tay» riêng của từng máy → test dễ, không mô phỏng máy mới</div><div class=\"st\">Mục tiêu là máy CHƯA thấy → chia theo nhóm máy: GroupKFold(groups = mã máy)</div><div class=\"warn\">⚠ Bẫy: chọn chia theo thời gian trong từng máy (A) — vẫn để cùng máy ở cả hai tập, chỉ chống rò rỉ thời gian</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q30.svg\" class=\"fig\" alt=\"Hai lưới 10 máy × 6 bản ghi: chia ngẫu nhiên lẫn máy, chia theo nhóm tách hẳn hai máy\">",
+  "giang": "<p>Cách chia dữ liệu phải mô phỏng tình huống triển khai. Ở đây đơn vị tổng quát hoá là máy: mỗi máy có độ rung nền, tiếng ồn cảm biến riêng, và mô hình dễ học thuộc những đặc điểm đó. Với GroupKFold, mỗi fold giữ lại vài máy hoàn toàn mới, nên điểm đánh giá phản ánh đúng hiệu năng trên máy mới.</p><p>C chỉ đổi phân bố dữ liệu train, D chỉ đổi số fold — cả hai vẫn chia ngẫu nhiên theo bản ghi. Nếu vừa cần máy mới vừa cần dự báo tương lai thì kết hợp: chia theo máy, và trong mỗi máy test chỉ dùng giai đoạn sau.</p>",
+  "nen": "<ul><li>sklearn: GroupKFold, GroupShuffleSplit, LeaveOneGroupOut (20 máy → 20 fold).</li><li>Cùng nguyên tắc: chia theo bệnh nhân trong y tế, theo người dùng trong gợi ý, theo lô trong sản xuất.</li></ul>",
+  "canh_bao": ""
+ },
+ "31": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Quy chi phí ra lỗi: lọt lỗi (FN) → thu hồi, rất đắt; loại nhầm (FP) → 1 phút kiểm tay, rẻ</div><div class=\"st\">FN đắt hơn FP rất nhiều → ưu tiên giảm FN → tối đa recall = TP/(TP + FN) của lớp «lỗi»</div><div class=\"st\">Hạ ngưỡng gắn cờ, chấp nhận precision thấp hơn</div><div class=\"warn\">⚠ Bẫy: chọn accuracy (D) — lớp lỗi hiếm nên accuracy cao kể cả khi bỏ sót nhiều</div>",
+  "fig": "",
+  "giang": "<p>Precision (B) phạt báo nhầm, phù hợp khi FP đắt; specificity (C) cũng đo khả năng không báo nhầm hàng tốt. Đề nói rõ báo nhầm chỉ tốn 1 phút, còn bỏ sót gây thu hồi, nên chỉ số cần tối đa là recall của lớp lỗi. Accuracy không phân biệt hai loại sai và bị lớp đa số chi phối.</p><p>Trong thực tế vẫn cần giới hạn precision tối thiểu: nếu gắn cờ quá nhiều, đội kiểm tay quá tải và bắt đầu bỏ qua cờ. Cách làm chuẩn là «tối đa recall với ràng buộc số cờ mỗi ca ≤ năng lực kiểm tay».</p>",
+  "nen": "<ul><li>Recall = TP/(TP + FN); precision = TP/(TP + FP); specificity = TN/(TN + FP).</li><li>FN đắt → recall; FP đắt → precision; cần cân bằng → F1 hoặc Fβ (β &gt; 1 nghiêng về recall).</li></ul>",
+  "canh_bao": ""
+ },
+ "32": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">So chi phí kỳ vọng với một sản phẩm có xác suất lỗi p:</div><div class=\"st sub\">Gắn cờ: luôn tốn 5.000đ kiểm tay (hàng lỗi bị bắt, không thiệt hại thêm)</div><div class=\"st sub\">Cho qua: 495.000đ × p</div><div class=\"st\">Gắn cờ khi 5.000 &lt; 495.000·p ⇔ p &gt; 5.000/495.000 ≈ 0,0101</div><div class=\"st\">Công thức tổng quát: p* = (c_FP − c_TN) / [(c_FP − c_TN) + (c_FN − c_TP)] = 5.000 / (5.000 + 495.000 − 5.000) = 5.000/495.000</div><div class=\"note\">Đáp án gốc 0,01 dùng p* = c_FP/(c_FP + c_FN) = 5.000/500.000 — công thức này giả định quyết định đúng không tốn gì (c_TP = 0), nhưng ở đây kiểm tay một sản phẩm lỗi thật cũng tốn 5.000đ.</div><div class=\"warn\">⚠ Bẫy: chọn 0,5 (ngưỡng mặc định) hoặc 0,99 (đảo tỉ lệ) — ngưỡng phải suy từ chi phí</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q32.svg\" class=\"fig\" alt=\"Chi phí kỳ vọng của gắn cờ và cho qua theo p, cắt nhau tại 0,0101\">",
+  "giang": "<p>Với xác suất đã hiệu chỉnh, quyết định tối ưu là chọn hành động có chi phí kỳ vọng nhỏ hơn. Gắn cờ tốn đúng 5.000đ bất kể sản phẩm lỗi hay không; cho qua tốn 495.000đ nhân xác suất lỗi. Hai đường cắt nhau tại p = 5.000/495.000 ≈ 0,0101. Kiểm bằng số: với p = 0,01, cho qua tốn kỳ vọng 4.950đ, rẻ hơn gắn cờ (5.000đ) — nên 0,01 chưa phải điểm hoà.</p><p>Hai cách hiểu chỉ chênh 1% và đều ra ngưỡng rất thấp; ý chính của câu là: khi lọt lỗi đắt gấp ~100 lần kiểm tay, cứ có khoảng 1% khả năng lỗi là nên gắn cờ, xa mức 0,5 mặc định. Phương án A dùng ngưỡng mặc định, B đảo ngược tỉ lệ. Khi đi thi, nếu đề cho số «tròn» 5.000 + 495.000 = 500.000 thì người ra đề nhiều khả năng mong đợi 0,01.</p>",
+  "nen": "<ul><li>Ngưỡng Bayes: gắn nhãn dương khi p·(c_FN − c_TP) &gt; (1 − p)·(c_FP − c_TN).</li><li>Khi c_TP = c_TN = 0: p* = c_FP / (c_FP + c_FN).</li><li>Chỉ áp dụng khi xác suất đã hiệu chỉnh (calibrated); nếu không, chọn ngưỡng trên tập validation theo chi phí.</li></ul>",
+  "canh_bao": "<p>Theo đúng chi phí đề cho, gắn cờ tốn 5.000đ kể cả khi sản phẩm lỗi thật, nên ngưỡng hoà vốn là 5.000/495.000 ≈ 0,0101 (phương án D), không phải 0,01. Đáp án gốc C chỉ đúng nếu coi 495.000đ là thiệt hại ròng so với việc bắt được lỗi (tức tổng thiệt hại khi lọt là 500.000đ) — đề không nói vậy. Khi thi thật có thể người ra đề chấm theo C.</p>"
+ },
+ "33": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Mức chuẩn (chuyên gia): lỗi 1%</div><div class=\"st\">Khoảng cách bias (tránh được) = 12% − 1% = 11 điểm → lớn</div><div class=\"st\">Khoảng cách variance = 13% − 12% = 1 điểm → nhỏ</div><div class=\"st\">Bias cao → underfitting → tăng năng lực: mô hình lớn hơn, thêm đặc trưng, huấn luyện lâu hơn, giảm regularization</div><div class=\"warn\">⚠ Bẫy: chỉ so train với validation thấy gần nhau rồi kết luận «đã tốt» (A)</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q33.svg\" class=\"fig\" alt=\"Cột lỗi chuyên gia 1%, train 12%, validation 13% với khoảng bias 11 điểm\">",
+  "giang": "<p>Chẩn đoán bias/variance cần ba con số: mức chuẩn, lỗi train, lỗi validation. Train gần validation chỉ cho biết variance thấp; điều quan trọng là train còn cách mức chuyên gia tới 11 điểm, nghĩa là mô hình chưa học nổi dữ liệu huấn luyện. Overfitting (B) sẽ có train thấp và validation cao; giảm dữ liệu (C) không giúp gì.</p><p>Thêm regularization lúc này còn làm bias tệ hơn. Chỉ khi train đã gần 1% mà validation còn cao thì mới chuyển sang chống overfitting.</p>",
+  "nen": "<ul><li>Bias tránh được = lỗi train − lỗi mức chuẩn; variance = lỗi validation − lỗi train.</li><li>Bias cao: mô hình lớn hơn, đặc trưng tốt hơn, train lâu hơn. Variance cao: thêm dữ liệu, regularization, augmentation.</li></ul>",
+  "canh_bao": ""
+ },
+ "34": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Tín hiệu cảm biến quang đã rõ ràng, tất định: có sản phẩm → có xung</div><div class=\"st\">Đếm số xung (có chống dội — debounce) theo khung giờ của ca</div><div class=\"st\">Không cần học máy: rẻ, chính xác, dễ kiểm chứng</div><div class=\"warn\">⚠ Bẫy: nghĩ bối cảnh «AI» thì phải dùng mô hình — đề kiểm tra khả năng chọn công cụ đơn giản nhất đủ dùng</div>",
+  "fig": "",
+  "giang": "<p>Học máy dành cho bài toán mà quy tắc khó viết tay. Ở đây quy tắc chỉ là «đếm xung», nên mọi mô hình đều thêm chi phí, độ trễ và sai số mà không thêm giá trị. LLM đọc log (A) đắt và có thể đếm sai; phân cụm (B) không phải bài toán đếm; mô hình thị giác (C) cần dữ liệu, huấn luyện và vẫn kém tin cậy hơn một bộ đếm.</p><p>Trong phỏng vấn và bài thiết kế, câu «có thực sự cần ML không?» là dấu hiệu kỹ sư trưởng thành. AI chỉ nên vào khi tín hiệu nhiễu, mơ hồ hoặc cần nhận dạng.</p>",
+  "nen": "<ul><li>Thứ tự cân nhắc: quy tắc/SQL → thống kê đơn giản → ML cổ điển → học sâu/LLM.</li><li>Chống dội (debounce): bỏ các xung cách nhau quá ngắn để không đếm đôi một sản phẩm.</li></ul>",
+  "canh_bao": ""
+ },
+ "35": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">INT8 đạt độ trễ: 45 ms ≤ 60 ms ✓; FP32 120 ms ✗</div><div class=\"st\">Accuracy tổng giảm 0,3 điểm — nhưng recall «nứt chân» 0,92 → 0,71: bỏ sót tăng từ 8% lên 29% (gấp ≈ 3,6 lần)</div><div class=\"st\">Lỗi hiếm chiếm tỉ lệ nhỏ nên accuracy tổng che mất</div><div class=\"st\">Sửa trước khi triển khai: hiệu chuẩn lượng tử hoá với đủ mẫu lỗi hiếm, hoặc QAT; giữ FP32/FP16 cho lớp nhạy; đo lại recall từng loại</div><div class=\"warn\">⚠ Bẫy: chọn A vì thấy độ trễ đạt và accuracy chỉ giảm nhẹ; chọn B vì giữ chất lượng — cả hai chỉ thoả một nửa yêu cầu</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q35.svg\" class=\"fig\" alt=\"Hai cột độ trễ FP32 120 ms, INT8 45 ms và hai cột recall nứt chân 0,92 với 0,71\">",
+  "giang": "<p>Lượng tử hoá sau huấn luyện ước lượng dải giá trị kích hoạt từ tập hiệu chuẩn. Nếu tập đó gần như không có ảnh «nứt chân», các kích hoạt đặc trưng cho lỗi hiếm bị cắt hoặc làm tròn thô, nên chính lớp hiếm bị hỏng. Accuracy tổng gần như không đổi vì lớp này chiếm rất ít mẫu.</p><p>Phương án B vi phạm nhịp dây chuyền; D bỏ yêu cầu kiểm lỗi để chỉ số đẹp. Lựa chọn đúng giữ cả hai ràng buộc: dùng INT8 (đạt nhịp) nhưng sửa quy trình lượng tử hoá, và chỉ triển khai khi recall từng loại lỗi đạt ngưỡng.</p>",
+  "nen": "<ul><li>PTQ (post-training quantization) cần tập hiệu chuẩn đại diện; QAT (quantization-aware training) mô phỏng lượng tử hoá khi huấn luyện, thường giữ chất lượng tốt hơn.</li><li>Lượng tử hoá hỗn hợp: giữ các tầng nhạy ở độ chính xác cao hơn.</li><li>Luôn báo cáo chỉ số theo lát cắt (từng loại lỗi), không chỉ tổng.</li></ul>",
+  "canh_bao": ""
+ },
+ "36": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Chi tiết 1: mã lỗi «E-217» là token hiếm, khớp chính xác → BM25 (tìm theo từ khoá) mạnh, vector embedding dễ trả đoạn «na ná»</div><div class=\"st\">Chi tiết 2: nhiều dòng máy dùng chung E-217 với nghĩa khác → phải lọc metadata dong_may = X5</div><div class=\"st\">Thiết kế: lọc metadata → truy xuất lai BM25 + vector → hợp nhất (RRF) → rerank → LLM trả lời kèm trích nguồn</div><div class=\"warn\">⚠ Bẫy: chỉ vector search (C) hoặc tăng top-k (B) — vẫn có thể lấy đoạn E-217 của dòng máy khác</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Câu hỏi:<br>«E-217», «X5»</div><div class=\"arr\">→</div><div class=\"box\">Lọc metadata<br>dong_may = X5</div><div class=\"arr\">→</div><div class=\"box\">BM25<br>+ vector</div><div class=\"arr\">→</div><div class=\"box\">Hợp nhất RRF<br>→ rerank</div><div class=\"arr\">→</div><div class=\"box ok\">LLM trả lời<br>kèm trích nguồn</div></div><p class=\"cap\">Hai chi tiết của đề → hai biện pháp: lọc metadata (đúng máy) và BM25 (đúng mã lỗi).</p>",
+  "giang": "<p>Embedding biểu diễn ý nghĩa chung, nên «E-217» và «E-271» hay các mã lỗi khác trông rất giống nhau trong không gian vector. BM25 khớp đúng chuỗi ký tự nên bắt được mã lỗi; vector bổ sung khả năng hiểu câu hỏi diễn đạt tự do. Nhưng cả hai đều không biết đoạn nào thuộc máy X5 — chỉ metadata làm được, và làm triệt để vì lọc trước khi xếp hạng.</p><p>Fine-tune LLM (A) không phù hợp để cập nhật tri thức tra cứu chính xác, dễ trộn hướng dẫn giữa các dòng máy và khó trích nguồn. Tăng top-k đưa thêm nhiễu vào ngữ cảnh.</p>",
+  "nen": "<ul><li>Hybrid search + RRF: điểm = Σ 1/(k + hạng) qua các bộ truy xuất (k thường 60).</li><li>Metadata nên gắn lúc nạp tài liệu: dòng máy, phiên bản tài liệu, ngày hiệu lực, ngôn ngữ.</li><li>Nếu câu hỏi không nêu dòng máy: hỏi lại người dùng thay vì đoán.</li></ul>",
+  "canh_bao": ""
+ },
+ "37": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Recall@5 và precision@5 chỉ đếm số đoạn đúng trong top-5 → hai hệ bằng nhau (2/2 và 2/5)</div><div class=\"st\">MRR = 1 / hạng của đoạn đúng đầu tiên: A = 1/1 = 1; B = 1/4 = 0,25</div><div class=\"st\">nDCG@5 (nhị phân): A = 1,00; B = (1/log₂5 + 1/log₂6)/(1 + 1/log₂3) ≈ 0,50</div><div class=\"st\">Chỉ số nhạy với vị trí phân biệt được A tốt hơn B</div><div class=\"warn\">⚠ Bẫy: chọn precision@5 (D) — cùng 2/5 = 0,4 ở cả hai hệ</div>",
+  "fig": "<table class=\"tb\"><tr><th></th><th>vị trí đoạn đúng</th><th>recall@5</th><th>precision@5</th><th>MRR</th><th>nDCG@5</th></tr><tr><td>Hệ A</td><td>1, 2</td><td>1,0</td><td>0,4</td><td class=\"ok\">1,00</td><td class=\"ok\">1,00</td></tr><tr><td>Hệ B</td><td>4, 5</td><td>1,0</td><td>0,4</td><td class=\"bad\">0,25</td><td class=\"bad\">0,50</td></tr></table><p class=\"cap\">Tính bằng Python: hai cột đầu bằng nhau, chỉ MRR và nDCG tách được hai hệ.</p>",
+  "giang": "<p>LLM đọc ngữ cảnh theo thứ tự và thường tận dụng tốt nhất các đoạn ở đầu; khi cắt ngữ cảnh còn top-3, hệ B mất hết đoạn đúng. Vì vậy chỉ số đánh giá truy xuất cho RAG nên thưởng việc xếp đoạn đúng lên đầu. MRR chỉ nhìn đoạn đúng đầu tiên; nDCG chiết khấu theo log của vị trí và tính tất cả đoạn đúng; context precision trong RAGAS cũng là dạng có trọng số vị trí.</p><p>A (số đoạn trả về) bằng nhau ở cả hai hệ và không đo chất lượng.</p>",
+  "nen": "<ul><li>DCG = Σ rel_i / log₂(i + 1); nDCG = DCG / DCG lý tưởng.</li><li>MRR = trung bình qua các truy vấn của 1/hạng đoạn đúng đầu tiên.</li><li>Recall@k phù hợp khi mọi đoạn trong top-k đều được đưa nguyên vào ngữ cảnh và thứ tự không quan trọng.</li></ul>",
+  "canh_bao": ""
+ },
+ "38": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Retry khi mạng lỗi là cần thiết: client không biết lần gửi trước đã tới server hay chưa</div><div class=\"st\">Mỗi yêu cầu gắn idempotency key duy nhất (ví dụ UUID sinh một lần cho một ý định tạo phiếu)</div><div class=\"st\">Server lưu key → nếu gặp lại key cũ thì trả phiếu đã tạo, không tạo mới</div><div class=\"st\">Bổ sung: kiểm tra phiếu đang mở cho cùng máy + sự cố (ràng buộc duy nhất)</div><div class=\"warn\">⚠ Bẫy: tắt retry (C) — đổi lỗi trùng lấy lỗi mất yêu cầu; sửa prompt (B) hay temperature (A) không chạm tới tầng mạng</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Agent sinh key<br>K-123</div><div class=\"arr\">→</div><div class=\"box\">Gửi lần 1<br>(mất phản hồi)</div><div class=\"arr\">→</div><div class=\"box\">Retry với<br>cùng K-123</div><div class=\"arr\">→</div><div class=\"box ok\">Server: K-123 đã có<br>→ trả phiếu cũ</div><div class=\"arr\">→</div><div class=\"box ok\">1 phiếu duy nhất</div></div>",
+  "giang": "<p>Ba phiếu trùng không do LLM «quyết định sai» mà do cùng một lệnh gọi tool bị gửi lại ở tầng mạng. Vì vậy biện pháp phải nằm ở phía server: làm thao tác tạo phiếu thành idempotent, tức gọi một lần hay nhiều lần với cùng key thì kết quả như nhau. Prompt và temperature chỉ ảnh hưởng nội dung LLM sinh ra.</p><p>Đây là cùng kỹ thuật các API thanh toán dùng để tránh trừ tiền hai lần. Key nên do agent sinh khi bắt đầu ý định và giữ nguyên qua các lần retry.</p>",
+  "nen": "<ul><li>Idempotent: f(f(x)) = f(x). GET, PUT, DELETE vốn idempotent; POST thì không nếu thiếu key.</li><li>Retry an toàn = idempotency + backoff mũ + giới hạn số lần.</li></ul>",
+  "canh_bao": ""
+ },
+ "39": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Tách hai loại tình huống:</div><div class=\"st\">Khẩn cấp an toàn → khoá liên động/quy tắc tất định (cảm biến cửa, nút E-stop, ngưỡng cứng): nhanh, kiểm chứng được, không phụ thuộc LLM</div><div class=\"st\">Còn lại → agent phân tích và đề xuất dừng, người phụ trách ca xác nhận (human-in-the-loop)</div><div class=\"st\">Ghi log mọi đề xuất và quyết định để rút kinh nghiệm</div><div class=\"warn\">⚠ Bẫy: chọn D (ngưỡng tin cậy 90%) — độ tin cậy tự báo của LLM không hiệu chỉnh, không phải cơ chế an toàn</div>",
+  "fig": "<div class=\"flow\"><div class=\"box bad\">Nguy hiểm tức thời</div><div class=\"arr\">→</div><div class=\"box ok\">Khoá liên động / quy tắc<br>tất định → dừng ngay</div></div><div class=\"flow\"><div class=\"box\">Bất thường khác</div><div class=\"arr\">→</div><div class=\"box\">Agent phân tích<br>→ đề xuất dừng</div><div class=\"arr\">→</div><div class=\"box ok\">Trưởng ca<br>xác nhận / bác</div></div>",
+  "giang": "<p>Thiết kế đúng không đặt câu hỏi «có cho agent dừng máy không» mà phân tầng theo rủi ro. Phản ứng an toàn tức thời phải do hệ thống tất định đã kiểm định đảm nhận; agent LLM có thể sai, có thể bị prompt injection qua dữ liệu, và có độ trễ. Với các quyết định tốn kém nhưng không khẩn cấp, agent giúp con người nhanh hơn chứ không thay con người.</p><p>B trao toàn quyền cho thành phần kém tin cậy nhất; C bỏ phí giá trị phân tích của agent.</p>",
+  "nen": "<ul><li>Nguyên tắc «quyền tối thiểu»: tool có tác động lớn cần xác nhận của người hoặc giới hạn phạm vi (OWASP LLM06 — Excessive Agency).</li><li>Lớp an toàn chức năng (khoá liên động, E-stop) luôn độc lập với phần mềm AI.</li></ul>",
+  "canh_bao": ""
+ },
+ "40": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Guardrail khai báo trước: tỉ lệ loại nhầm ≤ 4%</div><div class=\"st\">Canary đo được 6% → vi phạm, dù recall tăng 0,90 → 0,94</div><div class=\"st\">Quyết định: dừng mở rộng hoặc rollback, phân tích nguyên nhân (ngưỡng, lô dữ liệu, dây chuyền canary), sửa rồi canary lại</div><div class=\"warn\">⚠ Bẫy: nâng guardrail lên 7% (A) — đổi luật sau khi thấy kết quả là phá giá trị của guardrail</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q40.svg\" class=\"fig\" alt=\"Recall tăng 0,90 lên 0,94 nhưng tỉ lệ loại nhầm 6% vượt guardrail 4%\">",
+  "giang": "<p>Canary tồn tại để phát hiện vấn đề khi mới ảnh hưởng 5% sản lượng. Guardrail là cam kết đặt ra trước, chính để không bị cám dỗ bởi chỉ số chính đẹp. Loại nhầm tăng gấp 3 (2% → 6%) nghĩa là chi phí kiểm tay và phế phẩm tăng mạnh; mở rộng 100% (D) nhân vấn đề lên 20 lần. Giữ 5% mãi (C) không giải quyết gì.</p><p>Có thể recall tăng chủ yếu nhờ mô hình gắn cờ nhiều hơn (ngưỡng thấp hơn). Nếu đúng vậy, so ở cùng tỉ lệ loại nhầm sẽ cho biết mô hình mới có thật sự tốt hơn không.</p>",
+  "nen": "<ul><li>Quy trình triển khai: shadow → canary (guardrail) → mở rộng từng bước → 100%, kèm rollback tự động.</li><li>Chỉ số chính đo lợi ích; guardrail đo tác hại không được vượt.</li></ul>",
+  "canh_bao": ""
+ },
+ "41": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Thay đổi ở THIẾT BỊ ĐO: mọi giá trị đọc +2°C</div><div class=\"st\">Quy luật hỏng P(Y | nhiệt độ thật) không đổi → không phải concept drift</div><div class=\"st\">Phân phối đầu vào P(X) dịch → data drift (covariate shift) → mô hình thấy «nóng hơn» → cảnh báo nhầm</div><div class=\"st\">Xử lý: hiệu chỉnh đầu vào (trừ độ lệch / chuyển đổi theo hiệu chuẩn mới) hoặc cập nhật pipeline và huấn luyện lại; ghi nhận sự kiện thay thiết bị vào hệ thống giám sát</div><div class=\"warn\">⚠ Bẫy: chọn concept drift (D) — đề nói rõ quy luật hỏng hóc không đổi</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q41.svg\" class=\"fig\" alt=\"Hai đường mật độ nhiệt lệch nhau 2°C, phần vượt ngưỡng 80 tăng\"><p class=\"cap\">Số minh hoạ: giả định nhiệt độ ~ N(70; 5²) trước bảo trì.</p>",
+  "giang": "<p>Concept drift là khi quan hệ giữa đầu vào và nhãn thay đổi; data drift là khi phân phối đầu vào thay đổi. Ở đây nhiệt độ thật của máy không đổi, chỉ con số đọc ra lệch 2°C, nên đầu vào dịch chuyển. Mô hình học ngưỡng cũ thấy nhiều máy «vượt ngưỡng» hơn — như trong hình, tỉ lệ vượt 80°C tăng khoảng 2,4 lần với số giả định.</p><p>Overfitting (A) và learning rate (C) là vấn đề lúc huấn luyện, không giải thích việc mô hình đang tốt bỗng tệ sau bảo trì. Thực tế nên coi lịch bảo trì, thay cảm biến, cập nhật firmware là các sự kiện cần theo dõi drift chủ động.</p>",
+  "nen": "<ul><li>Data drift: P(X) đổi. Concept drift: P(Y|X) đổi. Label drift: P(Y) đổi.</li><li>Phát hiện: so phân phối đặc trưng theo cửa sổ (PSI, KS test), cảnh báo khi vượt ngưỡng.</li></ul>",
+  "canh_bao": ""
+ },
+ "42": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Tag (python:3.11-slim, python:3, latest) là nhãn có thể trỏ sang image mới khi có bản vá</div><div class=\"st\">Digest sha256 là băm nội dung → luôn đúng một image duy nhất</div><div class=\"st\">FROM python:3.11-slim@sha256:&lt;digest&gt; → build sau 6 tháng vẫn cùng base image</div><div class=\"warn\">⚠ Bẫy: tưởng 3.11-slim đã «cố định» — nhà phát hành cập nhật nó thường xuyên (bản vá Debian, Python 3.11.x)</div>",
+  "fig": "",
+  "giang": "<p>Docker tag giống một con trỏ có thể dời, còn digest giống mã băm commit. latest và 3 là tệ nhất vì có thể nhảy cả phiên bản chính Python; 3.11-slim giữ phiên bản chính nhưng nội dung vẫn thay đổi. Ghim digest đảm bảo tái lập; giữ cả tag trong dòng FROM giúp người đọc biết đó là image gì.</p><p>Đổi lại, digest ghim cứng nghĩa là không tự nhận bản vá bảo mật — cần quy trình cập nhật digest định kỳ (Renovate, Dependabot).</p>",
+  "nen": "<ul><li>Tái lập đầy đủ còn cần ghim phụ thuộc: requirements có phiên bản và hash (pip install --require-hashes), lock file.</li><li>Xem digest: docker buildx imagetools inspect python:3.11-slim.</li></ul>",
+  "canh_bao": ""
+ },
+ "43": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Recall tổng: 0,90 → 0,91 (+0,01)</div><div class=\"st\">Recall «nứt vỏ» — lỗi an toàn: 0,88 → 0,75 (−0,13): bỏ sót tăng từ 12% lên 25%, gấp đôi</div><div class=\"st\">Cổng đánh giá phải có ngưỡng không-được-tụt cho từng lát cắt quan trọng → chặn PR</div><div class=\"warn\">⚠ Bẫy: nhìn chỉ số tổng tăng rồi cho qua (D), hoặc «theo dõi sau» (A) với lỗi an toàn đã biết</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q43.svg\" class=\"fig\" alt=\"Recall tổng tăng 0,90 lên 0,91, recall nứt vỏ giảm 0,88 xuống 0,75\">",
+  "giang": "<p>Chỉ số tổng là trung bình có trọng số theo số mẫu, nên lớp nhiều mẫu cải thiện một chút đủ che lớp ít mẫu tụt mạnh. Với lỗi an toàn, chính lớp ít mẫu đó quyết định rủi ro. Cổng đánh giá tốt khai báo trước các lát cắt quan trọng và mức giảm tối đa cho phép (ví dụ không tụt quá 0,01 so với model đang chạy), tự động chặn PR khi vi phạm.</p><p>Bỏ lát cắt khỏi bộ đánh giá (B) là che giấu vấn đề. Cùng mẫu với câu 35 và 40 của đề: một chỉ số tổng đẹp không bù được một ràng buộc quan trọng bị phá.</p>",
+  "nen": "<ul><li>Eval gate = bộ đánh giá cố định + ngưỡng tuyệt đối + ngưỡng không hồi quy theo lát cắt.</li><li>Lát cắt thường dùng: loại lỗi, dây chuyền, ca, lô nguyên liệu, điều kiện ánh sáng.</li></ul>",
+  "canh_bao": ""
+ },
+ "44": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Độ trễ một sản phẩm: 30 + 20 + 120 + 40 = 210 ms</div><div class=\"st\">Xử lý tuần tự (xong sản phẩm này mới bắt đầu sản phẩm sau): 210 ms &gt; 200 ms → tụt nhịp, hàng dồn dần</div><div class=\"st\">Pipeline: mỗi bước một luồng/thiết bị, chạy chồng lên nhau → thông lượng do bước chậm nhất quyết định: 120 ms &lt; 200 ms → kịp</div><div class=\"st\">Mỗi sản phẩm vẫn mất 210 ms từ lúc chụp tới lúc có kết quả</div><div class=\"warn\">⚠ Bẫy: lấy trung bình các bước 52,5 ms (A) hoặc chỉ nhìn bước model (B) — bỏ qua tổng thời gian khi chạy tuần tự</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q44.svg\" class=\"fig\" alt=\"Biểu đồ Gantt: tuần tự trễ dần, pipeline mỗi 200 ms một sản phẩm\">",
+  "giang": "<p>Phân biệt độ trễ và thông lượng: độ trễ là thời gian một sản phẩm đi hết các bước; thông lượng là tần suất ra một kết quả. Khi chạy tuần tự, thông lượng = 1/độ trễ, nên 210 ms không theo kịp nhịp 200 ms. Khi chạy pipeline, lúc model xử lý sản phẩm 1 thì camera đã chụp sản phẩm 2, nên cứ mỗi 200 ms vẫn có một kết quả.</p><p>A và B dùng sai đại lượng; D bỏ qua khả năng song song hoá. Lưu ý thực tế: pipeline chỉ chấp nhận được nếu bộ gạt sản phẩm lỗi nằm đủ xa camera để chờ 210 ms; và biên độ 120/200 cho phép model chậm thêm tới 80 ms trước khi thành nút cổ chai.</p>",
+  "nen": "<ul><li>Thông lượng pipeline = 1 / max(thời gian từng bước); độ trễ = Σ thời gian các bước.</li><li>Muốn nhanh hơn nữa: tăng song song ở bước cổ chai (hai bản model luân phiên → mỗi bản có 400 ms).</li></ul>",
+  "canh_bao": ""
+ },
+ "45": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Câu hỏi về MỘT dự đoán: máy M7 lúc 10:05</div><div class=\"st\">Cần giải thích cục bộ: đặc trưng nào đẩy điểm nguy cơ của dự đoán này lên bao nhiêu (SHAP local, LIME)</div><div class=\"st\">Ví dụ dạng trả lời: «rung trục Z 6 giờ qua cao bất thường đóng góp nhiều nhất, sau đó là nhiệt ổ trục»</div><div class=\"warn\">⚠ Bẫy: chọn mức quan trọng toàn cục (A) — chỉ cho biết đặc trưng nào quan trọng NÓI CHUNG, không nói vì sao lần này</div>",
+  "fig": "",
+  "giang": "<p>Giải thích toàn cục mô tả hành vi trung bình của mô hình trên cả tập dữ liệu; giải thích cục bộ phân rã một dự đoán cụ thể thành đóng góp của từng đặc trưng. Kỹ sư bảo trì cần biết nên kiểm tra bộ phận nào của M7 ngay bây giờ, nên chỉ giải thích cục bộ trả lời được. Accuracy tổng (B) không nói gì về dự đoán này; đưa trọng số toàn mô hình (D) không đọc được với mô hình phức tạp.</p><p>Giải thích cục bộ cũng giúp phát hiện cảnh báo vô lý: nếu đặc trưng đóng góp lớn nhất là «mã ca làm việc», có thể mô hình học tương quan giả.</p>",
+  "nen": "<ul><li>SHAP: giá trị cơ sở + Σ đóng góp các đặc trưng = dự đoán của mẫu đó.</li><li>Tổng hợp |SHAP| qua nhiều mẫu cho mức quan trọng toàn cục — hai góc nhìn của cùng một công cụ.</li></ul>",
+  "canh_bao": ""
+ },
+ "46": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">1. Dữ liệu và gán nhãn</div><div class=\"st\">Thu ảnh nhiều ca, nhiều điều kiện ánh sáng, nhiều lô nguyên liệu; QC gán nhãn theo hướng dẫn chung, đo độ đồng thuận (ví dụ hai người gán chéo)</div><div class=\"st sub\">«Nứt vỏ» 0,1% → chủ động thu thêm: giữ lại mọi ca nứt thật, tạo mẫu có kiểm soát, augmentation; chia train/test theo lô/thời gian để tránh rò rỉ</div><div class=\"hd\">2. Mô hình và thiết bị biên</div><div class=\"st\">Mô hình phát hiện/phân loại 6 loại lỗi; lượng tử hoá có tập hiệu chuẩn chứa đủ lỗi hiếm (hoặc QAT), đo độ trễ trên thiết bị thật</div><div class=\"st sub\">Pipeline chụp → tiền xử lý → suy luận → gửi chạy song song để thông lượng ≤ 200 ms/sản phẩm</div><div class=\"hd\">3. Chỉ số theo loại lỗi</div><div class=\"st\">Recall và precision từng loại; recall «nứt vỏ» ≥ ngưỡng an toàn thống nhất với QC (ví dụ ≥ 0,98); tỉ lệ loại nhầm hàng tốt</div><div class=\"st sub\">Ngưỡng theo chi phí: kiểm lại tay rẻ, lọt lỗi an toàn rất đắt → ngưỡng gắn cờ «nứt vỏ» thấp</div><div class=\"hd\">4. Triển khai</div><div class=\"st\">Shadow song song với QC → canary một dây chuyền với guardrail (loại nhầm ≤ x%, recall nứt vỏ ≥ y) → mở rộng dần; rollback sẵn sàng</div><div class=\"st sub\">Hàng bị gắn cờ được QC xem lại; lỗi an toàn luôn có lớp kiểm thứ hai</div><div class=\"hd\">5. Giám sát và an toàn</div><div class=\"st\">Theo dõi drift ánh sáng/camera, lô nguyên liệu mới, tỉ lệ QC đảo quyết định; lấy mẫu ngẫu nhiên hàng đã qua để đo recall thật</div><div class=\"st sub\">Camera chỉ quay sản phẩm, không quay công nhân; quy trình báo cáo và xử lý khi phát hiện bỏ sót lỗi an toàn</div><div class=\"warn\">⚠ Bẫy: chỉ nói «accuracy cao»: với 0,1% nứt vỏ, mô hình không bao giờ báo nứt vẫn đạt accuracy 99,9% cho lớp này</div><div class=\"note\">Rubric: dữ liệu đa dạng + lỗi hiếm + chia không rò rỉ · tối ưu biên + đo độ trễ thật + kiểm ảnh hưởng tới lỗi hiếm · chỉ số theo loại lỗi, ngưỡng an toàn nứt vỏ, ngưỡng theo chi phí · shadow → canary + guardrail + QC xem lại · giám sát drift + recall thật · lớp an toàn bổ sung + quy trình báo cáo</div>",
+  "fig": "<div class=\"flow\"><div class=\"box\">Thu ảnh đa dạng<br>+ lỗi hiếm</div><div class=\"arr\">→</div><div class=\"box\">Mô hình<br>+ INT8 hiệu chuẩn</div><div class=\"arr\">→</div><div class=\"box ok\">Recall theo<br>từng loại lỗi</div><div class=\"arr\">→</div><div class=\"box\">Shadow →<br>canary</div><div class=\"arr\">→</div><div class=\"box ok\">Giám sát drift<br>+ recall thật</div></div><table class=\"tb\"><tr><th>Lát cắt</th><th>Tần suất</th><th>Yêu cầu</th></tr><tr><td>Nứt vỏ (an toàn)</td><td>0,1%</td><td class=\"ok\">recall ≥ 0,98, ngưỡng gắn cờ thấp, kiểm lần hai</td></tr><tr><td>5 loại lỗi khác</td><td>phổ biến hơn</td><td>cân bằng recall/precision theo chi phí kiểm tay</td></tr><tr><td>Tỉ lệ loại nhầm hàng tốt</td><td>—</td><td>guardrail khi canary</td></tr></table>",
+  "giang": "<p>Bài này nối nhiều câu trắc nghiệm của đề thành một hệ thống: lượng tử hoá làm hỏng lỗi hiếm (câu 35), pipeline để đạt nhịp (câu 44), ngưỡng theo chi phí (câu 31–32), canary với guardrail (câu 40), cổng đánh giá theo lát cắt (câu 43), drift do thiết bị (câu 41). Bài chấm điểm cao thể hiện được rằng «nứt vỏ» là trục xuyên suốt: nó quyết định cách thu dữ liệu, cách lượng tử hoá, chỉ số, ngưỡng và lớp an toàn.</p><p>Con số cần tính để thuyết phục: với 0,1% nứt vỏ, 1 triệu sản phẩm có khoảng 1.000 sản phẩm nứt; recall 0,98 vẫn để lọt khoảng 20. Vì vậy cần lớp kiểm thứ hai và lấy mẫu hàng đã qua để đo recall thật — thứ mà tập test cố định không cho biết sau khi triển khai.</p>",
+  "nen": "<ul><li>Khung trả lời bài thiết kế CV công nghiệp: dữ liệu → mô hình/biên → chỉ số theo lát cắt → ngưỡng theo chi phí → triển khai từng bước → giám sát → an toàn và con người.</li><li>Đo recall sau triển khai: lấy mẫu ngẫu nhiên hàng «đạt» cho QC kiểm lại; nếu chỉ kiểm hàng bị gắn cờ thì chỉ đo được precision.</li></ul>",
+  "canh_bao": ""
+ },
+ "47": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">«P chỉ khi Q» ⇔ P → Q, với P = máy khởi động, Q = cửa bảo vệ đã đóng</div><div class=\"st\">Biết P đúng (M3 đang khởi động) → modus ponens → Q đúng: cửa của M3 đã đóng</div><div class=\"st\">C là mệnh đề đảo Q → P: không suy ra được</div><div class=\"warn\">⚠ Bẫy: đọc «chỉ khi» thành «khi» và đảo chiều kéo theo — «chỉ khi Q» là điều kiện CẦN</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q47.svg\" class=\"fig\" alt=\"Biểu đồ Euler: tập máy đang khởi động nằm trong tập máy có cửa đóng, M3 nằm trong\">",
+  "giang": "<p>«Chỉ khi» đưa ra điều kiện cần: muốn khởi động thì cửa phải đóng, nhưng cửa đóng chưa chắc khởi động. Từ quy tắc này và việc M3 đang khởi động, kết luận chắc chắn là cửa đã đóng (giả định quy định được tuân thủ). Phương án B mâu thuẫn quy định; C đảo chiều; D sai vì vẫn kết luận được.</p><p>Trong hệ thống thật, quan hệ này được hiện thực bằng khoá liên động: tín hiệu cửa đóng là điều kiện bắt buộc trong mạch khởi động.</p>",
+  "nen": "<ul><li>«P khi Q» ⇔ Q → P; «P chỉ khi Q» ⇔ P → Q; «P khi và chỉ khi Q» ⇔ P ↔ Q.</li><li>Tương đương: P → Q ≡ ¬Q → ¬P (phản đảo). Không tương đương: Q → P (đảo), ¬P → ¬Q (phản).</li></ul>",
+  "canh_bao": ""
+ },
+ "48": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Mệnh đề: ∀ cảm biến x, x hoạt động bình thường</div><div class=\"st\">Phủ định: ¬(∀x P(x)) ≡ ∃x ¬P(x)</div><div class=\"st\">→ Có ít nhất một cảm biến hoạt động không bình thường</div><div class=\"warn\">⚠ Bẫy: chọn «tất cả đều hỏng» (B) hoặc «không cảm biến nào bình thường» (D) — phủ định quá mạnh</div>",
+  "fig": "",
+  "giang": "<p>Phủ định một khẳng định «tất cả» chỉ cần một phản ví dụ. B và D khẳng định mạnh hơn nhiều so với cần thiết (mọi cảm biến đều lỗi); C thậm chí có thể đúng cùng lúc với mệnh đề gốc, nên không phải phủ định.</p><p>Trong giám sát, đây chính là logic của cảnh báo: «hệ thống không ổn» nghĩa là có ít nhất một thành phần lỗi, không phải tất cả.</p>",
+  "nen": "<ul><li>¬∀x P(x) ≡ ∃x ¬P(x); ¬∃x P(x) ≡ ∀x ¬P(x).</li><li>Phủ định «mọi … đều …» → «có ít nhất một … không …».</li></ul>",
+  "canh_bao": ""
+ },
+ "49": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">«Chỉ A mới B» ⇔ B → A: mở tủ (P) → có chứng chỉ (Q)</div><div class=\"st\">Vi phạm duy nhất: P đúng và Q sai (mở tủ mà không có chứng chỉ)</div><div class=\"st\">Cần lật: (1) «đã mở tủ» — xem có chứng chỉ không; (4) «không chứng chỉ» — xem có mở tủ không</div><div class=\"st\">(2) chưa mở tủ và (3) có chứng chỉ không thể vi phạm dù mặt kia là gì</div><div class=\"warn\">⚠ Bẫy: chọn (1) và (3) — kiểm Q là lỗi xác nhận kinh điển của bài Wason; người có chứng chỉ mở hay không đều hợp lệ</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q49.svg\" class=\"fig\" alt=\"Bốn thẻ, thẻ (1) đã mở tủ và (4) không chứng chỉ được tô đỏ\">",
+  "giang": "<p>Mệnh đề kéo theo P → Q chỉ sai trong đúng một trường hợp: P đúng, Q sai. Vì vậy chỉ những bản ghi có thể chứa tổ hợp đó mới cần kiểm: bản ghi lộ P và bản ghi lộ ¬Q. Cấu trúc «chỉ … mới …» đặt điều kiện cần (chứng chỉ) ở vế sau, nên dễ đọc ngược thành «có chứng chỉ → mở tủ» và chọn (3).</p><p>Khi kiểm toán thật, đây là cách giảm khối lượng: lọc nhật ký mở tủ (P) và danh sách người không có chứng chỉ (¬Q), không cần xem người có chứng chỉ.</p>",
+  "nen": "<ul><li>Bài Wason: với P → Q, lật thẻ P và thẻ ¬Q.</li><li>«Chỉ A mới B» = «B chỉ khi A» = B → A.</li></ul>",
+  "canh_bao": ""
+ },
+ "50": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">A = nhiệt ∧ áp suất: 2 biến cố định đúng, 2 biến còn lại tự do → 2² = 4 tổ hợp</div><div class=\"st\">B = nút ∧ ¬bảo trì: tương tự 4 tổ hợp</div><div class=\"st\">A ∧ B: cả 4 biến cố định → 1 tổ hợp</div><div class=\"st\">|A ∨ B| = 4 + 4 − 1 = 7</div><div class=\"note\">Kiểm bằng Python: duyệt itertools.product([0, 1], repeat=4), đếm được 7. Cách khác: P(dừng) = 1 − (1 − 1/4)(1 − 1/4) = 7/16.</div><div class=\"warn\">⚠ Bẫy: cộng 4 + 4 = 8 — đếm hai lần tổ hợp thoả cả hai vế</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q50.svg\" class=\"fig\" alt=\"Lưới 16 tổ hợp, 7 ô DỪNG tô màu theo vế A, vế B, cả hai\">",
+  "giang": "<p>Nguyên lý bù trừ: số phần tử của hợp hai tập bằng tổng hai tập trừ phần giao. Mỗi vế là phép «và» của hai điều kiện nên đúng ở 1/4 số tổ hợp (4/16). Hai vế dùng các biến khác nhau nên độc lập, phần giao là 1/4 · 1/4 · 16 = 1.</p><p>Phương án C (6) trừ phần giao hai lần; D (9) là lỗi đếm. Với logic điều khiển công nghiệp, kiểm tra kiểu này giúp xác nhận bảng sự thật của mạch dừng khẩn cấp.</p>",
+  "nen": "<ul><li>|A ∪ B| = |A| + |B| − |A ∩ B|; ba tập: + |A ∩ B ∩ C| sau khi trừ các giao đôi.</li><li>Biến cố độc lập: P(A ∪ B) = 1 − (1 − P(A))(1 − P(B)).</li></ul>",
+  "canh_bao": ""
+ },
+ "51": {
+  "dap_an": "D",
+  "steps": "<div class=\"st\">Hai thay đổi cùng tháng: lắp camera AI và đổi nhà cung cấp nguyên liệu</div><div class=\"st\">Cả hai đều có thể làm giảm khiếu nại → biến gây nhiễu, không tách được đóng góp</div><div class=\"st\">Cần đối chứng: dây chuyền có/không camera dùng cùng nguyên liệu, triển khai so le theo thời gian, hoặc phân tích khiếu nại theo lô nguyên liệu</div><div class=\"warn\">⚠ Bẫy: quy kết chắc chắn cho bất kỳ một phía (A, B, C) — dữ liệu không đủ</div>",
+  "fig": "<img src=\"fig/sat-that__de-sat-that-08/q51.svg\" class=\"fig\" alt=\"Sơ đồ: camera AI và nhà cung cấp mới cùng có mũi tên tới khiếu nại giảm 30%\">",
+  "giang": "<p>Đây là ngụy biện «sau nó nên do nó» cộng với biến gây nhiễu. Mức giảm 30% có thể do camera, do nguyên liệu tốt hơn, hoặc cả hai; thậm chí do yếu tố mùa vụ. B cũng sai vì không có bằng chứng camera vô dụng. Chỉ kết luận «chưa đủ để quy toàn bộ» là đứng vững.</p><p>Một cách tận dụng dữ liệu sẵn có: camera ghi lại số lỗi nó bắt được — nếu khiếu nại giảm nhưng camera cũng bắt ít lỗi hơn hẳn, nhiều khả năng nguyên liệu mới mới là nguyên nhân chính.</p>",
+  "nen": "<ul><li>Muốn suy luận nhân quả: nhóm đối chứng, ngẫu nhiên hoá, hoặc thiết kế so le (stepped-wedge), khác biệt trong khác biệt.</li><li>Tránh thay đổi nhiều thứ cùng lúc khi cần đo tác động của từng thứ.</li></ul>",
+  "canh_bao": ""
+ },
+ "52": {
+  "dap_an": "C",
+  "steps": "<div class=\"st\">Mục đích hệ thống: kiểm lỗi SẢN PHẨM, không phải giám sát người</div><div class=\"st\">Tối thiểu hoá dữ liệu: chỉnh khung hình hoặc che mờ để chỉ thu sản phẩm</div><div class=\"st\">Hạn chế lưu trữ: chỉ giữ dữ liệu cần cho kiểm lỗi, thời hạn hợp lý, không giữ video khuôn mặt «để huấn luyện thêm»</div><div class=\"st\">Minh bạch: thông báo cho người lao động</div><div class=\"warn\">⚠ Bẫy: chỉ dán thông báo (A) — minh bạch là cần nhưng không hợp thức hoá việc thu dữ liệu vượt mục đích</div>",
+  "fig": "",
+  "giang": "<p>Hình ảnh khuôn mặt nhận dạng được là dữ liệu cá nhân; NĐ 13/2023/NĐ-CP yêu cầu xử lý phù hợp với mục đích và giới hạn ở mức cần thiết. Ở đây khuôn mặt hoàn toàn không cần cho việc kiểm lỗi, nên cách đúng là ngừng thu từ gốc (khung hình, che mờ), chứ không chỉ thông báo. Camera nằm trong nhà máy của công ty (B) không làm mất quyền của người lao động.</p><p>D là phản ứng thái quá: dự án kiểm lỗi có giá trị và có thể vận hành tốt sau khi chỉnh. Phương án C giữ được lợi ích mà loại bỏ rủi ro.</p>",
+  "nen": "<ul><li>Nguyên tắc xử lý dữ liệu: đúng mục đích, tối thiểu hoá, giới hạn lưu trữ, minh bạch, bảo mật.</li><li>Privacy by design: thiết kế để không thu dữ liệu không cần, thay vì thu rồi bảo vệ.</li></ul>",
+  "canh_bao": ""
+ },
+ "53": {
+  "dap_an": "A",
+  "steps": "<div class=\"st\">Rủi ro an toàn cho người dùng cuối → không thể «sau tính»</div><div class=\"st\">Ghi lại bằng chứng: ảnh, lô, kết quả kiểm tay mẫu</div><div class=\"st\">Báo ngay QC/bộ phận an toàn và cấp có thẩm quyền theo kênh nội bộ</div><div class=\"st\">Đề xuất biện pháp cụ thể: kiểm tay bổ sung lô đó trước khi giao</div><div class=\"warn\">⚠ Bẫy: hai cực: im lặng làm theo (B) và đăng mạng xã hội trước khi qua kênh nội bộ (C)</div>",
+  "fig": "",
+  "giang": "<p>Kỹ sư không có quyền quyết định giao hay giữ hàng, nhưng có trách nhiệm bảo đảm người có quyền đó biết đầy đủ rủi ro, kèm bằng chứng. Báo cho QC và bộ phận an toàn — những người có thẩm quyền về chất lượng — đúng kênh, đồng thời đưa ra phương án khả thi (kiểm tay lô đó) để không đẩy công ty vào thế chỉ có «giao» hoặc «huỷ».</p><p>Sửa model lặng lẽ (D) không giải quyết lô hàng đã kiểm sai. Công khai ra ngoài chỉ là lựa chọn cuối khi kênh nội bộ thất bại và rủi ro nghiêm trọng vẫn còn.</p>",
+  "nen": "<ul><li>Thứ tự leo thang: quản lý trực tiếp → bộ phận chuyên trách (QC, an toàn, pháp chế) → lãnh đạo cao hơn → kênh bên ngoài.</li><li>Luôn ghi nhận bằng văn bản: ai được báo, lúc nào, nội dung gì.</li></ul>",
+  "canh_bao": ""
+ },
+ "54": {
+  "dap_an": "B",
+  "steps": "<div class=\"st\">Pickle khi nạp có thể thực thi mã tuỳ ý (qua __reduce__) → nạp model = chạy mã của người lạ</div><div class=\"st\">Nguồn cộng đồng, không chữ ký, 120 lượt tải → không có bảo đảm nguồn gốc</div><div class=\"st\">Đây là rủi ro chuỗi cung ứng — OWASP Top 10 cho LLM bản 2025 xếp ở LLM03 Supply Chain</div><div class=\"st\">Làm đúng: xác minh nguồn/chữ ký/hash; ưu tiên định dạng không chứa mã (safetensors, ONNX); quét file; nạp thử trong sandbox cách ly mạng</div><div class=\"warn\">⚠ Bẫy: tin vào số lượt tải (A) hoặc chỉ kiểm accuracy (C) — model độc hại vẫn có thể cho accuracy tốt</div>",
+  "fig": "<div class=\"flow\"><div class=\"box bad\">Model pickle<br>không chữ ký</div><div class=\"arr\">→</div><div class=\"box\">Xác minh nguồn<br>+ hash/chữ ký</div><div class=\"arr\">→</div><div class=\"box\">Chuyển sang<br>safetensors/ONNX</div><div class=\"arr\">→</div><div class=\"box\">Quét + nạp thử<br>trong sandbox</div><div class=\"arr\">→</div><div class=\"box ok\">Đưa vào<br>kho model đã duyệt</div></div>",
+  "giang": "<p>Định dạng pickle lưu cả cách dựng lại đối tượng, và cách dựng đó có thể là một lời gọi hàm bất kỳ như os.system. Vì vậy torch.load hay pickle.load trên file không tin cậy tương đương chạy một script lạ ngay trên máy sản xuất — có thể đánh cắp khoá, cài cửa hậu. Accuracy tốt không loại trừ được điều đó vì mã độc chạy lúc nạp.</p><p>D vô nghĩa. Trong PyTorch mới, torch.load(..., weights_only=True) hạn chế rủi ro, nhưng cách bền vững vẫn là định dạng chỉ chứa tensor như safetensors.</p>",
+  "nen": "<ul><li>safetensors chỉ lưu tensor và metadata, không thực thi mã khi nạp.</li><li>Quản trị chuỗi cung ứng ML: danh mục model đã duyệt, ghim hash, SBOM/model card, quét định kỳ.</li></ul>",
+  "canh_bao": ""
+ },
+ "55": {
+  "dap_an": "",
+  "steps": "<div class=\"hd\">1. Dữ liệu sinh trắc</div><div class=\"st\">Khuôn mặt là dữ liệu sinh trắc — NĐ 13/2023/NĐ-CP xếp vào dữ liệu cá nhân nhạy cảm → cần cơ sở pháp lý rõ, đồng ý thực chất</div><div class=\"st sub\">Người lao động khó từ chối cấp trên → phải có phương án thay thế không sinh trắc (thẻ, mã) mà không bị thiệt</div><div class=\"st sub\">Bảo mật: mã hoá, lưu mẫu đặc trưng thay vì ảnh gốc, thời hạn lưu, không dùng cho mục đích khác</div><div class=\"hd\">2. Mở rộng mục đích</div><div class=\"st\">Đo thời gian rời vị trí để trừ lương = giám sát hành vi liên tục, vượt xa mục đích chấm công → tách khỏi dự án</div><div class=\"st sub\">Quyết định ảnh hưởng thu nhập không được tự động hoàn toàn: con người xem xét, người lao động có quyền khiếu nại</div><div class=\"hd\">3. Độ chính xác và công bằng</div><div class=\"st\">Sai số theo ánh sáng, khẩu trang, góc quay, nhóm nhân khẩu → đo tỉ lệ nhận nhầm/không nhận theo nhóm trước khi triển khai</div><div class=\"st sub\">Quy trình xử lý khi nhận diện sai: ghi công thủ công, không phạt</div><div class=\"hd\">4. Đề xuất</div><div class=\"st\">Chỉ giữ chấm công (nếu thật cần) kèm phương án thay thế; không dùng camera để trừ lương</div><div class=\"st sub\">Đánh giá tác động trước triển khai; minh bạch với người lao động và công đoàn; chỉ định người chịu trách nhiệm</div><div class=\"warn\">⚠ Bẫy: chỉ bàn độ chính xác kỹ thuật mà không tách phần «trừ lương» — đề gộp hai mục đích để kiểm tra điều này</div><div class=\"note\">Rubric: sinh trắc nhạy cảm + đồng ý thực chất + phương án thay thế · trừ lương = mở rộng mục đích · không tự động hoàn toàn, có khiếu nại · độ chính xác theo nhóm · bảo mật, thời hạn lưu, minh bạch</div>",
+  "fig": "<table class=\"tb\"><tr><th>Thành phần</th><th>Rủi ro</th><th>Đề xuất</th></tr><tr><td>Chấm công bằng khuôn mặt</td><td>dữ liệu sinh trắc nhạy cảm</td><td class=\"ok\">đồng ý thực chất + phương án thẻ/mã, mã hoá, thời hạn lưu</td></tr><tr><td>Đo thời gian rời vị trí</td><td class=\"bad\">giám sát vượt mục đích</td><td class=\"bad\">loại khỏi dự án</td></tr><tr><td>Tự động trừ lương</td><td class=\"bad\">quyết định tự động ảnh hưởng thu nhập</td><td>con người quyết định, có khiếu nại</td></tr><tr><td>Nhận diện sai</td><td>lệch theo nhóm, điều kiện</td><td>đo lỗi theo nhóm, ghi công thủ công khi sai</td></tr></table>",
+  "giang": "<p>Bài đạo đức này chấm khả năng tách hai mục đích có mức rủi ro rất khác nhau. Chấm công bằng khuôn mặt có thể chấp nhận được nếu có cơ sở pháp lý, đồng ý thực chất và phương án thay thế; còn dùng chính camera để đo từng lần rời vị trí rồi tự động trừ lương là giám sát người lao động và ra quyết định tự động ảnh hưởng trực tiếp tới thu nhập. Ở EU, AI Act xếp các hệ thống AI dùng để theo dõi, đánh giá hiệu suất và hành vi người lao động vào nhóm rủi ro cao — một tham chiếu tốt dù nhà máy ở Việt Nam.</p><p>Phần ăn điểm thường bị bỏ sót là «đồng ý thực chất»: trong quan hệ lao động, chữ ký đồng ý có thể không thật sự tự nguyện, nên phương án thay thế không bị thiệt mới làm cho sự đồng ý có ý nghĩa. Với 2.000 người, chỉ cần tỉ lệ nhận diện sai 1% mỗi ngày đã là khoảng 20 trường hợp phải xử lý tay — con số giúp lập luận cho quy trình khiếu nại.</p>",
+  "nen": "<ul><li>Khung trả lời đạo đức AI: dữ liệu (loại, cơ sở pháp lý, đồng ý) → mục đích (đúng, không mở rộng) → độ chính xác/công bằng → con người trong vòng lặp → minh bạch, trách nhiệm.</li><li>Tối thiểu hoá: cùng một mục tiêu chấm công, thẻ hoặc mã QR đạt được mà không cần dữ liệu sinh trắc.</li></ul>",
+  "canh_bao": ""
+ }
+}
